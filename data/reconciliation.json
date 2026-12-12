@@ -1,0 +1,176 @@
+{
+ "custodian": "Harbor Trust Custody",
+ "custodian_bic": "HBTCUS33",
+ "statement_date": "2026-12-11",
+ "summary": {
+  "lines": 15,
+  "matched": 14,
+  "explained": 1,
+  "breaks": 0,
+  "usd_unexplained": 0.0,
+  "pending_trades": 0
+ },
+ "lines": [
+  {
+   "symbol": "AAPL",
+   "name": "Apple Inc.",
+   "book": 2536.0,
+   "custodian": 2536.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
+  },
+  {
+   "symbol": "MSFT",
+   "name": "Microsoft Corp.",
+   "book": 1976.0,
+   "custodian": 1976.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
+  },
+  {
+   "symbol": "NVDA",
+   "name": "NVIDIA Corp.",
+   "book": 5811.0,
+   "custodian": 5811.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
+  },
+  {
+   "symbol": "JPM",
+   "name": "JPMorgan Chase & Co.",
+   "book": 1971.0,
+   "custodian": 1971.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
+  },
+  {
+   "symbol": "GS",
+   "name": "Goldman Sachs Group Inc.",
+   "book": 794.0,
+   "custodian": 794.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
+  },
+  {
+   "symbol": "XOM",
+   "name": "Exxon Mobil Corp.",
+   "book": 3923.0,
+   "custodian": 3923.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
+  },
+  {
+   "symbol": "SPY",
+   "name": "SPDR S&P 500 ETF",
+   "book": 2622.0,
+   "custodian": 2622.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
+  },
+  {
+   "symbol": "EFA",
+   "name": "iShares MSCI EAFE ETF",
+   "book": 12697.0,
+   "custodian": 12697.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
+  },
+  {
+   "symbol": "AGG",
+   "name": "iShares Core US Aggregate Bond ETF",
+   "book": 19464.0,
+   "custodian": 19464.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
+  },
+  {
+   "symbol": "TLT",
+   "name": "iShares 20+ Year Treasury Bond ETF",
+   "book": 12486.0,
+   "custodian": 12486.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
+  },
+  {
+   "symbol": "GLD",
+   "name": "SPDR Gold Shares",
+   "book": 1866.0,
+   "custodian": 1866.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
+  },
+  {
+   "symbol": "EUR",
+   "name": "Euro cash",
+   "book": 591000.0,
+   "custodian": 591000.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
+  },
+  {
+   "symbol": "GBP",
+   "name": "British pound cash",
+   "book": 282000.0,
+   "custodian": 282000.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
+  },
+  {
+   "symbol": "JPY",
+   "name": "Japanese yen cash",
+   "book": 36900000.0,
+   "custodian": 36900000.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
+  },
+  {
+   "symbol": "USD",
+   "name": "US dollar cash",
+   "book": 401114.51,
+   "custodian": 417234.63,
+   "difference": -16120.12,
+   "usd_difference": -16120.12,
+   "status": "Explained",
+   "explanations": [
+    {
+     "cause": "Income not booked",
+     "amount": -16155.12,
+     "text": "Custodian statement shows a AGG dividend credit of $16,155.12 that is not in our books; book it from the custodian's income advice"
+    },
+    {
+     "cause": "Fee",
+     "amount": 35.0,
+     "text": "Custodian statement shows a $35.00 custody fee debit; accrue it in the books"
+    }
+   ]
+  }
+ ]
+}

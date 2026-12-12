@@ -1,0 +1,2457 @@
+{
+ "as_of": "2026-12-11",
+ "inception": "2026-01-02",
+ "units": 1269983.5596,
+ "nav": 12551820.32,
+ "nav_per_unit": 9.8835,
+ "day_pnl": -29958.31,
+ "day_return": -0.238,
+ "mtd_pnl": -454196.67,
+ "itd_pnl": -241179.68,
+ "net_flows": 2793000.0,
+ "flows": [
+  {
+   "date": "2026-12-11",
+   "type": "Subscription",
+   "investor": "Wealth platform D",
+   "amount": 113000.0,
+   "units": 11406.0298,
+   "dealing_npu": 9.907041
+  },
+  {
+   "date": "2026-12-10",
+   "type": "Subscription",
+   "investor": "Wealth platform D",
+   "amount": 129000.0,
+   "units": 12754.0429,
+   "dealing_npu": 10.11444
+  },
+  {
+   "date": "2026-12-08",
+   "type": "Redemption",
+   "investor": "Wealth platform D",
+   "amount": -55000.0,
+   "units": -5468.8373,
+   "dealing_npu": 10.056982
+  },
+  {
+   "date": "2026-12-07",
+   "type": "Redemption",
+   "investor": "Family office C",
+   "amount": -51000.0,
+   "units": -5049.2441,
+   "dealing_npu": 10.100522
+  },
+  {
+   "date": "2026-12-04",
+   "type": "Redemption",
+   "investor": "Family office C",
+   "amount": -102000.0,
+   "units": -9997.0059,
+   "dealing_npu": 10.203055
+  },
+  {
+   "date": "2026-12-02",
+   "type": "Redemption",
+   "investor": "Wealth platform D",
+   "amount": -82000.0,
+   "units": -8012.198,
+   "dealing_npu": 10.234395
+  },
+  {
+   "date": "2026-12-01",
+   "type": "Subscription",
+   "investor": "Pension client A",
+   "amount": 42000.0,
+   "units": 4100.0967,
+   "dealing_npu": 10.243661
+  },
+  {
+   "date": "2026-11-30",
+   "type": "Subscription",
+   "investor": "Family office C",
+   "amount": 66000.0,
+   "units": 6449.3516,
+   "dealing_npu": 10.233587
+  },
+  {
+   "date": "2026-11-27",
+   "type": "Subscription",
+   "investor": "Pension client A",
+   "amount": 53000.0,
+   "units": 5215.9623,
+   "dealing_npu": 10.161116
+  },
+  {
+   "date": "2026-11-23",
+   "type": "Subscription",
+   "investor": "Wealth platform D",
+   "amount": 122000.0,
+   "units": 12344.3425,
+   "dealing_npu": 9.88307
+  },
+  {
+   "date": "2026-11-19",
+   "type": "Subscription",
+   "investor": "Endowment client B",
+   "amount": 42000.0,
+   "units": 4098.1115,
+   "dealing_npu": 10.248623
+  },
+  {
+   "date": "2026-11-18",
+   "type": "Subscription",
+   "investor": "Family office C",
+   "amount": 61000.0,
+   "units": 5914.1354,
+   "dealing_npu": 10.314272
+  },
+  {
+   "date": "2026-11-17",
+   "type": "Subscription",
+   "investor": "Endowment client B",
+   "amount": 49000.0,
+   "units": 4720.1783,
+   "dealing_npu": 10.380964
+  },
+  {
+   "date": "2026-11-16",
+   "type": "Subscription",
+   "investor": "Endowment client B",
+   "amount": 145000.0,
+   "units": 13799.083,
+   "dealing_npu": 10.507945
+  },
+  {
+   "date": "2026-11-12",
+   "type": "Subscription",
+   "investor": "Wealth platform D",
+   "amount": 26000.0,
+   "units": 2452.7527,
+   "dealing_npu": 10.600335
+  },
+  {
+   "date": "2026-11-11",
+   "type": "Subscription",
+   "investor": "Pension client A",
+   "amount": 106000.0,
+   "units": 10045.0906,
+   "dealing_npu": 10.552419
+  },
+  {
+   "date": "2026-11-09",
+   "type": "Redemption",
+   "investor": "Endowment client B",
+   "amount": -145000.0,
+   "units": -13767.1497,
+   "dealing_npu": 10.532318
+  },
+  {
+   "date": "2026-11-06",
+   "type": "Redemption",
+   "investor": "Endowment client B",
+   "amount": -117000.0,
+   "units": -11101.4233,
+   "dealing_npu": 10.539189
+  },
+  {
+   "date": "2026-11-04",
+   "type": "Redemption",
+   "investor": "Family office C",
+   "amount": -66000.0,
+   "units": -6213.5633,
+   "dealing_npu": 10.621924
+  },
+  {
+   "date": "2026-11-03",
+   "type": "Redemption",
+   "investor": "Wealth platform D",
+   "amount": -64000.0,
+   "units": -6022.7777,
+   "dealing_npu": 10.626326
+  },
+  {
+   "date": "2026-10-30",
+   "type": "Subscription",
+   "investor": "Endowment client B",
+   "amount": 140000.0,
+   "units": 12969.1735,
+   "dealing_npu": 10.794828
+  },
+  {
+   "date": "2026-10-29",
+   "type": "Subscription",
+   "investor": "Family office C",
+   "amount": 36000.0,
+   "units": 3341.7752,
+   "dealing_npu": 10.772717
+  },
+  {
+   "date": "2026-10-27",
+   "type": "Subscription",
+   "investor": "Endowment client B",
+   "amount": 123000.0,
+   "units": 11447.9593,
+   "dealing_npu": 10.744273
+  },
+  {
+   "date": "2026-10-26",
+   "type": "Redemption",
+   "investor": "Wealth platform D",
+   "amount": -37000.0,
+   "units": -3461.9238,
+   "dealing_npu": 10.687699
+  },
+  {
+   "date": "2026-10-23",
+   "type": "Subscription",
+   "investor": "Endowment client B",
+   "amount": 153000.0,
+   "units": 14284.0974,
+   "dealing_npu": 10.711212
+  },
+  {
+   "date": "2026-10-22",
+   "type": "Subscription",
+   "investor": "Wealth platform D",
+   "amount": 128000.0,
+   "units": 11893.685,
+   "dealing_npu": 10.762014
+  },
+  {
+   "date": "2026-10-21",
+   "type": "Subscription",
+   "investor": "Pension client A",
+   "amount": 71000.0,
+   "units": 6632.2596,
+   "dealing_npu": 10.70525
+  },
+  {
+   "date": "2026-10-20",
+   "type": "Subscription",
+   "investor": "Family office C",
+   "amount": 115000.0,
+   "units": 10756.5361,
+   "dealing_npu": 10.691174
+  },
+  {
+   "date": "2026-10-19",
+   "type": "Redemption",
+   "investor": "Wealth platform D",
+   "amount": -34000.0,
+   "units": -3176.3093,
+   "dealing_npu": 10.704247
+  },
+  {
+   "date": "2026-10-16",
+   "type": "Redemption",
+   "investor": "Pension client A",
+   "amount": -27000.0,
+   "units": -2516.6263,
+   "dealing_npu": 10.728649
+  },
+  {
+   "date": "2026-10-15",
+   "type": "Subscription",
+   "investor": "Wealth platform D",
+   "amount": 41000.0,
+   "units": 3835.3024,
+   "dealing_npu": 10.690161
+  },
+  {
+   "date": "2026-10-12",
+   "type": "Subscription",
+   "investor": "Endowment client B",
+   "amount": 35000.0,
+   "units": 3269.8026,
+   "dealing_npu": 10.70401
+  },
+  {
+   "date": "2026-10-09",
+   "type": "Subscription",
+   "investor": "Endowment client B",
+   "amount": 126000.0,
+   "units": 11819.1074,
+   "dealing_npu": 10.660704
+  },
+  {
+   "date": "2026-10-08",
+   "type": "Subscription",
+   "investor": "Pension client A",
+   "amount": 34000.0,
+   "units": 3188.2167,
+   "dealing_npu": 10.664269
+  },
+  {
+   "date": "2026-10-07",
+   "type": "Subscription",
+   "investor": "Endowment client B",
+   "amount": 111000.0,
+   "units": 10378.1881,
+   "dealing_npu": 10.695509
+  },
+  {
+   "date": "2026-10-06",
+   "type": "Redemption",
+   "investor": "Family office C",
+   "amount": -115000.0,
+   "units": -10780.77,
+   "dealing_npu": 10.667142
+  },
+  {
+   "date": "2026-10-05",
+   "type": "Subscription",
+   "investor": "Family office C",
+   "amount": 121000.0,
+   "units": 11369.0537,
+   "dealing_npu": 10.642926
+  },
+  {
+   "date": "2026-10-01",
+   "type": "Redemption",
+   "investor": "Pension client A",
+   "amount": -51000.0,
+   "units": -4806.4959,
+   "dealing_npu": 10.61064
+  },
+  {
+   "date": "2026-09-28",
+   "type": "Subscription",
+   "investor": "Wealth platform D",
+   "amount": 138000.0,
+   "units": 12856.9571,
+   "dealing_npu": 10.733488
+  },
+  {
+   "date": "2026-09-24",
+   "type": "Subscription",
+   "investor": "Pension client A",
+   "amount": 45000.0,
+   "units": 4203.2281,
+   "dealing_npu": 10.706057
+  },
+  {
+   "date": "2026-09-23",
+   "type": "Redemption",
+   "investor": "Wealth platform D",
+   "amount": -96000.0,
+   "units": -8896.432,
+   "dealing_npu": 10.790843
+  },
+  {
+   "date": "2026-09-22",
+   "type": "Redemption",
+   "investor": "Endowment client B",
+   "amount": -147000.0,
+   "units": -13599.3985,
+   "dealing_npu": 10.809302
+  },
+  {
+   "date": "2026-09-21",
+   "type": "Redemption",
+   "investor": "Family office C",
+   "amount": -54000.0,
+   "units": -5029.453,
+   "dealing_npu": 10.736754
+  },
+  {
+   "date": "2026-09-18",
+   "type": "Subscription",
+   "investor": "Pension client A",
+   "amount": 25000.0,
+   "units": 2323.1258,
+   "dealing_npu": 10.761363
+  },
+  {
+   "date": "2026-09-17",
+   "type": "Subscription",
+   "investor": "Endowment client B",
+   "amount": 48000.0,
+   "units": 4500.2654,
+   "dealing_npu": 10.666038
+  },
+  {
+   "date": "2026-09-16",
+   "type": "Redemption",
+   "investor": "Endowment client B",
+   "amount": -38000.0,
+   "units": -3541.3003,
+   "dealing_npu": 10.730522
+  },
+  {
+   "date": "2026-09-14",
+   "type": "Redemption",
+   "investor": "Family office C",
+   "amount": -66000.0,
+   "units": -6104.6562,
+   "dealing_npu": 10.81142
+  },
+  {
+   "date": "2026-09-11",
+   "type": "Redemption",
+   "investor": "Family office C",
+   "amount": -49000.0,
+   "units": -4554.93,
+   "dealing_npu": 10.757575
+  },
+  {
+   "date": "2026-09-09",
+   "type": "Redemption",
+   "investor": "Endowment client B",
+   "amount": -104000.0,
+   "units": -9609.7153,
+   "dealing_npu": 10.822381
+  },
+  {
+   "date": "2026-09-04",
+   "type": "Subscription",
+   "investor": "Family office C",
+   "amount": 87000.0,
+   "units": 7963.2997,
+   "dealing_npu": 10.925119
+  },
+  {
+   "date": "2026-09-02",
+   "type": "Redemption",
+   "investor": "Family office C",
+   "amount": -116000.0,
+   "units": -10753.1156,
+   "dealing_npu": 10.787571
+  },
+  {
+   "date": "2026-09-01",
+   "type": "Subscription",
+   "investor": "Pension client A",
+   "amount": 62000.0,
+   "units": 5719.6641,
+   "dealing_npu": 10.839797
+  },
+  {
+   "date": "2026-08-28",
+   "type": "Redemption",
+   "investor": "Pension client A",
+   "amount": -52000.0,
+   "units": -4773.2377,
+   "dealing_npu": 10.894073
+  },
+  {
+   "date": "2026-08-27",
+   "type": "Redemption",
+   "investor": "Family office C",
+   "amount": -90000.0,
+   "units": -8314.5815,
+   "dealing_npu": 10.824357
+  },
+  {
+   "date": "2026-08-24",
+   "type": "Subscription",
+   "investor": "Wealth platform D",
+   "amount": 67000.0,
+   "units": 6200.9818,
+   "dealing_npu": 10.804741
+  },
+  {
+   "date": "2026-08-21",
+   "type": "Subscription",
+   "investor": "Pension client A",
+   "amount": 126000.0,
+   "units": 11693.9375,
+   "dealing_npu": 10.774814
+  },
+  {
+   "date": "2026-08-20",
+   "type": "Subscription",
+   "investor": "Family office C",
+   "amount": 87000.0,
+   "units": 8034.449,
+   "dealing_npu": 10.828372
+  },
+  {
+   "date": "2026-08-19",
+   "type": "Redemption",
+   "investor": "Family office C",
+   "amount": -32000.0,
+   "units": -2966.963,
+   "dealing_npu": 10.78544
+  },
+  {
+   "date": "2026-08-18",
+   "type": "Subscription",
+   "investor": "Family office C",
+   "amount": 114000.0,
+   "units": 10551.7264,
+   "dealing_npu": 10.803919
+  },
+  {
+   "date": "2026-08-17",
+   "type": "Redemption",
+   "investor": "Family office C",
+   "amount": -141000.0,
+   "units": -13017.0399,
+   "dealing_npu": 10.831956
+  }
+ ],
+ "realised": 242473.81,
+ "unrealised": -483653.51,
+ "commissions": 565.26,
+ "by_class": [
+  {
+   "asset_class": "US equity",
+   "day_pnl": -31278.99,
+   "total_pnl": -7240.93,
+   "market_value": 4293854.49
+  },
+  {
+   "asset_class": "Bonds",
+   "day_pnl": 4818.25,
+   "total_pnl": -121952.36,
+   "market_value": 2893347.27
+  },
+  {
+   "asset_class": "US equity ETF",
+   "day_pnl": 4693.32,
+   "total_pnl": 42638.79,
+   "market_value": 1849270.32
+  },
+  {
+   "asset_class": "Intl equity ETF",
+   "day_pnl": -761.79,
+   "total_pnl": 3309.4,
+   "market_value": 1249892.71
+  },
+  {
+   "asset_class": "FX cash",
+   "day_pnl": -12373.99,
+   "total_pnl": -75552.02,
+   "market_value": 1228426.84
+  },
+  {
+   "asset_class": "Commodities",
+   "day_pnl": 4944.89,
+   "total_pnl": -82382.58,
+   "market_value": 635914.16
+  }
+ ],
+ "holdings": [
+  {
+   "symbol": "XOM",
+   "name": "Exxon Mobil Corp.",
+   "asset_class": "US equity",
+   "quantity": 3923.0,
+   "price_usd": 152.539993,
+   "market_value": 598414.39,
+   "cost": 538849.8,
+   "unrealised": 59564.59,
+   "realised": 72196.23,
+   "total_pnl": 131760.82,
+   "day_pnl": -33227.81,
+   "day_return": -5.26,
+   "weight": 4.77,
+   "target": 5.0,
+   "drift": -0.23,
+   "settled_quantity": 3923.0
+  },
+  {
+   "symbol": "NVDA",
+   "name": "NVIDIA Corp.",
+   "asset_class": "US equity",
+   "quantity": 5811.0,
+   "price_usd": 127.529999,
+   "market_value": 741076.82,
+   "cost": 1000653.64,
+   "unrealised": -259576.81,
+   "realised": 26654.34,
+   "total_pnl": -232922.48,
+   "day_pnl": 11389.55,
+   "day_return": 1.56,
+   "weight": 5.9,
+   "target": 6.0,
+   "drift": -0.1,
+   "settled_quantity": 5811.0
+  },
+  {
+   "symbol": "EUR",
+   "name": "Euro cash",
+   "asset_class": "FX cash",
+   "quantity": 591000.0,
+   "price_usd": 1.076195,
+   "market_value": 636030.96,
+   "cost": 690266.47,
+   "unrealised": -54235.51,
+   "realised": 0.0,
+   "total_pnl": -54235.51,
+   "day_pnl": -7689.77,
+   "day_return": -1.19,
+   "weight": 5.07,
+   "target": 5.0,
+   "drift": 0.07,
+   "settled_quantity": 591000.0
+  },
+  {
+   "symbol": "AAPL",
+   "name": "Apple Inc.",
+   "asset_class": "US equity",
+   "quantity": 2536.0,
+   "price_usd": 338.649994,
+   "market_value": 858816.38,
+   "cost": 722314.3,
+   "unrealised": 136502.08,
+   "realised": 70451.41,
+   "total_pnl": 206953.49,
+   "day_pnl": -7050.08,
+   "day_return": -0.81,
+   "weight": 6.84,
+   "target": 7.0,
+   "drift": -0.16,
+   "settled_quantity": 2536.0
+  },
+  {
+   "symbol": "GLD",
+   "name": "SPDR Gold Shares",
+   "asset_class": "Commodities",
+   "quantity": 1866.0,
+   "price_usd": 340.790009,
+   "market_value": 635914.16,
+   "cost": 727414.28,
+   "unrealised": -91500.12,
+   "realised": 9117.54,
+   "total_pnl": -82382.58,
+   "day_pnl": 4944.89,
+   "day_return": 0.78,
+   "weight": 5.07,
+   "target": 5.0,
+   "drift": 0.07,
+   "settled_quantity": 1866.0
+  },
+  {
+   "symbol": "SPY",
+   "name": "SPDR S&P 500 ETF",
+   "asset_class": "US equity ETF",
+   "quantity": 2622.0,
+   "price_usd": 705.289978,
+   "market_value": 1849270.32,
+   "cost": 1833045.12,
+   "unrealised": 16225.2,
+   "realised": 26413.59,
+   "total_pnl": 42638.79,
+   "day_pnl": 4693.32,
+   "day_return": 0.25,
+   "weight": 14.73,
+   "target": 15.0,
+   "drift": -0.27,
+   "settled_quantity": 2622.0
+  },
+  {
+   "symbol": "GBP",
+   "name": "British pound cash",
+   "asset_class": "FX cash",
+   "quantity": 282000.0,
+   "price_usd": 1.290772,
+   "market_value": 363997.76,
+   "cost": 379399.4,
+   "unrealised": -15401.64,
+   "realised": 0.0,
+   "total_pnl": -15401.64,
+   "day_pnl": -4023.52,
+   "day_return": -1.09,
+   "weight": 2.9,
+   "target": 3.0,
+   "drift": -0.1,
+   "settled_quantity": 282000.0
+  },
+  {
+   "symbol": "MSFT",
+   "name": "Microsoft Corp.",
+   "asset_class": "US equity",
+   "quantity": 1976.0,
+   "price_usd": 439.910004,
+   "market_value": 869262.17,
+   "cost": 894605.95,
+   "unrealised": -25343.78,
+   "realised": 24814.17,
+   "total_pnl": -529.61,
+   "day_pnl": -3339.44,
+   "day_return": -0.38,
+   "weight": 6.93,
+   "target": 7.0,
+   "drift": -0.07,
+   "settled_quantity": 1976.0
+  },
+  {
+   "symbol": "TLT",
+   "name": "iShares 20+ Year Treasury Bond ETF",
+   "asset_class": "Bonds",
+   "quantity": 12486.0,
+   "price_usd": 81.779999,
+   "market_value": 1021105.06,
+   "cost": 1072599.79,
+   "unrealised": -51494.73,
+   "realised": -4309.88,
+   "total_pnl": -55804.61,
+   "day_pnl": 2871.73,
+   "day_return": 0.28,
+   "weight": 8.14,
+   "target": 8.0,
+   "drift": 0.14,
+   "settled_quantity": 12486.0
+  },
+  {
+   "symbol": "AGG",
+   "name": "iShares Core US Aggregate Bond ETF",
+   "asset_class": "Bonds",
+   "quantity": 19464.0,
+   "price_usd": 96.190002,
+   "market_value": 1872242.21,
+   "cost": 1927833.48,
+   "unrealised": -55591.27,
+   "realised": -10556.48,
+   "total_pnl": -66147.75,
+   "day_pnl": 1946.52,
+   "day_return": 0.1,
+   "weight": 14.92,
+   "target": 15.0,
+   "drift": -0.08,
+   "settled_quantity": 19464.0
+  },
+  {
+   "symbol": "GS",
+   "name": "Goldman Sachs Group Inc.",
+   "asset_class": "US equity",
+   "quantity": 794.0,
+   "price_usd": 792.530029,
+   "market_value": 629268.84,
+   "cost": 725074.92,
+   "unrealised": -95806.08,
+   "realised": 19227.4,
+   "total_pnl": -76578.68,
+   "day_pnl": 1500.67,
+   "day_return": 0.24,
+   "weight": 5.01,
+   "target": 5.0,
+   "drift": 0.01,
+   "settled_quantity": 794.0
+  },
+  {
+   "symbol": "EFA",
+   "name": "iShares MSCI EAFE ETF",
+   "asset_class": "Intl equity ETF",
+   "quantity": 12697.0,
+   "price_usd": 98.440002,
+   "market_value": 1249892.71,
+   "cost": 1252169.13,
+   "unrealised": -2276.42,
+   "realised": 5585.82,
+   "total_pnl": 3309.4,
+   "day_pnl": -761.79,
+   "day_return": -0.06,
+   "weight": 9.96,
+   "target": 10.0,
+   "drift": -0.04,
+   "settled_quantity": 12697.0
+  },
+  {
+   "symbol": "JPY",
+   "name": "Japanese yen cash",
+   "asset_class": "FX cash",
+   "quantity": 36900000.0,
+   "price_usd": 0.00619,
+   "market_value": 228398.12,
+   "cost": 234312.99,
+   "unrealised": -5914.87,
+   "realised": 0.0,
+   "total_pnl": -5914.87,
+   "day_pnl": -660.7,
+   "day_return": -0.29,
+   "weight": 1.82,
+   "target": 2.0,
+   "drift": -0.18,
+   "settled_quantity": 36900000.0
+  },
+  {
+   "symbol": "JPM",
+   "name": "JPMorgan Chase & Co.",
+   "asset_class": "US equity",
+   "quantity": 1971.0,
+   "price_usd": 302.899994,
+   "market_value": 597015.89,
+   "cost": 635820.03,
+   "unrealised": -38804.15,
+   "realised": 2879.67,
+   "total_pnl": -35924.47,
+   "day_pnl": -551.88,
+   "day_return": -0.09,
+   "weight": 4.76,
+   "target": 5.0,
+   "drift": -0.24,
+   "settled_quantity": 1971.0
+  }
+ ],
+ "series": [
+  {
+   "date": "2026-01-02",
+   "nav": 9997883.06,
+   "nav_per_unit": 9.9979,
+   "daily_pnl": -2116.94,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-01-05",
+   "nav": 10165908.97,
+   "nav_per_unit": 10.0662,
+   "daily_pnl": 69025.92,
+   "flow": 99000.0
+  },
+  {
+   "date": "2026-01-06",
+   "nav": 10097143.33,
+   "nav_per_unit": 10.0635,
+   "daily_pnl": -2765.64,
+   "flow": -66000.0
+  },
+  {
+   "date": "2026-01-07",
+   "nav": 10065699.8,
+   "nav_per_unit": 10.0321,
+   "daily_pnl": -31443.53,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-01-08",
+   "nav": 9995843.57,
+   "nav_per_unit": 10.0213,
+   "daily_pnl": -10856.23,
+   "flow": -59000.0
+  },
+  {
+   "date": "2026-01-09",
+   "nav": 10004060.49,
+   "nav_per_unit": 10.0617,
+   "daily_pnl": 40216.92,
+   "flow": -32000.0
+  },
+  {
+   "date": "2026-01-12",
+   "nav": 9927905.13,
+   "nav_per_unit": 10.0686,
+   "daily_pnl": 6844.64,
+   "flow": -83000.0
+  },
+  {
+   "date": "2026-01-13",
+   "nav": 10011318.39,
+   "nav_per_unit": 10.044,
+   "daily_pnl": -24586.75,
+   "flow": 108000.0
+  },
+  {
+   "date": "2026-01-14",
+   "nav": 9975344.9,
+   "nav_per_unit": 10.0289,
+   "daily_pnl": -14973.48,
+   "flow": -21000.0
+  },
+  {
+   "date": "2026-01-15",
+   "nav": 10000558.93,
+   "nav_per_unit": 10.0543,
+   "daily_pnl": 25214.02,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-01-16",
+   "nav": 10018794.85,
+   "nav_per_unit": 10.0385,
+   "daily_pnl": -15764.07,
+   "flow": 34000.0
+  },
+  {
+   "date": "2026-01-20",
+   "nav": 9784614.33,
+   "nav_per_unit": 9.9167,
+   "daily_pnl": -120180.53,
+   "flow": -114000.0
+  },
+  {
+   "date": "2026-01-21",
+   "nav": 9853935.06,
+   "nav_per_unit": 9.9869,
+   "daily_pnl": 69320.73,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-01-22",
+   "nav": 9875762.71,
+   "nav_per_unit": 10.0304,
+   "daily_pnl": 42827.65,
+   "flow": -21000.0
+  },
+  {
+   "date": "2026-01-23",
+   "nav": 10009203.3,
+   "nav_per_unit": 10.061,
+   "daily_pnl": 30440.59,
+   "flow": 103000.0
+  },
+  {
+   "date": "2026-01-26",
+   "nav": 10149920.98,
+   "nav_per_unit": 10.1336,
+   "daily_pnl": 72717.68,
+   "flow": 68000.0
+  },
+  {
+   "date": "2026-01-27",
+   "nav": 10237237.54,
+   "nav_per_unit": 10.1997,
+   "daily_pnl": 66316.55,
+   "flow": 21000.0
+  },
+  {
+   "date": "2026-01-28",
+   "nav": 10370568.09,
+   "nav_per_unit": 10.2316,
+   "daily_pnl": 32330.56,
+   "flow": 101000.0
+  },
+  {
+   "date": "2026-01-29",
+   "nav": 10387570.31,
+   "nav_per_unit": 10.1914,
+   "daily_pnl": -40997.79,
+   "flow": 58000.0
+  },
+  {
+   "date": "2026-01-30",
+   "nav": 10232463.17,
+   "nav_per_unit": 10.1102,
+   "daily_pnl": -82107.14,
+   "flow": -73000.0
+  },
+  {
+   "date": "2026-02-02",
+   "nav": 10182590.9,
+   "nav_per_unit": 10.0817,
+   "daily_pnl": -28872.27,
+   "flow": -21000.0
+  },
+  {
+   "date": "2026-02-03",
+   "nav": 10301128.92,
+   "nav_per_unit": 10.09,
+   "daily_pnl": 8538.03,
+   "flow": 110000.0
+  },
+  {
+   "date": "2026-02-04",
+   "nav": 10354825.04,
+   "nav_per_unit": 10.0897,
+   "daily_pnl": -303.89,
+   "flow": 54000.0
+  },
+  {
+   "date": "2026-02-05",
+   "nav": 10303759.79,
+   "nav_per_unit": 9.9821,
+   "daily_pnl": -111065.25,
+   "flow": 60000.0
+  },
+  {
+   "date": "2026-02-06",
+   "nav": 10387402.2,
+   "nav_per_unit": 10.1618,
+   "daily_pnl": 183642.41,
+   "flow": -100000.0
+  },
+  {
+   "date": "2026-02-09",
+   "nav": 10364039.05,
+   "nav_per_unit": 10.2435,
+   "daily_pnl": 82636.85,
+   "flow": -106000.0
+  },
+  {
+   "date": "2026-02-10",
+   "nav": 10467579.14,
+   "nav_per_unit": 10.2469,
+   "daily_pnl": 3540.09,
+   "flow": 100000.0
+  },
+  {
+   "date": "2026-02-11",
+   "nav": 10389005.74,
+   "nav_per_unit": 10.2454,
+   "daily_pnl": -1573.4,
+   "flow": -77000.0
+  },
+  {
+   "date": "2026-02-12",
+   "nav": 10371045.19,
+   "nav_per_unit": 10.1118,
+   "daily_pnl": -136960.56,
+   "flow": 119000.0
+  },
+  {
+   "date": "2026-02-13",
+   "nav": 10386998.03,
+   "nav_per_unit": 10.1001,
+   "daily_pnl": -12047.15,
+   "flow": 28000.0
+  },
+  {
+   "date": "2026-02-17",
+   "nav": 10329371.38,
+   "nav_per_unit": 10.1142,
+   "daily_pnl": 14373.35,
+   "flow": -72000.0
+  },
+  {
+   "date": "2026-02-18",
+   "nav": 10479375.35,
+   "nav_per_unit": 10.1705,
+   "daily_pnl": 58003.97,
+   "flow": 92000.0
+  },
+  {
+   "date": "2026-02-19",
+   "nav": 10338143.05,
+   "nav_per_unit": 10.1379,
+   "daily_pnl": -33232.3,
+   "flow": -108000.0
+  },
+  {
+   "date": "2026-02-20",
+   "nav": 10374964.54,
+   "nav_per_unit": 10.174,
+   "daily_pnl": 36821.5,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-02-23",
+   "nav": 10455231.85,
+   "nav_per_unit": 10.1403,
+   "daily_pnl": -34732.69,
+   "flow": 115000.0
+  },
+  {
+   "date": "2026-02-24",
+   "nav": 10571621.68,
+   "nav_per_unit": 10.1725,
+   "daily_pnl": 33389.83,
+   "flow": 83000.0
+  },
+  {
+   "date": "2026-02-25",
+   "nav": 10770784.6,
+   "nav_per_unit": 10.2439,
+   "daily_pnl": 75162.92,
+   "flow": 124000.0
+  },
+  {
+   "date": "2026-02-26",
+   "nav": 10743357.48,
+   "nav_per_unit": 10.2179,
+   "daily_pnl": -27427.12,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-02-27",
+   "nav": 10646584.71,
+   "nav_per_unit": 10.1258,
+   "daily_pnl": -96772.77,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-03-02",
+   "nav": 10638888.82,
+   "nav_per_unit": 10.1185,
+   "daily_pnl": -7695.89,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-03-03",
+   "nav": 10555697.04,
+   "nav_per_unit": 10.0394,
+   "daily_pnl": -83191.78,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-03-04",
+   "nav": 10578470.32,
+   "nav_per_unit": 10.061,
+   "daily_pnl": 22773.28,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-03-05",
+   "nav": 10577502.56,
+   "nav_per_unit": 9.9996,
+   "daily_pnl": -64967.77,
+   "flow": 64000.0
+  },
+  {
+   "date": "2026-03-06",
+   "nav": 10503795.81,
+   "nav_per_unit": 9.9299,
+   "daily_pnl": -73706.74,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-03-09",
+   "nav": 10558967.62,
+   "nav_per_unit": 9.9821,
+   "daily_pnl": 55171.8,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-03-10",
+   "nav": 10552000.7,
+   "nav_per_unit": 9.9755,
+   "daily_pnl": -6966.91,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-03-11",
+   "nav": 10533826.92,
+   "nav_per_unit": 9.9583,
+   "daily_pnl": -18173.78,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-03-12",
+   "nav": 10295002.04,
+   "nav_per_unit": 9.8466,
+   "daily_pnl": -116824.88,
+   "flow": -122000.0
+  },
+  {
+   "date": "2026-03-13",
+   "nav": 10157196.94,
+   "nav_per_unit": 9.7832,
+   "daily_pnl": -65805.1,
+   "flow": -72000.0
+  },
+  {
+   "date": "2026-03-16",
+   "nav": 10269592.14,
+   "nav_per_unit": 9.8623,
+   "daily_pnl": 82395.2,
+   "flow": 30000.0
+  },
+  {
+   "date": "2026-03-17",
+   "nav": 10298419.8,
+   "nav_per_unit": 9.89,
+   "daily_pnl": 28827.66,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-03-18",
+   "nav": 10229700.4,
+   "nav_per_unit": 9.7955,
+   "daily_pnl": -98719.4,
+   "flow": 30000.0
+  },
+  {
+   "date": "2026-03-19",
+   "nav": 10194564.78,
+   "nav_per_unit": 9.7618,
+   "daily_pnl": -35135.62,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-03-20",
+   "nav": 10072845.54,
+   "nav_per_unit": 9.6453,
+   "daily_pnl": -121719.24,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-03-23",
+   "nav": 10151684.9,
+   "nav_per_unit": 9.7208,
+   "daily_pnl": 78839.36,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-03-24",
+   "nav": 10186594.28,
+   "nav_per_unit": 9.7083,
+   "daily_pnl": -13090.61,
+   "flow": 48000.0
+  },
+  {
+   "date": "2026-03-25",
+   "nav": 10251791.02,
+   "nav_per_unit": 9.7704,
+   "daily_pnl": 65196.73,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-03-26",
+   "nav": 10117825.6,
+   "nav_per_unit": 9.6428,
+   "daily_pnl": -133965.41,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-03-27",
+   "nav": 10040373.38,
+   "nav_per_unit": 9.569,
+   "daily_pnl": -77452.22,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-03-30",
+   "nav": 9959204.21,
+   "nav_per_unit": 9.5765,
+   "daily_pnl": 7830.83,
+   "flow": -89000.0
+  },
+  {
+   "date": "2026-03-31",
+   "nav": 10165874.58,
+   "nav_per_unit": 9.7752,
+   "daily_pnl": 206670.37,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-04-01",
+   "nav": 10242795.09,
+   "nav_per_unit": 9.8038,
+   "daily_pnl": 29920.51,
+   "flow": 47000.0
+  },
+  {
+   "date": "2026-04-02",
+   "nav": 10223696.94,
+   "nav_per_unit": 9.8134,
+   "daily_pnl": 9901.85,
+   "flow": -29000.0
+  },
+  {
+   "date": "2026-04-06",
+   "nav": 10279234.66,
+   "nav_per_unit": 9.8311,
+   "daily_pnl": 18537.72,
+   "flow": 37000.0
+  },
+  {
+   "date": "2026-04-07",
+   "nav": 10277485.07,
+   "nav_per_unit": 9.8294,
+   "daily_pnl": -1749.58,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-04-08",
+   "nav": 10488734.49,
+   "nav_per_unit": 9.9771,
+   "daily_pnl": 155249.41,
+   "flow": 56000.0
+  },
+  {
+   "date": "2026-04-09",
+   "nav": 10529791.98,
+   "nav_per_unit": 9.9923,
+   "daily_pnl": 16057.49,
+   "flow": 25000.0
+  },
+  {
+   "date": "2026-04-10",
+   "nav": 10657040.12,
+   "nav_per_unit": 9.9944,
+   "daily_pnl": 2248.14,
+   "flow": 125000.0
+  },
+  {
+   "date": "2026-04-13",
+   "nav": 10702322.93,
+   "nav_per_unit": 10.0369,
+   "daily_pnl": 45282.8,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-04-14",
+   "nav": 10837735.41,
+   "nav_per_unit": 10.1223,
+   "daily_pnl": 91412.48,
+   "flow": 44000.0
+  },
+  {
+   "date": "2026-04-15",
+   "nav": 10888486.13,
+   "nav_per_unit": 10.1697,
+   "daily_pnl": 50750.73,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-04-16",
+   "nav": 11009538.29,
+   "nav_per_unit": 10.1855,
+   "daily_pnl": 17052.16,
+   "flow": 104000.0
+  },
+  {
+   "date": "2026-04-17",
+   "nav": 11036194.72,
+   "nav_per_unit": 10.2633,
+   "daily_pnl": 83656.43,
+   "flow": -57000.0
+  },
+  {
+   "date": "2026-04-20",
+   "nav": 11046593.34,
+   "nav_per_unit": 10.2729,
+   "daily_pnl": 10398.62,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-04-21",
+   "nav": 11005508.65,
+   "nav_per_unit": 10.1923,
+   "daily_pnl": -87084.69,
+   "flow": 46000.0
+  },
+  {
+   "date": "2026-04-22",
+   "nav": 10980824.63,
+   "nav_per_unit": 10.2702,
+   "daily_pnl": 83315.99,
+   "flow": -108000.0
+  },
+  {
+   "date": "2026-04-23",
+   "nav": 10914941.52,
+   "nav_per_unit": 10.2086,
+   "daily_pnl": -65883.12,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-04-24",
+   "nav": 10937072.37,
+   "nav_per_unit": 10.2518,
+   "daily_pnl": 46130.85,
+   "flow": -24000.0
+  },
+  {
+   "date": "2026-04-27",
+   "nav": 10954271.34,
+   "nav_per_unit": 10.2679,
+   "daily_pnl": 17198.97,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-04-28",
+   "nav": 10882110.24,
+   "nav_per_unit": 10.2555,
+   "daily_pnl": -13161.1,
+   "flow": -59000.0
+  },
+  {
+   "date": "2026-04-29",
+   "nav": 10888537.14,
+   "nav_per_unit": 10.2044,
+   "daily_pnl": -54573.1,
+   "flow": 61000.0
+  },
+  {
+   "date": "2026-04-30",
+   "nav": 10897345.07,
+   "nav_per_unit": 10.2126,
+   "daily_pnl": 8807.93,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-05-01",
+   "nav": 10827400.77,
+   "nav_per_unit": 10.2439,
+   "daily_pnl": 33055.7,
+   "flow": -103000.0
+  },
+  {
+   "date": "2026-05-04",
+   "nav": 10756305.55,
+   "nav_per_unit": 10.1767,
+   "daily_pnl": -71095.22,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-05-05",
+   "nav": 10786982.05,
+   "nav_per_unit": 10.2361,
+   "daily_pnl": 62676.5,
+   "flow": -32000.0
+  },
+  {
+   "date": "2026-05-06",
+   "nav": 10993733.86,
+   "nav_per_unit": 10.3603,
+   "daily_pnl": 131751.81,
+   "flow": 75000.0
+  },
+  {
+   "date": "2026-05-07",
+   "nav": 10937772.75,
+   "nav_per_unit": 10.3282,
+   "daily_pnl": -33961.11,
+   "flow": -22000.0
+  },
+  {
+   "date": "2026-05-08",
+   "nav": 10980119.08,
+   "nav_per_unit": 10.3682,
+   "daily_pnl": 42346.33,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-05-11",
+   "nav": 11099159.93,
+   "nav_per_unit": 10.3888,
+   "daily_pnl": 22040.84,
+   "flow": 97000.0
+  },
+  {
+   "date": "2026-05-12",
+   "nav": 10976272.75,
+   "nav_per_unit": 10.3814,
+   "daily_pnl": -7887.18,
+   "flow": -115000.0
+  },
+  {
+   "date": "2026-05-13",
+   "nav": 11006779.19,
+   "nav_per_unit": 10.4102,
+   "daily_pnl": 30506.44,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-05-14",
+   "nav": 11057731.2,
+   "nav_per_unit": 10.4584,
+   "daily_pnl": 50952.01,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-05-15",
+   "nav": 10978563.99,
+   "nav_per_unit": 10.3835,
+   "daily_pnl": -79167.21,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-05-18",
+   "nav": 11089409.18,
+   "nav_per_unit": 10.389,
+   "daily_pnl": 5845.19,
+   "flow": 105000.0
+  },
+  {
+   "date": "2026-05-19",
+   "nav": 11029172.47,
+   "nav_per_unit": 10.3326,
+   "daily_pnl": -60236.71,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-05-20",
+   "nav": 11132603.09,
+   "nav_per_unit": 10.4295,
+   "daily_pnl": 103430.62,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-05-21",
+   "nav": 11142706.43,
+   "nav_per_unit": 10.439,
+   "daily_pnl": 10103.34,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-05-22",
+   "nav": 11155838.89,
+   "nav_per_unit": 10.4513,
+   "daily_pnl": 13132.46,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-05-26",
+   "nav": 11165519.19,
+   "nav_per_unit": 10.4603,
+   "daily_pnl": 9680.3,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-05-27",
+   "nav": 11036891.49,
+   "nav_per_unit": 10.4267,
+   "daily_pnl": -35627.7,
+   "flow": -93000.0
+  },
+  {
+   "date": "2026-05-28",
+   "nav": 11091376.68,
+   "nav_per_unit": 10.4781,
+   "daily_pnl": 54485.19,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-05-29",
+   "nav": 11147176.26,
+   "nav_per_unit": 10.5309,
+   "daily_pnl": 55799.58,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-06-01",
+   "nav": 11099059.6,
+   "nav_per_unit": 10.5794,
+   "daily_pnl": 50883.34,
+   "flow": -99000.0
+  },
+  {
+   "date": "2026-06-02",
+   "nav": 11111805.41,
+   "nav_per_unit": 10.5915,
+   "daily_pnl": 12745.81,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-06-03",
+   "nav": 11123084.69,
+   "nav_per_unit": 10.4983,
+   "daily_pnl": -98720.73,
+   "flow": 110000.0
+  },
+  {
+   "date": "2026-06-04",
+   "nav": 11302744.47,
+   "nav_per_unit": 10.5766,
+   "daily_pnl": 83659.79,
+   "flow": 96000.0
+  },
+  {
+   "date": "2026-06-05",
+   "nav": 11089980.49,
+   "nav_per_unit": 10.3775,
+   "daily_pnl": -212763.98,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-06-08",
+   "nav": 11167340.56,
+   "nav_per_unit": 10.3732,
+   "daily_pnl": -4639.92,
+   "flow": 82000.0
+  },
+  {
+   "date": "2026-06-09",
+   "nav": 11103795.11,
+   "nav_per_unit": 10.3142,
+   "daily_pnl": -63545.46,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-06-10",
+   "nav": 11027299.36,
+   "nav_per_unit": 10.2082,
+   "daily_pnl": -114495.74,
+   "flow": 38000.0
+  },
+  {
+   "date": "2026-06-11",
+   "nav": 11060842.81,
+   "nav_per_unit": 10.3235,
+   "daily_pnl": 123543.44,
+   "flow": -90000.0
+  },
+  {
+   "date": "2026-06-12",
+   "nav": 11046031.86,
+   "nav_per_unit": 10.3527,
+   "daily_pnl": 31189.06,
+   "flow": -46000.0
+  },
+  {
+   "date": "2026-06-15",
+   "nav": 11150064.76,
+   "nav_per_unit": 10.4229,
+   "daily_pnl": 75032.9,
+   "flow": 29000.0
+  },
+  {
+   "date": "2026-06-16",
+   "nav": 11239599.22,
+   "nav_per_unit": 10.4336,
+   "daily_pnl": 11534.46,
+   "flow": 78000.0
+  },
+  {
+   "date": "2026-06-17",
+   "nav": 11205537.22,
+   "nav_per_unit": 10.3541,
+   "daily_pnl": -86062.0,
+   "flow": 52000.0
+  },
+  {
+   "date": "2026-06-18",
+   "nav": 11332488.53,
+   "nav_per_unit": 10.3705,
+   "daily_pnl": 17951.32,
+   "flow": 109000.0
+  },
+  {
+   "date": "2026-06-22",
+   "nav": 11292191.67,
+   "nav_per_unit": 10.3336,
+   "daily_pnl": -40296.87,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-06-23",
+   "nav": 11217702.04,
+   "nav_per_unit": 10.2654,
+   "daily_pnl": -74489.63,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-06-24",
+   "nav": 11279373.13,
+   "nav_per_unit": 10.2216,
+   "daily_pnl": -48328.91,
+   "flow": 110000.0
+  },
+  {
+   "date": "2026-06-25",
+   "nav": 11183770.86,
+   "nav_per_unit": 10.1584,
+   "daily_pnl": -69602.27,
+   "flow": -26000.0
+  },
+  {
+   "date": "2026-06-26",
+   "nav": 11287582.62,
+   "nav_per_unit": 10.1682,
+   "daily_pnl": 10811.76,
+   "flow": 93000.0
+  },
+  {
+   "date": "2026-06-29",
+   "nav": 11360068.39,
+   "nav_per_unit": 10.191,
+   "daily_pnl": 25485.77,
+   "flow": 47000.0
+  },
+  {
+   "date": "2026-06-30",
+   "nav": 11406700.18,
+   "nav_per_unit": 10.2329,
+   "daily_pnl": 46631.8,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-07-01",
+   "nav": 11474613.04,
+   "nav_per_unit": 10.2471,
+   "daily_pnl": 15912.86,
+   "flow": 52000.0
+  },
+  {
+   "date": "2026-07-02",
+   "nav": 11547955.85,
+   "nav_per_unit": 10.3126,
+   "daily_pnl": 73342.8,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-07-06",
+   "nav": 11710352.0,
+   "nav_per_unit": 10.3714,
+   "daily_pnl": 66396.15,
+   "flow": 96000.0
+  },
+  {
+   "date": "2026-07-07",
+   "nav": 11654002.14,
+   "nav_per_unit": 10.3497,
+   "daily_pnl": -24349.85,
+   "flow": -32000.0
+  },
+  {
+   "date": "2026-07-08",
+   "nav": 11652290.44,
+   "nav_per_unit": 10.3225,
+   "daily_pnl": -30711.71,
+   "flow": 29000.0
+  },
+  {
+   "date": "2026-07-09",
+   "nav": 11796364.37,
+   "nav_per_unit": 10.3613,
+   "daily_pnl": 44073.94,
+   "flow": 100000.0
+  },
+  {
+   "date": "2026-07-10",
+   "nav": 11872344.09,
+   "nav_per_unit": 10.4007,
+   "daily_pnl": 44979.72,
+   "flow": 31000.0
+  },
+  {
+   "date": "2026-07-13",
+   "nav": 11708413.37,
+   "nav_per_unit": 10.3583,
+   "daily_pnl": -47930.72,
+   "flow": -116000.0
+  },
+  {
+   "date": "2026-07-14",
+   "nav": 11862027.29,
+   "nav_per_unit": 10.4504,
+   "daily_pnl": 104613.93,
+   "flow": 49000.0
+  },
+  {
+   "date": "2026-07-15",
+   "nav": 11881959.79,
+   "nav_per_unit": 10.5319,
+   "daily_pnl": 91932.49,
+   "flow": -72000.0
+  },
+  {
+   "date": "2026-07-16",
+   "nav": 11700862.82,
+   "nav_per_unit": 10.4906,
+   "daily_pnl": -46096.96,
+   "flow": -135000.0
+  },
+  {
+   "date": "2026-07-17",
+   "nav": 11727818.72,
+   "nav_per_unit": 10.4371,
+   "daily_pnl": -60044.1,
+   "flow": 87000.0
+  },
+  {
+   "date": "2026-07-20",
+   "nav": 11698715.71,
+   "nav_per_unit": 10.4112,
+   "daily_pnl": -29103.01,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-07-21",
+   "nav": 11918857.15,
+   "nav_per_unit": 10.4853,
+   "daily_pnl": 84141.44,
+   "flow": 136000.0
+  },
+  {
+   "date": "2026-07-22",
+   "nav": 12047898.25,
+   "nav_per_unit": 10.501,
+   "daily_pnl": 18041.1,
+   "flow": 111000.0
+  },
+  {
+   "date": "2026-07-23",
+   "nav": 11986715.79,
+   "nav_per_unit": 10.4157,
+   "daily_pnl": -98182.45,
+   "flow": 37000.0
+  },
+  {
+   "date": "2026-07-24",
+   "nav": 11984897.01,
+   "nav_per_unit": 10.4402,
+   "daily_pnl": 28181.22,
+   "flow": -30000.0
+  },
+  {
+   "date": "2026-07-27",
+   "nav": 11986014.51,
+   "nav_per_unit": 10.4412,
+   "daily_pnl": 1117.5,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-07-28",
+   "nav": 11862198.79,
+   "nav_per_unit": 10.4484,
+   "daily_pnl": 8184.28,
+   "flow": -132000.0
+  },
+  {
+   "date": "2026-07-29",
+   "nav": 11826542.88,
+   "nav_per_unit": 10.3403,
+   "daily_pnl": -123655.91,
+   "flow": 88000.0
+  },
+  {
+   "date": "2026-07-30",
+   "nav": 12207282.7,
+   "nav_per_unit": 10.5589,
+   "daily_pnl": 252739.83,
+   "flow": 128000.0
+  },
+  {
+   "date": "2026-07-31",
+   "nav": 12315022.48,
+   "nav_per_unit": 10.5347,
+   "daily_pnl": -28260.22,
+   "flow": 136000.0
+  },
+  {
+   "date": "2026-08-03",
+   "nav": 12404731.76,
+   "nav_per_unit": 10.6115,
+   "daily_pnl": 89709.28,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-08-04",
+   "nav": 12634141.22,
+   "nav_per_unit": 10.7213,
+   "daily_pnl": 129409.47,
+   "flow": 100000.0
+  },
+  {
+   "date": "2026-08-05",
+   "nav": 12682618.2,
+   "nav_per_unit": 10.7624,
+   "daily_pnl": 48476.97,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-08-06",
+   "nav": 12686220.96,
+   "nav_per_unit": 10.7655,
+   "daily_pnl": 3602.76,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-08-07",
+   "nav": 12680534.19,
+   "nav_per_unit": 10.8186,
+   "daily_pnl": 62313.22,
+   "flow": -68000.0
+  },
+  {
+   "date": "2026-08-10",
+   "nav": 12671004.84,
+   "nav_per_unit": 10.8105,
+   "daily_pnl": -9529.35,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-08-11",
+   "nav": 12746907.48,
+   "nav_per_unit": 10.7969,
+   "daily_pnl": -16097.35,
+   "flow": 92000.0
+  },
+  {
+   "date": "2026-08-12",
+   "nav": 12765268.38,
+   "nav_per_unit": 10.8124,
+   "daily_pnl": 18360.9,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-08-13",
+   "nav": 12796947.0,
+   "nav_per_unit": 10.8393,
+   "daily_pnl": 31678.62,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-08-14",
+   "nav": 12662412.49,
+   "nav_per_unit": 10.832,
+   "daily_pnl": -8534.52,
+   "flow": -126000.0
+  },
+  {
+   "date": "2026-08-17",
+   "nav": 12489003.14,
+   "nav_per_unit": 10.8039,
+   "daily_pnl": -32409.35,
+   "flow": -141000.0
+  },
+  {
+   "date": "2026-08-18",
+   "nav": 12581446.2,
+   "nav_per_unit": 10.7854,
+   "daily_pnl": -21556.94,
+   "flow": 114000.0
+  },
+  {
+   "date": "2026-08-19",
+   "nav": 12599400.06,
+   "nav_per_unit": 10.8284,
+   "daily_pnl": 49953.86,
+   "flow": -32000.0
+  },
+  {
+   "date": "2026-08-20",
+   "nav": 12623652.35,
+   "nav_per_unit": 10.7748,
+   "daily_pnl": -62747.7,
+   "flow": 87000.0
+  },
+  {
+   "date": "2026-08-21",
+   "nav": 12785064.2,
+   "nav_per_unit": 10.8047,
+   "daily_pnl": 35411.85,
+   "flow": 126000.0
+  },
+  {
+   "date": "2026-08-24",
+   "nav": 12850640.35,
+   "nav_per_unit": 10.8035,
+   "daily_pnl": -1423.85,
+   "flow": 67000.0
+  },
+  {
+   "date": "2026-08-25",
+   "nav": 12911430.21,
+   "nav_per_unit": 10.8546,
+   "daily_pnl": 60789.86,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-08-26",
+   "nav": 12875397.68,
+   "nav_per_unit": 10.8244,
+   "daily_pnl": -36032.53,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-08-27",
+   "nav": 12867743.93,
+   "nav_per_unit": 10.8941,
+   "daily_pnl": 82346.25,
+   "flow": -90000.0
+  },
+  {
+   "date": "2026-08-28",
+   "nav": 12774024.22,
+   "nav_per_unit": 10.8586,
+   "daily_pnl": -41719.71,
+   "flow": -52000.0
+  },
+  {
+   "date": "2026-08-31",
+   "nav": 12751894.23,
+   "nav_per_unit": 10.8398,
+   "daily_pnl": -22129.99,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-09-01",
+   "nav": 12752156.94,
+   "nav_per_unit": 10.7876,
+   "daily_pnl": -61737.29,
+   "flow": 62000.0
+  },
+  {
+   "date": "2026-09-02",
+   "nav": 12678043.73,
+   "nav_per_unit": 10.8233,
+   "daily_pnl": 41886.8,
+   "flow": -116000.0
+  },
+  {
+   "date": "2026-09-03",
+   "nav": 12797275.71,
+   "nav_per_unit": 10.9251,
+   "daily_pnl": 119231.97,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-09-04",
+   "nav": 12833095.59,
+   "nav_per_unit": 10.8817,
+   "daily_pnl": -51180.12,
+   "flow": 87000.0
+  },
+  {
+   "date": "2026-09-08",
+   "nav": 12763113.69,
+   "nav_per_unit": 10.8224,
+   "daily_pnl": -69981.9,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-09-09",
+   "nav": 12629887.76,
+   "nav_per_unit": 10.7974,
+   "daily_pnl": -29225.93,
+   "flow": -104000.0
+  },
+  {
+   "date": "2026-09-10",
+   "nav": 12583308.88,
+   "nav_per_unit": 10.7576,
+   "daily_pnl": -46578.88,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-09-11",
+   "nav": 12597046.84,
+   "nav_per_unit": 10.8114,
+   "daily_pnl": 62737.96,
+   "flow": -49000.0
+  },
+  {
+   "date": "2026-09-14",
+   "nav": 12458999.86,
+   "nav_per_unit": 10.7493,
+   "daily_pnl": -72046.98,
+   "flow": -66000.0
+  },
+  {
+   "date": "2026-09-15",
+   "nav": 12437281.45,
+   "nav_per_unit": 10.7305,
+   "daily_pnl": -21718.41,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-09-16",
+   "nav": 12324769.21,
+   "nav_per_unit": 10.666,
+   "daily_pnl": -74512.24,
+   "flow": -38000.0
+  },
+  {
+   "date": "2026-09-17",
+   "nav": 12483348.05,
+   "nav_per_unit": 10.7614,
+   "daily_pnl": 110578.84,
+   "flow": 48000.0
+  },
+  {
+   "date": "2026-09-18",
+   "nav": 12479744.19,
+   "nav_per_unit": 10.7368,
+   "daily_pnl": -28603.86,
+   "flow": 25000.0
+  },
+  {
+   "date": "2026-09-21",
+   "nav": 12509704.02,
+   "nav_per_unit": 10.8093,
+   "daily_pnl": 83959.82,
+   "flow": -54000.0
+  },
+  {
+   "date": "2026-09-22",
+   "nav": 12341592.69,
+   "nav_per_unit": 10.7908,
+   "daily_pnl": -21111.33,
+   "flow": -147000.0
+  },
+  {
+   "date": "2026-09-23",
+   "nav": 12149376.66,
+   "nav_per_unit": 10.7061,
+   "daily_pnl": -96216.03,
+   "flow": -96000.0
+  },
+  {
+   "date": "2026-09-24",
+   "nav": 12144154.87,
+   "nav_per_unit": 10.662,
+   "daily_pnl": -50221.8,
+   "flow": 45000.0
+  },
+  {
+   "date": "2026-09-25",
+   "nav": 12225621.3,
+   "nav_per_unit": 10.7335,
+   "daily_pnl": 81466.43,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-09-28",
+   "nav": 12281422.1,
+   "nav_per_unit": 10.6621,
+   "daily_pnl": -82199.19,
+   "flow": 138000.0
+  },
+  {
+   "date": "2026-09-29",
+   "nav": 12239008.33,
+   "nav_per_unit": 10.6253,
+   "daily_pnl": -42413.77,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-09-30",
+   "nav": 12222116.05,
+   "nav_per_unit": 10.6106,
+   "daily_pnl": -16892.29,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-10-01",
+   "nav": 12168579.33,
+   "nav_per_unit": 10.6084,
+   "daily_pnl": -2536.71,
+   "flow": -51000.0
+  },
+  {
+   "date": "2026-10-02",
+   "nav": 12208149.96,
+   "nav_per_unit": 10.6429,
+   "daily_pnl": 39570.62,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-10-05",
+   "nav": 12357201.93,
+   "nav_per_unit": 10.6671,
+   "daily_pnl": 28051.97,
+   "flow": 121000.0
+  },
+  {
+   "date": "2026-10-06",
+   "nav": 12274757.44,
+   "nav_per_unit": 10.6955,
+   "daily_pnl": 32555.51,
+   "flow": -115000.0
+  },
+  {
+   "date": "2026-10-07",
+   "nav": 12349580.58,
+   "nav_per_unit": 10.6643,
+   "daily_pnl": -36176.86,
+   "flow": 111000.0
+  },
+  {
+   "date": "2026-10-08",
+   "nav": 12379440.63,
+   "nav_per_unit": 10.6607,
+   "daily_pnl": -4139.95,
+   "flow": 34000.0
+  },
+  {
+   "date": "2026-10-09",
+   "nav": 12556241.02,
+   "nav_per_unit": 10.704,
+   "daily_pnl": 50800.39,
+   "flow": 126000.0
+  },
+  {
+   "date": "2026-10-12",
+   "nav": 12608974.44,
+   "nav_per_unit": 10.7191,
+   "daily_pnl": 17733.43,
+   "flow": 35000.0
+  },
+  {
+   "date": "2026-10-13",
+   "nav": 12626623.64,
+   "nav_per_unit": 10.7341,
+   "daily_pnl": 17649.19,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-10-14",
+   "nav": 12574950.25,
+   "nav_per_unit": 10.6902,
+   "daily_pnl": -51673.39,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-10-15",
+   "nav": 12661371.46,
+   "nav_per_unit": 10.7286,
+   "daily_pnl": 45421.22,
+   "flow": 41000.0
+  },
+  {
+   "date": "2026-10-16",
+   "nav": 12605635.54,
+   "nav_per_unit": 10.7042,
+   "daily_pnl": -28735.92,
+   "flow": -27000.0
+  },
+  {
+   "date": "2026-10-19",
+   "nav": 12556281.63,
+   "nav_per_unit": 10.6912,
+   "daily_pnl": -15353.91,
+   "flow": -34000.0
+  },
+  {
+   "date": "2026-10-20",
+   "nav": 12687964.95,
+   "nav_per_unit": 10.7053,
+   "daily_pnl": 16683.32,
+   "flow": 115000.0
+  },
+  {
+   "date": "2026-10-21",
+   "nav": 12826617.74,
+   "nav_per_unit": 10.762,
+   "daily_pnl": 67652.8,
+   "flow": 71000.0
+  },
+  {
+   "date": "2026-10-22",
+   "nav": 12893466.46,
+   "nav_per_unit": 10.7112,
+   "daily_pnl": -61151.29,
+   "flow": 128000.0
+  },
+  {
+   "date": "2026-10-23",
+   "nav": 13017826.76,
+   "nav_per_unit": 10.6877,
+   "daily_pnl": -28639.7,
+   "flow": 153000.0
+  },
+  {
+   "date": "2026-10-26",
+   "nav": 13049539.11,
+   "nav_per_unit": 10.7443,
+   "daily_pnl": 68712.35,
+   "flow": -37000.0
+  },
+  {
+   "date": "2026-10-27",
+   "nav": 13208552.59,
+   "nav_per_unit": 10.7736,
+   "daily_pnl": 36013.48,
+   "flow": 123000.0
+  },
+  {
+   "date": "2026-10-28",
+   "nav": 13207412.27,
+   "nav_per_unit": 10.7727,
+   "daily_pnl": -1140.33,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-10-29",
+   "nav": 13270594.01,
+   "nav_per_unit": 10.7948,
+   "daily_pnl": 27181.74,
+   "flow": 36000.0
+  },
+  {
+   "date": "2026-10-30",
+   "nav": 13272244.88,
+   "nav_per_unit": 10.6835,
+   "daily_pnl": -138349.13,
+   "flow": 140000.0
+  },
+  {
+   "date": "2026-11-02",
+   "nav": 13201261.0,
+   "nav_per_unit": 10.6263,
+   "daily_pnl": -70983.87,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-11-03",
+   "nav": 13131819.3,
+   "nav_per_unit": 10.6219,
+   "daily_pnl": -5441.7,
+   "flow": -64000.0
+  },
+  {
+   "date": "2026-11-04",
+   "nav": 13279573.96,
+   "nav_per_unit": 10.7957,
+   "daily_pnl": 213754.66,
+   "flow": -66000.0
+  },
+  {
+   "date": "2026-11-05",
+   "nav": 12964048.21,
+   "nav_per_unit": 10.5392,
+   "daily_pnl": -315525.75,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-11-06",
+   "nav": 12838672.59,
+   "nav_per_unit": 10.5323,
+   "daily_pnl": -8375.62,
+   "flow": -117000.0
+  },
+  {
+   "date": "2026-11-09",
+   "nav": 12836182.59,
+   "nav_per_unit": 10.6506,
+   "daily_pnl": 142510.0,
+   "flow": -145000.0
+  },
+  {
+   "date": "2026-11-10",
+   "nav": 12717897.82,
+   "nav_per_unit": 10.5524,
+   "daily_pnl": -118284.77,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-11-11",
+   "nav": 12882128.57,
+   "nav_per_unit": 10.6003,
+   "daily_pnl": 58230.75,
+   "flow": 106000.0
+  },
+  {
+   "date": "2026-11-12",
+   "nav": 12808996.47,
+   "nav_per_unit": 10.5189,
+   "daily_pnl": -99132.1,
+   "flow": 26000.0
+  },
+  {
+   "date": "2026-11-13",
+   "nav": 12795624.04,
+   "nav_per_unit": 10.5079,
+   "daily_pnl": -13372.43,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-11-16",
+   "nav": 12784245.91,
+   "nav_per_unit": 10.381,
+   "daily_pnl": -156378.14,
+   "flow": 145000.0
+  },
+  {
+   "date": "2026-11-17",
+   "nav": 12750799.45,
+   "nav_per_unit": 10.3143,
+   "daily_pnl": -82446.46,
+   "flow": 49000.0
+  },
+  {
+   "date": "2026-11-18",
+   "nav": 12730254.48,
+   "nav_per_unit": 10.2486,
+   "daily_pnl": -81544.97,
+   "flow": 61000.0
+  },
+  {
+   "date": "2026-11-19",
+   "nav": 12622452.69,
+   "nav_per_unit": 10.1284,
+   "daily_pnl": -149801.79,
+   "flow": 42000.0
+  },
+  {
+   "date": "2026-11-20",
+   "nav": 12316687.0,
+   "nav_per_unit": 9.8831,
+   "daily_pnl": -305765.69,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-11-23",
+   "nav": 12871763.89,
+   "nav_per_unit": 10.2272,
+   "daily_pnl": 433076.89,
+   "flow": 122000.0
+  },
+  {
+   "date": "2026-11-24",
+   "nav": 12807261.69,
+   "nav_per_unit": 10.1759,
+   "daily_pnl": -64502.2,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-11-25",
+   "nav": 12788632.38,
+   "nav_per_unit": 10.1611,
+   "daily_pnl": -18629.31,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-11-27",
+   "nav": 12933220.5,
+   "nav_per_unit": 10.2336,
+   "daily_pnl": 91588.12,
+   "flow": 53000.0
+  },
+  {
+   "date": "2026-11-30",
+   "nav": 13012016.99,
+   "nav_per_unit": 10.2437,
+   "daily_pnl": 12796.49,
+   "flow": 66000.0
+  },
+  {
+   "date": "2026-12-01",
+   "nav": 13042209.21,
+   "nav_per_unit": 10.2344,
+   "daily_pnl": -11807.78,
+   "flow": 42000.0
+  },
+  {
+   "date": "2026-12-02",
+   "nav": 12955306.08,
+   "nav_per_unit": 10.2305,
+   "daily_pnl": -4903.13,
+   "flow": -82000.0
+  },
+  {
+   "date": "2026-12-03",
+   "nav": 12920521.94,
+   "nav_per_unit": 10.2031,
+   "daily_pnl": -34784.14,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-12-04",
+   "nav": 12689705.29,
+   "nav_per_unit": 10.1005,
+   "daily_pnl": -128816.65,
+   "flow": -102000.0
+  },
+  {
+   "date": "2026-12-07",
+   "nav": 12584224.64,
+   "nav_per_unit": 10.057,
+   "daily_pnl": -54480.65,
+   "flow": -51000.0
+  },
+  {
+   "date": "2026-12-08",
+   "nav": 12576217.98,
+   "nav_per_unit": 10.0947,
+   "daily_pnl": 46993.34,
+   "flow": -55000.0
+  },
+  {
+   "date": "2026-12-09",
+   "nav": 12600806.62,
+   "nav_per_unit": 10.1144,
+   "daily_pnl": 24588.64,
+   "flow": 0.0
+  },
+  {
+   "date": "2026-12-10",
+   "nav": 12468778.63,
+   "nav_per_unit": 9.907,
+   "daily_pnl": -261028.0,
+   "flow": 129000.0
+  },
+  {
+   "date": "2026-12-11",
+   "nav": 12551820.32,
+   "nav_per_unit": 9.8835,
+   "daily_pnl": -29958.31,
+   "flow": 113000.0
+  }
+ ]
+}

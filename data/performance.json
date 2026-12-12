@@ -1,0 +1,1597 @@
+{
+ "since": "2026-01-02",
+ "benchmark": "60% SPY / 40% AGG, rebalanced daily",
+ "stats": {
+  "fund_return": -1.17,
+  "benchmark_return": 0.69,
+  "active_return": -1.85,
+  "annualised_return": null,
+  "volatility": 10.92,
+  "sharpe": -0.43,
+  "max_drawdown": -9.54,
+  "tracking_error": 4.24,
+  "information_ratio": -0.44,
+  "beta": 1.01,
+  "best_day": 3.48,
+  "worst_day": -2.42,
+  "risk_free_assumed": 4.0
+ },
+ "series": [
+  {
+   "date": "2026-01-02",
+   "fund": -0.021,
+   "benchmark": 0.0,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-01-05",
+   "fund": 0.662,
+   "benchmark": 0.476,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-01-06",
+   "fund": 0.635,
+   "benchmark": 0.826,
+   "drawdown": -0.027
+  },
+  {
+   "date": "2026-01-07",
+   "fund": 0.321,
+   "benchmark": 0.672,
+   "drawdown": -0.339
+  },
+  {
+   "date": "2026-01-08",
+   "fund": 0.213,
+   "benchmark": 0.593,
+   "drawdown": -0.447
+  },
+  {
+   "date": "2026-01-09",
+   "fund": 0.617,
+   "benchmark": 1.081,
+   "drawdown": -0.045
+  },
+  {
+   "date": "2026-01-12",
+   "fund": 0.686,
+   "benchmark": 1.156,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-01-13",
+   "fund": 0.44,
+   "benchmark": 1.071,
+   "drawdown": -0.245
+  },
+  {
+   "date": "2026-01-14",
+   "fund": 0.289,
+   "benchmark": 0.833,
+   "drawdown": -0.395
+  },
+  {
+   "date": "2026-01-15",
+   "fund": 0.543,
+   "benchmark": 0.946,
+   "drawdown": -0.143
+  },
+  {
+   "date": "2026-01-16",
+   "fund": 0.385,
+   "benchmark": 0.827,
+   "drawdown": -0.3
+  },
+  {
+   "date": "2026-01-20",
+   "fund": -0.833,
+   "benchmark": -0.558,
+   "drawdown": -1.509
+  },
+  {
+   "date": "2026-01-21",
+   "fund": -0.131,
+   "benchmark": 0.262,
+   "drawdown": -0.812
+  },
+  {
+   "date": "2026-01-22",
+   "fund": 0.304,
+   "benchmark": 0.584,
+   "drawdown": -0.38
+  },
+  {
+   "date": "2026-01-23",
+   "fund": 0.61,
+   "benchmark": 0.642,
+   "drawdown": -0.076
+  },
+  {
+   "date": "2026-01-26",
+   "fund": 1.336,
+   "benchmark": 1.009,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-01-27",
+   "fund": 1.997,
+   "benchmark": 1.223,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-01-28",
+   "fund": 2.316,
+   "benchmark": 1.2,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-01-29",
+   "fund": 1.914,
+   "benchmark": 1.08,
+   "drawdown": -0.393
+  },
+  {
+   "date": "2026-01-30",
+   "fund": 1.102,
+   "benchmark": 0.891,
+   "drawdown": -1.186
+  },
+  {
+   "date": "2026-02-02",
+   "fund": 0.817,
+   "benchmark": 1.015,
+   "drawdown": -1.465
+  },
+  {
+   "date": "2026-02-03",
+   "fund": 0.9,
+   "benchmark": 0.506,
+   "drawdown": -1.384
+  },
+  {
+   "date": "2026-02-04",
+   "fund": 0.897,
+   "benchmark": 0.19,
+   "drawdown": -1.387
+  },
+  {
+   "date": "2026-02-05",
+   "fund": -0.179,
+   "benchmark": -0.388,
+   "drawdown": -2.438
+  },
+  {
+   "date": "2026-02-06",
+   "fund": 1.618,
+   "benchmark": 0.783,
+   "drawdown": -0.682
+  },
+  {
+   "date": "2026-02-09",
+   "fund": 2.435,
+   "benchmark": 1.086,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-02-10",
+   "fund": 2.469,
+   "benchmark": 1.043,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-02-11",
+   "fund": 2.454,
+   "benchmark": 0.937,
+   "drawdown": -0.015
+  },
+  {
+   "date": "2026-02-12",
+   "fund": 1.118,
+   "benchmark": 0.182,
+   "drawdown": -1.318
+  },
+  {
+   "date": "2026-02-13",
+   "fund": 1.001,
+   "benchmark": 0.352,
+   "drawdown": -1.433
+  },
+  {
+   "date": "2026-02-17",
+   "fund": 1.142,
+   "benchmark": 0.453,
+   "drawdown": -1.295
+  },
+  {
+   "date": "2026-02-18",
+   "fund": 1.705,
+   "benchmark": 0.701,
+   "drawdown": -0.746
+  },
+  {
+   "date": "2026-02-19",
+   "fund": 1.379,
+   "benchmark": 0.55,
+   "drawdown": -1.064
+  },
+  {
+   "date": "2026-02-20",
+   "fund": 1.74,
+   "benchmark": 0.994,
+   "drawdown": -0.712
+  },
+  {
+   "date": "2026-02-23",
+   "fund": 1.403,
+   "benchmark": 0.455,
+   "drawdown": -1.04
+  },
+  {
+   "date": "2026-02-24",
+   "fund": 1.725,
+   "benchmark": 0.89,
+   "drawdown": -0.727
+  },
+  {
+   "date": "2026-02-25",
+   "fund": 2.439,
+   "benchmark": 1.38,
+   "drawdown": -0.029
+  },
+  {
+   "date": "2026-02-26",
+   "fund": 2.179,
+   "benchmark": 1.107,
+   "drawdown": -0.284
+  },
+  {
+   "date": "2026-02-27",
+   "fund": 1.258,
+   "benchmark": 0.895,
+   "drawdown": -1.182
+  },
+  {
+   "date": "2026-03-02",
+   "fund": 1.185,
+   "benchmark": 0.643,
+   "drawdown": -1.253
+  },
+  {
+   "date": "2026-03-03",
+   "fund": 0.394,
+   "benchmark": 0.067,
+   "drawdown": -2.026
+  },
+  {
+   "date": "2026-03-04",
+   "fund": 0.61,
+   "benchmark": 0.475,
+   "drawdown": -1.814
+  },
+  {
+   "date": "2026-03-05",
+   "fund": -0.004,
+   "benchmark": 0.023,
+   "drawdown": -2.414
+  },
+  {
+   "date": "2026-03-06",
+   "fund": -0.701,
+   "benchmark": -0.812,
+   "drawdown": -3.094
+  },
+  {
+   "date": "2026-03-09",
+   "fund": -0.179,
+   "benchmark": -0.164,
+   "drawdown": -2.585
+  },
+  {
+   "date": "2026-03-10",
+   "fund": -0.245,
+   "benchmark": -0.391,
+   "drawdown": -2.649
+  },
+  {
+   "date": "2026-03-11",
+   "fund": -0.417,
+   "benchmark": -0.645,
+   "drawdown": -2.816
+  },
+  {
+   "date": "2026-03-12",
+   "fund": -1.534,
+   "benchmark": -1.698,
+   "drawdown": -3.907
+  },
+  {
+   "date": "2026-03-13",
+   "fund": -2.168,
+   "benchmark": -2.064,
+   "drawdown": -4.525
+  },
+  {
+   "date": "2026-03-16",
+   "fund": -1.377,
+   "benchmark": -1.312,
+   "drawdown": -3.753
+  },
+  {
+   "date": "2026-03-17",
+   "fund": -1.1,
+   "benchmark": -1.077,
+   "drawdown": -3.483
+  },
+  {
+   "date": "2026-03-18",
+   "fund": -2.045,
+   "benchmark": -2.071,
+   "drawdown": -4.406
+  },
+  {
+   "date": "2026-03-19",
+   "fund": -2.382,
+   "benchmark": -2.173,
+   "drawdown": -4.734
+  },
+  {
+   "date": "2026-03-20",
+   "fund": -3.547,
+   "benchmark": -3.498,
+   "drawdown": -5.871
+  },
+  {
+   "date": "2026-03-23",
+   "fund": -2.792,
+   "benchmark": -2.746,
+   "drawdown": -5.135
+  },
+  {
+   "date": "2026-03-24",
+   "fund": -2.917,
+   "benchmark": -3.047,
+   "drawdown": -5.256
+  },
+  {
+   "date": "2026-03-25",
+   "fund": -2.296,
+   "benchmark": -2.586,
+   "drawdown": -4.65
+  },
+  {
+   "date": "2026-03-26",
+   "fund": -3.572,
+   "benchmark": -3.85,
+   "drawdown": -5.896
+  },
+  {
+   "date": "2026-03-27",
+   "fund": -4.31,
+   "benchmark": -4.837,
+   "drawdown": -6.616
+  },
+  {
+   "date": "2026-03-30",
+   "fund": -4.235,
+   "benchmark": -4.835,
+   "drawdown": -6.543
+  },
+  {
+   "date": "2026-03-31",
+   "fund": -2.248,
+   "benchmark": -3.087,
+   "drawdown": -4.603
+  },
+  {
+   "date": "2026-04-01",
+   "fund": -1.962,
+   "benchmark": -2.754,
+   "drawdown": -4.324
+  },
+  {
+   "date": "2026-04-02",
+   "fund": -1.866,
+   "benchmark": -2.611,
+   "drawdown": -4.231
+  },
+  {
+   "date": "2026-04-06",
+   "fund": -1.689,
+   "benchmark": -2.406,
+   "drawdown": -4.058
+  },
+  {
+   "date": "2026-04-07",
+   "fund": -1.706,
+   "benchmark": -2.333,
+   "drawdown": -4.075
+  },
+  {
+   "date": "2026-04-08",
+   "fund": -0.229,
+   "benchmark": -0.738,
+   "drawdown": -2.633
+  },
+  {
+   "date": "2026-04-09",
+   "fund": -0.077,
+   "benchmark": -0.37,
+   "drawdown": -2.485
+  },
+  {
+   "date": "2026-04-10",
+   "fund": -0.056,
+   "benchmark": -0.478,
+   "drawdown": -2.464
+  },
+  {
+   "date": "2026-04-13",
+   "fund": 0.369,
+   "benchmark": 0.186,
+   "drawdown": -2.05
+  },
+  {
+   "date": "2026-04-14",
+   "fund": 1.223,
+   "benchmark": 1.023,
+   "drawdown": -1.216
+  },
+  {
+   "date": "2026-04-15",
+   "fund": 1.697,
+   "benchmark": 1.436,
+   "drawdown": -0.754
+  },
+  {
+   "date": "2026-04-16",
+   "fund": 1.855,
+   "benchmark": 1.529,
+   "drawdown": -0.6
+  },
+  {
+   "date": "2026-04-17",
+   "fund": 2.633,
+   "benchmark": 2.416,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-04-20",
+   "fund": 2.729,
+   "benchmark": 2.289,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-04-21",
+   "fund": 1.923,
+   "benchmark": 1.736,
+   "drawdown": -0.785
+  },
+  {
+   "date": "2026-04-22",
+   "fund": 2.702,
+   "benchmark": 2.411,
+   "drawdown": -0.027
+  },
+  {
+   "date": "2026-04-23",
+   "fund": 2.086,
+   "benchmark": 2.107,
+   "drawdown": -0.626
+  },
+  {
+   "date": "2026-04-24",
+   "fund": 2.518,
+   "benchmark": 2.639,
+   "drawdown": -0.205
+  },
+  {
+   "date": "2026-04-27",
+   "fund": 2.679,
+   "benchmark": 2.683,
+   "drawdown": -0.049
+  },
+  {
+   "date": "2026-04-28",
+   "fund": 2.555,
+   "benchmark": 2.367,
+   "drawdown": -0.169
+  },
+  {
+   "date": "2026-04-29",
+   "fund": 2.044,
+   "benchmark": 2.176,
+   "drawdown": -0.667
+  },
+  {
+   "date": "2026-04-30",
+   "fund": 2.126,
+   "benchmark": 2.844,
+   "drawdown": -0.587
+  },
+  {
+   "date": "2026-05-01",
+   "fund": 2.439,
+   "benchmark": 2.932,
+   "drawdown": -0.282
+  },
+  {
+   "date": "2026-05-04",
+   "fund": 1.767,
+   "benchmark": 2.577,
+   "drawdown": -0.937
+  },
+  {
+   "date": "2026-05-05",
+   "fund": 2.361,
+   "benchmark": 3.145,
+   "drawdown": -0.358
+  },
+  {
+   "date": "2026-05-06",
+   "fund": 3.603,
+   "benchmark": 4.181,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-05-07",
+   "fund": 3.282,
+   "benchmark": 3.888,
+   "drawdown": -0.31
+  },
+  {
+   "date": "2026-05-08",
+   "fund": 3.682,
+   "benchmark": 4.5,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-05-11",
+   "fund": 3.888,
+   "benchmark": 4.533,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-05-12",
+   "fund": 3.814,
+   "benchmark": 4.315,
+   "drawdown": -0.072
+  },
+  {
+   "date": "2026-05-13",
+   "fund": 4.102,
+   "benchmark": 4.682,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-05-14",
+   "fund": 4.584,
+   "benchmark": 5.165,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-05-15",
+   "fund": 3.835,
+   "benchmark": 4.142,
+   "drawdown": -0.716
+  },
+  {
+   "date": "2026-05-18",
+   "fund": 3.89,
+   "benchmark": 4.094,
+   "drawdown": -0.664
+  },
+  {
+   "date": "2026-05-19",
+   "fund": 3.326,
+   "benchmark": 3.516,
+   "drawdown": -1.203
+  },
+  {
+   "date": "2026-05-20",
+   "fund": 4.295,
+   "benchmark": 4.403,
+   "drawdown": -0.277
+  },
+  {
+   "date": "2026-05-21",
+   "fund": 4.39,
+   "benchmark": 4.578,
+   "drawdown": -0.186
+  },
+  {
+   "date": "2026-05-22",
+   "fund": 4.513,
+   "benchmark": 4.868,
+   "drawdown": -0.069
+  },
+  {
+   "date": "2026-05-26",
+   "fund": 4.603,
+   "benchmark": 5.405,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-05-27",
+   "fund": 4.267,
+   "benchmark": 5.428,
+   "drawdown": -0.322
+  },
+  {
+   "date": "2026-05-28",
+   "fund": 4.781,
+   "benchmark": 5.862,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-05-29",
+   "fund": 5.309,
+   "benchmark": 6.046,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-06-01",
+   "fund": 5.794,
+   "benchmark": 6.057,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-06-02",
+   "fund": 5.915,
+   "benchmark": 6.156,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-06-03",
+   "fund": 4.983,
+   "benchmark": 5.619,
+   "drawdown": -0.88
+  },
+  {
+   "date": "2026-06-04",
+   "fund": 5.766,
+   "benchmark": 5.927,
+   "drawdown": -0.141
+  },
+  {
+   "date": "2026-06-05",
+   "fund": 3.775,
+   "benchmark": 4.076,
+   "drawdown": -2.02
+  },
+  {
+   "date": "2026-06-08",
+   "fund": 3.732,
+   "benchmark": 4.217,
+   "drawdown": -2.061
+  },
+  {
+   "date": "2026-06-09",
+   "fund": 3.142,
+   "benchmark": 4.119,
+   "drawdown": -2.618
+  },
+  {
+   "date": "2026-06-10",
+   "fund": 2.082,
+   "benchmark": 3.108,
+   "drawdown": -3.619
+  },
+  {
+   "date": "2026-06-11",
+   "fund": 3.235,
+   "benchmark": 4.399,
+   "drawdown": -2.53
+  },
+  {
+   "date": "2026-06-12",
+   "fund": 3.527,
+   "benchmark": 4.687,
+   "drawdown": -2.254
+  },
+  {
+   "date": "2026-06-15",
+   "fund": 4.229,
+   "benchmark": 5.833,
+   "drawdown": -1.592
+  },
+  {
+   "date": "2026-06-16",
+   "fund": 4.336,
+   "benchmark": 5.506,
+   "drawdown": -1.491
+  },
+  {
+   "date": "2026-06-17",
+   "fund": 3.541,
+   "benchmark": 4.562,
+   "drawdown": -2.242
+  },
+  {
+   "date": "2026-06-18",
+   "fund": 3.705,
+   "benchmark": 5.174,
+   "drawdown": -2.087
+  },
+  {
+   "date": "2026-06-22",
+   "fund": 3.336,
+   "benchmark": 4.861,
+   "drawdown": -2.435
+  },
+  {
+   "date": "2026-06-23",
+   "fund": 2.654,
+   "benchmark": 3.981,
+   "drawdown": -3.079
+  },
+  {
+   "date": "2026-06-24",
+   "fund": 2.216,
+   "benchmark": 4.154,
+   "drawdown": -3.492
+  },
+  {
+   "date": "2026-06-25",
+   "fund": 1.584,
+   "benchmark": 4.27,
+   "drawdown": -4.089
+  },
+  {
+   "date": "2026-06-26",
+   "fund": 1.682,
+   "benchmark": 3.855,
+   "drawdown": -3.997
+  },
+  {
+   "date": "2026-06-29",
+   "fund": 1.91,
+   "benchmark": 4.895,
+   "drawdown": -3.781
+  },
+  {
+   "date": "2026-06-30",
+   "fund": 2.329,
+   "benchmark": 5.22,
+   "drawdown": -3.386
+  },
+  {
+   "date": "2026-07-01",
+   "fund": 2.471,
+   "benchmark": 4.93,
+   "drawdown": -3.252
+  },
+  {
+   "date": "2026-07-02",
+   "fund": 3.126,
+   "benchmark": 4.895,
+   "drawdown": -2.634
+  },
+  {
+   "date": "2026-07-06",
+   "fund": 3.714,
+   "benchmark": 5.465,
+   "drawdown": -2.078
+  },
+  {
+   "date": "2026-07-07",
+   "fund": 3.497,
+   "benchmark": 4.972,
+   "drawdown": -2.283
+  },
+  {
+   "date": "2026-07-08",
+   "fund": 3.225,
+   "benchmark": 4.705,
+   "drawdown": -2.539
+  },
+  {
+   "date": "2026-07-09",
+   "fund": 3.613,
+   "benchmark": 5.296,
+   "drawdown": -2.174
+  },
+  {
+   "date": "2026-07-10",
+   "fund": 4.007,
+   "benchmark": 5.526,
+   "drawdown": -1.802
+  },
+  {
+   "date": "2026-07-13",
+   "fund": 3.583,
+   "benchmark": 4.882,
+   "drawdown": -2.202
+  },
+  {
+   "date": "2026-07-14",
+   "fund": 4.504,
+   "benchmark": 5.23,
+   "drawdown": -1.332
+  },
+  {
+   "date": "2026-07-15",
+   "fund": 5.319,
+   "benchmark": 5.54,
+   "drawdown": -0.563
+  },
+  {
+   "date": "2026-07-16",
+   "fund": 4.906,
+   "benchmark": 5.193,
+   "drawdown": -0.953
+  },
+  {
+   "date": "2026-07-17",
+   "fund": 4.371,
+   "benchmark": 4.598,
+   "drawdown": -1.457
+  },
+  {
+   "date": "2026-07-20",
+   "fund": 4.112,
+   "benchmark": 4.39,
+   "drawdown": -1.702
+  },
+  {
+   "date": "2026-07-21",
+   "fund": 4.853,
+   "benchmark": 4.823,
+   "drawdown": -1.003
+  },
+  {
+   "date": "2026-07-22",
+   "fund": 5.01,
+   "benchmark": 4.681,
+   "drawdown": -0.855
+  },
+  {
+   "date": "2026-07-23",
+   "fund": 4.157,
+   "benchmark": 3.803,
+   "drawdown": -1.66
+  },
+  {
+   "date": "2026-07-24",
+   "fund": 4.402,
+   "benchmark": 3.917,
+   "drawdown": -1.428
+  },
+  {
+   "date": "2026-07-27",
+   "fund": 4.412,
+   "benchmark": 4.029,
+   "drawdown": -1.419
+  },
+  {
+   "date": "2026-07-28",
+   "fund": 4.484,
+   "benchmark": 4.276,
+   "drawdown": -1.351
+  },
+  {
+   "date": "2026-07-29",
+   "fund": 3.403,
+   "benchmark": 3.156,
+   "drawdown": -2.372
+  },
+  {
+   "date": "2026-07-30",
+   "fund": 5.589,
+   "benchmark": 4.223,
+   "drawdown": -0.308
+  },
+  {
+   "date": "2026-07-31",
+   "fund": 5.347,
+   "benchmark": 4.567,
+   "drawdown": -0.536
+  },
+  {
+   "date": "2026-08-03",
+   "fund": 6.115,
+   "benchmark": 5.413,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-08-04",
+   "fund": 7.213,
+   "benchmark": 6.727,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-08-05",
+   "fund": 7.624,
+   "benchmark": 6.621,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-08-06",
+   "fund": 7.655,
+   "benchmark": 6.396,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-08-07",
+   "fund": 8.186,
+   "benchmark": 6.861,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-08-10",
+   "fund": 8.105,
+   "benchmark": 6.684,
+   "drawdown": -0.075
+  },
+  {
+   "date": "2026-08-11",
+   "fund": 7.969,
+   "benchmark": 6.515,
+   "drawdown": -0.201
+  },
+  {
+   "date": "2026-08-12",
+   "fund": 8.124,
+   "benchmark": 6.723,
+   "drawdown": -0.057
+  },
+  {
+   "date": "2026-08-13",
+   "fund": 8.393,
+   "benchmark": 7.284,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-08-14",
+   "fund": 8.32,
+   "benchmark": 7.064,
+   "drawdown": -0.067
+  },
+  {
+   "date": "2026-08-17",
+   "fund": 8.039,
+   "benchmark": 6.659,
+   "drawdown": -0.326
+  },
+  {
+   "date": "2026-08-18",
+   "fund": 7.854,
+   "benchmark": 6.271,
+   "drawdown": -0.497
+  },
+  {
+   "date": "2026-08-19",
+   "fund": 8.284,
+   "benchmark": 6.61,
+   "drawdown": -0.1
+  },
+  {
+   "date": "2026-08-20",
+   "fund": 7.748,
+   "benchmark": 5.929,
+   "drawdown": -0.595
+  },
+  {
+   "date": "2026-08-21",
+   "fund": 8.047,
+   "benchmark": 6.128,
+   "drawdown": -0.318
+  },
+  {
+   "date": "2026-08-24",
+   "fund": 8.035,
+   "benchmark": 6.028,
+   "drawdown": -0.329
+  },
+  {
+   "date": "2026-08-25",
+   "fund": 8.546,
+   "benchmark": 6.431,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-08-26",
+   "fund": 8.244,
+   "benchmark": 6.38,
+   "drawdown": -0.279
+  },
+  {
+   "date": "2026-08-27",
+   "fund": 8.941,
+   "benchmark": 6.786,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-08-28",
+   "fund": 8.586,
+   "benchmark": 6.492,
+   "drawdown": -0.326
+  },
+  {
+   "date": "2026-08-31",
+   "fund": 8.398,
+   "benchmark": 6.266,
+   "drawdown": -0.498
+  },
+  {
+   "date": "2026-09-01",
+   "fund": 7.876,
+   "benchmark": 5.548,
+   "drawdown": -0.978
+  },
+  {
+   "date": "2026-09-02",
+   "fund": 8.233,
+   "benchmark": 5.86,
+   "drawdown": -0.649
+  },
+  {
+   "date": "2026-09-03",
+   "fund": 9.251,
+   "benchmark": 6.573,
+   "drawdown": 0.0
+  },
+  {
+   "date": "2026-09-04",
+   "fund": 8.817,
+   "benchmark": 6.348,
+   "drawdown": -0.397
+  },
+  {
+   "date": "2026-09-08",
+   "fund": 8.224,
+   "benchmark": 5.954,
+   "drawdown": -0.94
+  },
+  {
+   "date": "2026-09-09",
+   "fund": 7.974,
+   "benchmark": 5.562,
+   "drawdown": -1.169
+  },
+  {
+   "date": "2026-09-10",
+   "fund": 7.576,
+   "benchmark": 4.908,
+   "drawdown": -1.534
+  },
+  {
+   "date": "2026-09-11",
+   "fund": 8.114,
+   "benchmark": 5.414,
+   "drawdown": -1.041
+  },
+  {
+   "date": "2026-09-14",
+   "fund": 7.493,
+   "benchmark": 5.092,
+   "drawdown": -1.61
+  },
+  {
+   "date": "2026-09-15",
+   "fund": 7.305,
+   "benchmark": 4.785,
+   "drawdown": -1.781
+  },
+  {
+   "date": "2026-09-16",
+   "fund": 6.66,
+   "benchmark": 4.49,
+   "drawdown": -2.371
+  },
+  {
+   "date": "2026-09-17",
+   "fund": 7.614,
+   "benchmark": 5.428,
+   "drawdown": -1.499
+  },
+  {
+   "date": "2026-09-18",
+   "fund": 7.368,
+   "benchmark": 5.191,
+   "drawdown": -1.724
+  },
+  {
+   "date": "2026-09-21",
+   "fund": 8.093,
+   "benchmark": 6.279,
+   "drawdown": -1.06
+  },
+  {
+   "date": "2026-09-22",
+   "fund": 7.908,
+   "benchmark": 6.287,
+   "drawdown": -1.229
+  },
+  {
+   "date": "2026-09-23",
+   "fund": 7.061,
+   "benchmark": 5.456,
+   "drawdown": -2.005
+  },
+  {
+   "date": "2026-09-24",
+   "fund": 6.62,
+   "benchmark": 5.201,
+   "drawdown": -2.409
+  },
+  {
+   "date": "2026-09-25",
+   "fund": 7.335,
+   "benchmark": 5.619,
+   "drawdown": -1.754
+  },
+  {
+   "date": "2026-09-28",
+   "fund": 6.621,
+   "benchmark": 4.939,
+   "drawdown": -2.407
+  },
+  {
+   "date": "2026-09-29",
+   "fund": 6.253,
+   "benchmark": 4.801,
+   "drawdown": -2.744
+  },
+  {
+   "date": "2026-09-30",
+   "fund": 6.106,
+   "benchmark": 4.645,
+   "drawdown": -2.878
+  },
+  {
+   "date": "2026-10-01",
+   "fund": 6.084,
+   "benchmark": 4.704,
+   "drawdown": -2.899
+  },
+  {
+   "date": "2026-10-02",
+   "fund": 6.429,
+   "benchmark": 5.093,
+   "drawdown": -2.583
+  },
+  {
+   "date": "2026-10-05",
+   "fund": 6.671,
+   "benchmark": 5.465,
+   "drawdown": -2.361
+  },
+  {
+   "date": "2026-10-06",
+   "fund": 6.955,
+   "benchmark": 5.916,
+   "drawdown": -2.102
+  },
+  {
+   "date": "2026-10-07",
+   "fund": 6.643,
+   "benchmark": 5.741,
+   "drawdown": -2.388
+  },
+  {
+   "date": "2026-10-08",
+   "fund": 6.607,
+   "benchmark": 5.616,
+   "drawdown": -2.42
+  },
+  {
+   "date": "2026-10-09",
+   "fund": 7.04,
+   "benchmark": 5.978,
+   "drawdown": -2.024
+  },
+  {
+   "date": "2026-10-12",
+   "fund": 7.191,
+   "benchmark": 5.971,
+   "drawdown": -1.886
+  },
+  {
+   "date": "2026-10-13",
+   "fund": 7.341,
+   "benchmark": 5.986,
+   "drawdown": -1.749
+  },
+  {
+   "date": "2026-10-14",
+   "fund": 6.902,
+   "benchmark": 5.348,
+   "drawdown": -2.151
+  },
+  {
+   "date": "2026-10-15",
+   "fund": 7.286,
+   "benchmark": 5.79,
+   "drawdown": -1.798
+  },
+  {
+   "date": "2026-10-16",
+   "fund": 7.042,
+   "benchmark": 5.074,
+   "drawdown": -2.022
+  },
+  {
+   "date": "2026-10-19",
+   "fund": 6.912,
+   "benchmark": 5.222,
+   "drawdown": -2.141
+  },
+  {
+   "date": "2026-10-20",
+   "fund": 7.053,
+   "benchmark": 5.505,
+   "drawdown": -2.013
+  },
+  {
+   "date": "2026-10-21",
+   "fund": 7.62,
+   "benchmark": 5.85,
+   "drawdown": -1.493
+  },
+  {
+   "date": "2026-10-22",
+   "fund": 7.112,
+   "benchmark": 5.465,
+   "drawdown": -1.958
+  },
+  {
+   "date": "2026-10-23",
+   "fund": 6.877,
+   "benchmark": 5.064,
+   "drawdown": -2.173
+  },
+  {
+   "date": "2026-10-26",
+   "fund": 7.443,
+   "benchmark": 5.551,
+   "drawdown": -1.655
+  },
+  {
+   "date": "2026-10-27",
+   "fund": 7.736,
+   "benchmark": 5.924,
+   "drawdown": -1.386
+  },
+  {
+   "date": "2026-10-28",
+   "fund": 7.727,
+   "benchmark": 6.054,
+   "drawdown": -1.395
+  },
+  {
+   "date": "2026-10-29",
+   "fund": 7.948,
+   "benchmark": 5.926,
+   "drawdown": -1.193
+  },
+  {
+   "date": "2026-10-30",
+   "fund": 6.835,
+   "benchmark": 4.892,
+   "drawdown": -2.212
+  },
+  {
+   "date": "2026-11-02",
+   "fund": 6.263,
+   "benchmark": 4.504,
+   "drawdown": -2.735
+  },
+  {
+   "date": "2026-11-03",
+   "fund": 6.219,
+   "benchmark": 4.596,
+   "drawdown": -2.775
+  },
+  {
+   "date": "2026-11-04",
+   "fund": 7.957,
+   "benchmark": 5.824,
+   "drawdown": -1.185
+  },
+  {
+   "date": "2026-11-05",
+   "fund": 5.392,
+   "benchmark": 3.13,
+   "drawdown": -3.533
+  },
+  {
+   "date": "2026-11-06",
+   "fund": 5.323,
+   "benchmark": 3.293,
+   "drawdown": -3.595
+  },
+  {
+   "date": "2026-11-09",
+   "fund": 6.506,
+   "benchmark": 4.773,
+   "drawdown": -2.513
+  },
+  {
+   "date": "2026-11-10",
+   "fund": 5.524,
+   "benchmark": 4.238,
+   "drawdown": -3.411
+  },
+  {
+   "date": "2026-11-11",
+   "fund": 6.003,
+   "benchmark": 5.045,
+   "drawdown": -2.973
+  },
+  {
+   "date": "2026-11-12",
+   "fund": 5.189,
+   "benchmark": 4.55,
+   "drawdown": -3.718
+  },
+  {
+   "date": "2026-11-13",
+   "fund": 5.079,
+   "benchmark": 4.265,
+   "drawdown": -3.818
+  },
+  {
+   "date": "2026-11-16",
+   "fund": 3.81,
+   "benchmark": 3.096,
+   "drawdown": -4.981
+  },
+  {
+   "date": "2026-11-17",
+   "fund": 3.143,
+   "benchmark": 2.516,
+   "drawdown": -5.591
+  },
+  {
+   "date": "2026-11-18",
+   "fund": 2.486,
+   "benchmark": 2.444,
+   "drawdown": -6.192
+  },
+  {
+   "date": "2026-11-19",
+   "fund": 1.284,
+   "benchmark": 1.25,
+   "drawdown": -7.292
+  },
+  {
+   "date": "2026-11-20",
+   "fund": -1.169,
+   "benchmark": -0.711,
+   "drawdown": -9.538
+  },
+  {
+   "date": "2026-11-23",
+   "fund": 2.272,
+   "benchmark": 2.131,
+   "drawdown": -6.389
+  },
+  {
+   "date": "2026-11-24",
+   "fund": 1.759,
+   "benchmark": 1.808,
+   "drawdown": -6.858
+  },
+  {
+   "date": "2026-11-25",
+   "fund": 1.611,
+   "benchmark": 1.788,
+   "drawdown": -6.993
+  },
+  {
+   "date": "2026-11-27",
+   "fund": 2.336,
+   "benchmark": 2.647,
+   "drawdown": -6.33
+  },
+  {
+   "date": "2026-11-30",
+   "fund": 2.437,
+   "benchmark": 3.019,
+   "drawdown": -6.238
+  },
+  {
+   "date": "2026-12-01",
+   "fund": 2.344,
+   "benchmark": 3.12,
+   "drawdown": -6.322
+  },
+  {
+   "date": "2026-12-02",
+   "fund": 2.305,
+   "benchmark": 3.096,
+   "drawdown": -6.358
+  },
+  {
+   "date": "2026-12-03",
+   "fund": 2.031,
+   "benchmark": 3.131,
+   "drawdown": -6.609
+  },
+  {
+   "date": "2026-12-04",
+   "fund": 1.005,
+   "benchmark": 2.354,
+   "drawdown": -7.548
+  },
+  {
+   "date": "2026-12-07",
+   "fund": 0.57,
+   "benchmark": 1.786,
+   "drawdown": -7.946
+  },
+  {
+   "date": "2026-12-08",
+   "fund": 0.947,
+   "benchmark": 2.033,
+   "drawdown": -7.601
+  },
+  {
+   "date": "2026-12-09",
+   "fund": 1.144,
+   "benchmark": 2.215,
+   "drawdown": -7.42
+  },
+  {
+   "date": "2026-12-10",
+   "fund": -0.93,
+   "benchmark": 0.494,
+   "drawdown": -9.319
+  },
+  {
+   "date": "2026-12-11",
+   "fund": -1.165,
+   "benchmark": 0.689,
+   "drawdown": -9.535
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2026-01",
+   "fund": 1.1,
+   "benchmark": 0.89
+  },
+  {
+   "month": "2026-02",
+   "fund": 0.15,
+   "benchmark": 0.0
+  },
+  {
+   "month": "2026-03",
+   "fund": -3.46,
+   "benchmark": -3.95
+  },
+  {
+   "month": "2026-04",
+   "fund": 4.47,
+   "benchmark": 6.12
+  },
+  {
+   "month": "2026-05",
+   "fund": 3.12,
+   "benchmark": 3.11
+  },
+  {
+   "month": "2026-06",
+   "fund": -2.83,
+   "benchmark": -0.78
+  },
+  {
+   "month": "2026-07",
+   "fund": 2.95,
+   "benchmark": -0.62
+  },
+  {
+   "month": "2026-08",
+   "fund": 2.9,
+   "benchmark": 1.62
+  },
+  {
+   "month": "2026-09",
+   "fund": -2.11,
+   "benchmark": -1.52
+  },
+  {
+   "month": "2026-10",
+   "fund": 0.69,
+   "benchmark": 0.24
+  },
+  {
+   "month": "2026-11",
+   "fund": -4.12,
+   "benchmark": -1.79
+  },
+  {
+   "month": "2026-12",
+   "fund": -3.52,
+   "benchmark": -2.26
+  }
+ ],
+ "contribution": [
+  {
+   "symbol": "AAPL",
+   "name": "Apple Inc.",
+   "asset_class": "US equity",
+   "contribution": 1.805
+  },
+  {
+   "symbol": "XOM",
+   "name": "Exxon Mobil Corp.",
+   "asset_class": "US equity",
+   "contribution": 1.277
+  },
+  {
+   "symbol": "SPY",
+   "name": "SPDR S&P 500 ETF",
+   "asset_class": "US equity ETF",
+   "contribution": 0.662
+  },
+  {
+   "symbol": "EFA",
+   "name": "iShares MSCI EAFE ETF",
+   "asset_class": "Intl equity ETF",
+   "contribution": 0.247
+  },
+  {
+   "symbol": "JPY",
+   "name": "Japanese yen cash",
+   "asset_class": "FX cash",
+   "contribution": -0.053
+  },
+  {
+   "symbol": "MSFT",
+   "name": "Microsoft Corp.",
+   "asset_class": "US equity",
+   "contribution": -0.097
+  },
+  {
+   "symbol": "GBP",
+   "name": "British pound cash",
+   "asset_class": "FX cash",
+   "contribution": -0.125
+  },
+  {
+   "symbol": "JPM",
+   "name": "JPMorgan Chase & Co.",
+   "asset_class": "US equity",
+   "contribution": -0.248
+  },
+  {
+   "symbol": "EUR",
+   "name": "Euro cash",
+   "asset_class": "FX cash",
+   "contribution": -0.442
+  },
+  {
+   "symbol": "GS",
+   "name": "Goldman Sachs Group Inc.",
+   "asset_class": "US equity",
+   "contribution": -0.447
+  },
+  {
+   "symbol": "TLT",
+   "name": "iShares 20+ Year Treasury Bond ETF",
+   "asset_class": "Bonds",
+   "contribution": -0.462
+  },
+  {
+   "symbol": "AGG",
+   "name": "iShares Core US Aggregate Bond ETF",
+   "asset_class": "Bonds",
+   "contribution": -0.543
+  },
+  {
+   "symbol": "GLD",
+   "name": "SPDR Gold Shares",
+   "asset_class": "Commodities",
+   "contribution": -0.579
+  },
+  {
+   "symbol": "NVDA",
+   "name": "NVIDIA Corp.",
+   "asset_class": "US equity",
+   "contribution": -1.564
+  }
+ ]
+}

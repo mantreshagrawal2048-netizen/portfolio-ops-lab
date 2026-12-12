@@ -1,0 +1,193 @@
+{
+ "as_of": "2026-12-11",
+ "nav": 12551820.32,
+ "lookback_days": 250,
+ "var95": 131157.86,
+ "var99": 243900.98,
+ "es975": 222776.69,
+ "param_var99": 196507.34,
+ "var99_pct": 1.943,
+ "vol_annual_pct": 10.68,
+ "beta_spy": 0.63,
+ "exposure_by_class": {
+  "US equity": 34.21,
+  "Bonds": 23.05,
+  "US equity ETF": 14.73,
+  "Intl equity ETF": 9.96,
+  "FX cash": 9.79,
+  "Commodities": 5.07,
+  "USD cash": 3.2
+ },
+ "exposure_by_currency": {
+  "USD": 90.21,
+  "EUR": 5.07,
+  "GBP": 2.9,
+  "JPY": 1.82
+ },
+ "top_holdings": [
+  {
+   "symbol": "AGG",
+   "weight": 14.92
+  },
+  {
+   "symbol": "SPY",
+   "weight": 14.73
+  },
+  {
+   "symbol": "EFA",
+   "weight": 9.96
+  },
+  {
+   "symbol": "TLT",
+   "weight": 8.14
+  },
+  {
+   "symbol": "MSFT",
+   "weight": 6.93
+  }
+ ],
+ "stress": [
+  {
+   "scenario": "Equity crash",
+   "description": "Stocks fall 20%, international 22%",
+   "pnl": -1503601.36,
+   "pct": -11.98
+  },
+  {
+   "scenario": "Rates up 100bp",
+   "description": "Bond prices fall by duration: TLT about -17%, AGG about -6%",
+   "pnl": -285922.39,
+   "pct": -2.28
+  },
+  {
+   "scenario": "US dollar +10%",
+   "description": "Foreign-currency cash loses about 9.1% in USD",
+   "pnl": -186780.41,
+   "pct": -1.49
+  },
+  {
+   "scenario": "Gold -15%",
+   "description": "Gold sells off",
+   "pnl": -95387.12,
+   "pct": -0.76
+  },
+  {
+   "scenario": "2022 replay",
+   "description": "Stocks -18%, long bonds -30%, broad bonds -13%, USD +8%",
+   "pnl": -1996367.6,
+   "pct": -15.91
+  }
+ ],
+ "limits": [
+  {
+   "limit": "1-day VaR 99%",
+   "value": 1.94,
+   "limit_value": 2.5,
+   "unit": "% of NAV",
+   "status": "OK"
+  },
+  {
+   "limit": "Largest single stock",
+   "value": 6.93,
+   "limit_value": 10.0,
+   "unit": "% of NAV",
+   "status": "OK"
+  },
+  {
+   "limit": "USD cash floor",
+   "value": 3.2,
+   "limit_value": 0.5,
+   "unit": "% of NAV (minimum)",
+   "status": "OK"
+  }
+ ],
+ "histogram": {
+  "counts": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   2,
+   9,
+   5,
+   14,
+   18,
+   28,
+   34,
+   40,
+   26,
+   30,
+   18,
+   11,
+   4,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "edges": [
+   -301292.24,
+   -276657.7,
+   -252023.16,
+   -227388.62,
+   -202754.09,
+   -178119.55,
+   -153485.01,
+   -128850.47,
+   -104215.93,
+   -79581.39,
+   -54946.86,
+   -30312.32,
+   -5677.78,
+   18956.76,
+   43591.3,
+   68225.84,
+   92860.38,
+   117494.91,
+   142129.45,
+   166763.99,
+   191398.53,
+   216033.07,
+   240667.61,
+   265302.14,
+   289936.68,
+   314571.22,
+   339205.76,
+   363840.3,
+   388474.84,
+   413109.37,
+   437743.91
+  ]
+ },
+ "worst_days": [
+  {
+   "date": "2026-11-20",
+   "pnl": -301292.24
+  },
+  {
+   "date": "2026-11-05",
+   "pnl": -294372.23
+  },
+  {
+   "date": "2026-12-10",
+   "pnl": -253587.33
+  },
+  {
+   "date": "2026-06-05",
+   "pnl": -233819.27
+  },
+  {
+   "date": "2026-03-26",
+   "pnl": -163066.49
+  }
+ ]
+}

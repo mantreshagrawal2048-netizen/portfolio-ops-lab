@@ -1,0 +1,241 @@
+trade_id,trade_date,settle_date,symbol,name,asset_class,side,quantity,price,gross_usd,commission,net_usd,broker,broker_bic,account,reason,status
+T26010200001,2026-01-02,2026-01-05,AAPL,Apple Inc.,US equity,BUY,2583.0,271.064212,700158.86,12.92,700171.77,Northfield Securities,NFSCUS33,FUND-001,Initial investment,Settled
+T26010200002,2026-01-02,2026-01-05,MSFT,Microsoft Corp.,US equity,BUY,1480.0,473.03459,700091.19,7.4,700098.59,Northfield Securities,NFSCUS33,FUND-001,Initial investment,Settled
+T26010200003,2026-01-02,2026-01-05,NVDA,NVIDIA Corp.,US equity,BUY,3177.0,188.887776,600096.46,15.88,600112.35,Northfield Securities,NFSCUS33,FUND-001,Initial investment,Settled
+T26010200004,2026-01-02,2026-01-05,JPM,JPMorgan Chase & Co.,US equity,BUY,1536.0,325.545107,500037.28,7.68,500044.96,Halvorsen & Co.,HALVUS44,FUND-001,Initial investment,Settled
+T26010200005,2026-01-02,2026-01-05,GS,Goldman Sachs Group Inc.,US equity,BUY,547.0,914.522895,500244.02,2.73,500246.76,Meridian Capital Markets,MCMKUS31,FUND-001,Initial investment,Settled
+T26010200006,2026-01-02,2026-01-05,XOM,Exxon Mobil Corp.,US equity,BUY,4077.0,122.674532,500144.07,20.39,500164.45,Northfield Securities,NFSCUS33,FUND-001,Initial investment,Settled
+T26010200007,2026-01-02,2026-01-05,SPY,SPDR S&P 500 ETF,US equity ETF,BUY,2196.0,683.306617,1500541.33,10.98,1500552.31,Meridian Capital Markets,MCMKUS31,FUND-001,Initial investment,Settled
+T26010200008,2026-01-02,2026-01-05,EFA,iShares MSCI EAFE ETF,Intl equity ETF,BUY,10305.0,97.059409,1000197.21,51.52,1000248.73,Northfield Securities,NFSCUS33,FUND-001,Initial investment,Settled
+T26010200009,2026-01-02,2026-01-05,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,15023.0,99.869968,1500346.54,75.11,1500421.65,Halvorsen & Co.,HALVUS44,FUND-001,Initial investment,Settled
+T26010200010,2026-01-02,2026-01-05,TLT,iShares 20+ Year Treasury Bond ETF,Bonds,BUY,9192.0,87.047405,800139.74,45.96,800185.7,Meridian Capital Markets,MCMKUS31,FUND-001,Initial investment,Settled
+T26010200011,2026-01-02,2026-01-05,GLD,SPDR Gold Shares,Commodities,BUY,1255.0,398.359655,499941.37,6.28,499947.64,Halvorsen & Co.,HALVUS44,FUND-001,Initial investment,Settled
+T26010200012,2026-01-02,2026-01-06,EUR,Euro cash,FX cash,BUY,426000.0,1.175164,500619.94,0.0,500619.94,Kingsway Bank plc,KWBKGB2L,FUND-001,Initial investment,Settled
+T26010200013,2026-01-02,2026-01-06,GBP,British pound cash,FX cash,BUY,223000.0,1.347499,300492.18,0.0,300492.18,Kingsway Bank plc,KWBKGB2L,FUND-001,Initial investment,Settled
+T26010200014,2026-01-02,2026-01-06,JPY,Japanese yen cash,FX cash,BUY,31300000.0,0.006381,199725.19,0.0,199725.19,Kingsway Bank plc,KWBKGB2L,FUND-001,Initial investment,Settled
+T26010700015,2026-01-07,2026-01-08,AAPL,Apple Inc.,US equity,BUY,124.0,260.382053,32287.37,1.0,32288.37,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 6.68% vs target 7%,Settled
+T26011200016,2026-01-12,2026-01-13,SPY,SPDR S&P 500 ETF,US equity ETF,SELL,54.0,695.020941,37531.13,1.0,37530.13,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 15.38% vs target 15%,Settled
+T26011200017,2026-01-12,2026-01-13,EFA,iShares MSCI EAFE ETF,Intl equity ETF,SELL,318.0,99.390122,31606.06,1.59,31604.47,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 10.32% vs target 10%,Settled
+T26011200018,2026-01-12,2026-01-13,GLD,SPDR Gold Shares,Commodities,SELL,79.0,422.145565,33349.5,1.0,33348.5,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 5.34% vs target 5%,Settled
+T26011400019,2026-01-14,2026-01-15,XOM,Exxon Mobil Corp.,US equity,SELL,246.0,130.173957,32022.79,1.23,32021.56,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 5.32% vs target 5%,Settled
+T26011500020,2026-01-15,2026-01-16,GS,Goldman Sachs Group Inc.,US equity,SELL,35.0,975.664813,34148.27,1.0,34147.27,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 5.34% vs target 5%,Settled
+T26012000021,2026-01-20,2026-01-21,AGG,iShares Core US Aggregate Bond ETF,Bonds,SELL,297.0,99.650064,29596.07,1.49,29594.58,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 15.30% vs target 15%,Settled
+T26012100022,2026-01-21,2026-01-22,MSFT,Microsoft Corp.,US equity,BUY,73.0,444.198807,32426.51,1.0,32427.51,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 6.67% vs target 7%,Settled
+T26012200023,2026-01-22,2026-01-23,GLD,SPDR Gold Shares,Commodities,SELL,83.0,451.699651,37491.07,1.0,37490.07,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 5.38% vs target 5%,Settled
+T26012300024,2026-01-23,2026-01-26,JPM,JPMorgan Chase & Co.,US equity,BUY,145.0,297.779545,43178.03,1.0,43179.03,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 4.57% vs target 5%,Settled
+T26012600025,2026-01-26,2026-01-27,SPY,SPDR S&P 500 ETF,US equity ETF,BUY,56.0,692.868526,38800.64,1.0,38801.64,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 14.62% vs target 15%,Settled
+T26012600026,2026-01-26,2026-01-27,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,459.0,100.280054,46028.54,2.29,46030.84,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 14.55% vs target 15%,Settled
+T26012700027,2026-01-27,2026-01-28,GS,Goldman Sachs Group Inc.,US equity,BUY,39.0,929.905915,36266.33,1.0,36267.33,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 4.65% vs target 5%,Settled
+T26012800028,2026-01-28,2026-01-29,AAPL,Apple Inc.,US equity,BUY,124.0,256.49129,31804.92,1.0,31805.92,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 6.69% vs target 7%,Settled
+T26012800029,2026-01-28,2026-01-29,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,348.0,100.170032,34859.17,1.74,34860.91,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 14.66% vs target 15%,Settled
+T26012900030,2026-01-29,2026-01-30,MSFT,Microsoft Corp.,US equity,BUY,124.0,433.5867,53764.75,1.0,53765.75,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 6.48% vs target 7%,Settled
+T26012900031,2026-01-29,2026-01-30,SPY,SPDR S&P 500 ETF,US equity ETF,BUY,47.0,694.178786,32626.4,1.0,32627.4,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 14.69% vs target 15%,Settled
+T26020200032,2026-02-02,2026-02-03,AAPL,Apple Inc.,US equity,SELL,191.0,269.956008,51561.6,1.0,51560.6,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 7.51% vs target 7%,Settled
+T26020200033,2026-02-02,2026-02-03,SPY,SPDR S&P 500 ETF,US equity ETF,SELL,49.0,695.270891,34068.27,1.0,34067.27,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 15.33% vs target 15%,Settled
+T26020200034,2026-02-02,2026-02-03,GLD,SPDR Gold Shares,Commodities,BUY,99.0,427.215431,42294.33,1.0,42295.33,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 4.58% vs target 5%,Settled
+T26020300035,2026-02-03,2026-02-04,MSFT,Microsoft Corp.,US equity,BUY,77.0,411.292233,31669.5,1.0,31670.5,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 6.69% vs target 7%,Settled
+T26020300036,2026-02-03,2026-02-04,NVDA,NVIDIA Corp.,US equity,BUY,250.0,180.376064,45094.02,1.25,45095.27,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 5.56% vs target 6%,Settled
+T26020300037,2026-02-03,2026-02-04,XOM,Exxon Mobil Corp.,US equity,SELL,247.0,143.70125,35494.21,1.24,35492.97,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 5.35% vs target 5%,Settled
+T26020300038,2026-02-03,2026-02-04,SPY,SPDR S&P 500 ETF,US equity ETF,BUY,45.0,689.667935,31035.06,1.0,31036.06,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 14.70% vs target 15%,Settled
+T26020400039,2026-02-04,2026-02-05,TLT,iShares 20+ Year Treasury Bond ETF,Bonds,BUY,380.0,86.557309,32891.78,1.9,32893.68,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 7.68% vs target 8%,Settled
+T26020900040,2026-02-09,2026-02-10,GLD,SPDR Gold Shares,Commodities,SELL,82.0,466.936593,38288.8,1.0,38287.8,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 5.37% vs target 5%,Settled
+T26021100041,2026-02-11,2026-02-12,XOM,Exxon Mobil Corp.,US equity,SELL,245.0,155.528886,38104.58,1.23,38103.35,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 5.37% vs target 5%,Settled
+T26021200042,2026-02-12,2026-02-13,AAPL,Apple Inc.,US equity,BUY,134.0,261.782357,35078.84,1.0,35079.84,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 6.66% vs target 7%,Settled
+T26021700043,2026-02-17,2026-02-18,TLT,iShares 20+ Year Treasury Bond ETF,Bonds,SELL,377.0,89.852029,33874.21,1.89,33872.33,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 8.33% vs target 8%,Settled
+T26021800044,2026-02-18,2026-02-19,MSFT,Microsoft Corp.,US equity,BUY,82.0,399.679926,32773.75,1.0,32774.75,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 6.69% vs target 7%,Settled
+T26021800045,2026-02-18,2026-02-19,SPY,SPDR S&P 500 ETF,US equity ETF,BUY,49.0,686.427236,33634.93,1.0,33635.93,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 14.68% vs target 15%,Settled
+T26022500046,2026-02-25,2026-02-26,XOM,Exxon Mobil Corp.,US equity,BUY,274.0,149.08981,40850.61,1.37,40851.98,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 4.62% vs target 5%,Settled
+T26022500047,2026-02-25,2026-02-26,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,457.0,101.060209,46184.52,2.29,46186.8,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 14.57% vs target 15%,Settled
+T26022500048,2026-02-25,2026-02-26,TLT,iShares 20+ Year Treasury Bond ETF,Bonds,BUY,389.0,89.927986,34981.99,1.95,34983.93,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 7.68% vs target 8%,Settled
+T26022500049,2026-02-25,2026-02-27,EUR,Euro cash,FX cash,BUY,31000.0,1.177641,36506.87,0.0,36506.87,Atlas Bank NA,ATLBUS33,FUND-001,Rebalance: weight 4.66% vs target 5%,Settled
+T26022600050,2026-02-26,2026-02-27,SPY,SPDR S&P 500 ETF,US equity ETF,BUY,48.0,689.437848,33093.02,1.0,33094.02,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 14.69% vs target 15%,Settled
+T26022700051,2026-02-27,2026-03-02,GS,Goldman Sachs Group Inc.,US equity,BUY,68.0,859.741921,58462.45,1.0,58463.45,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 4.45% vs target 5%,Settled
+T26030200052,2026-03-02,2026-03-03,EFA,iShares MSCI EAFE ETF,Intl equity ETF,BUY,312.0,103.320663,32236.05,1.56,32237.61,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 9.70% vs target 10%,Settled
+T26030500053,2026-03-05,2026-03-06,JPM,JPMorgan Chase & Co.,US equity,BUY,121.0,293.608698,35526.65,1.0,35527.65,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 4.67% vs target 5%,Settled
+T26030500054,2026-03-05,2026-03-06,EFA,iShares MSCI EAFE ETF,Intl equity ETF,BUY,368.0,99.179836,36498.18,1.84,36500.02,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 9.65% vs target 10%,Settled
+T26031200055,2026-03-12,2026-03-13,XOM,Exxon Mobil Corp.,US equity,SELL,260.0,153.499293,39909.82,1.3,39908.52,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 5.39% vs target 5%,Settled
+T26031200056,2026-03-12,2026-03-13,AGG,iShares Core US Aggregate Bond ETF,Bonds,SELL,437.0,99.270143,43381.05,2.19,43378.87,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 15.42% vs target 15%,Settled
+T26031900057,2026-03-19,2026-03-20,GLD,SPDR Gold Shares,Commodities,BUY,85.0,426.495286,36252.1,1.0,36253.1,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 4.64% vs target 5%,Settled
+T26032000058,2026-03-20,2026-03-23,XOM,Exxon Mobil Corp.,US equity,SELL,199.0,159.638064,31767.97,1.0,31766.97,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 5.32% vs target 5%,Settled
+T26032500059,2026-03-25,2026-03-26,MSFT,Microsoft Corp.,US equity,BUY,98.0,371.114217,36369.19,1.0,36370.19,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 6.64% vs target 7%,Settled
+T26032700060,2026-03-27,2026-03-30,XOM,Exxon Mobil Corp.,US equity,SELL,218.0,170.955807,37268.37,1.09,37267.28,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 5.37% vs target 5%,Settled
+T26033000061,2026-03-30,2026-03-31,NVDA,NVIDIA Corp.,US equity,BUY,191.0,165.203032,31553.78,1.0,31554.78,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 5.68% vs target 6%,Settled
+T26033000062,2026-03-30,2026-03-31,AGG,iShares Core US Aggregate Bond ETF,Bonds,SELL,469.0,99.020193,46440.47,2.35,46438.13,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 15.47% vs target 15%,Settled
+T26033000063,2026-03-30,2026-03-31,TLT,iShares 20+ Year Treasury Bond ETF,Bonds,SELL,403.0,86.762643,34965.35,2.02,34963.33,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 8.35% vs target 8%,Settled
+T26040100064,2026-04-01,2026-04-02,XOM,Exxon Mobil Corp.,US equity,BUY,249.0,160.812155,40042.23,1.25,40043.47,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 4.61% vs target 5%,Settled
+T26040100065,2026-04-01,2026-04-02,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,435.0,99.0198,43073.61,2.18,43075.79,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 14.58% vs target 15%,Settled
+T26040800066,2026-04-08,2026-04-09,GS,Goldman Sachs Group Inc.,US equity,SELL,40.0,905.56885,36222.75,1.0,36221.75,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 5.35% vs target 5%,Settled
+T26040800067,2026-04-08,2026-04-09,EFA,iShares MSCI EAFE ETF,Intl equity ETF,SELL,403.0,102.169564,41174.33,2.02,41172.32,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 10.39% vs target 10%,Settled
+T26040800068,2026-04-08,2026-04-09,TLT,iShares 20+ Year Treasury Bond ETF,Bonds,BUY,473.0,86.937382,41121.38,2.37,41123.75,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 7.61% vs target 8%,Settled
+T26040900069,2026-04-09,2026-04-10,NVDA,NVIDIA Corp.,US equity,SELL,183.0,183.873222,33648.8,1.0,33647.8,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 6.32% vs target 6%,Settled
+T26040900070,2026-04-09,2026-04-10,JPM,JPMorgan Chase & Co.,US equity,SELL,105.0,310.267921,32578.13,1.0,32577.13,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 5.31% vs target 5%,Settled
+T26040900071,2026-04-09,2026-04-10,XOM,Exxon Mobil Corp.,US equity,BUY,211.0,155.071001,32719.98,1.05,32721.04,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 4.69% vs target 5%,Settled
+T26040900072,2026-04-09,2026-04-10,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,357.0,99.509896,35525.03,1.79,35526.82,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 14.66% vs target 15%,Settled
+T26041400073,2026-04-14,2026-04-15,AAPL,Apple Inc.,US equity,BUY,157.0,258.881753,40644.44,1.0,40645.44,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 6.62% vs target 7%,Settled
+T26041400074,2026-04-14,2026-04-15,XOM,Exxon Mobil Corp.,US equity,BUY,235.0,149.269853,35078.42,1.18,35079.59,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 4.68% vs target 5%,Settled
+T26041400075,2026-04-14,2026-04-15,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,416.0,99.799955,41516.78,2.08,41518.86,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 14.62% vs target 15%,Settled
+T26041500076,2026-04-15,2026-04-16,MSFT,Microsoft Corp.,US equity,SELL,81.0,411.137757,33302.16,1.0,33301.16,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 7.30% vs target 7%,Settled
+T26041500077,2026-04-15,2026-04-16,TLT,iShares 20+ Year Treasury Bond ETF,Bonds,BUY,378.0,86.847368,32828.31,1.89,32830.2,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 7.70% vs target 8%,Settled
+T26041600078,2026-04-16,2026-04-17,EFA,iShares MSCI EAFE ETF,Intl equity ETF,BUY,424.0,103.030604,43684.98,2.12,43687.1,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 9.60% vs target 10%,Settled
+T26042100079,2026-04-21,2026-04-22,GLD,SPDR Gold Shares,Commodities,BUY,86.0,429.655921,36950.41,1.0,36951.41,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 4.66% vs target 5%,Settled
+T26042200080,2026-04-22,2026-04-23,MSFT,Microsoft Corp.,US equity,SELL,77.0,432.833429,33328.17,1.0,33327.17,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 7.31% vs target 7%,Settled
+T26042200081,2026-04-22,2026-04-23,NVDA,NVIDIA Corp.,US equity,SELL,181.0,202.4595,36645.17,1.0,36644.17,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 6.33% vs target 6%,Settled
+T26042300082,2026-04-23,2026-04-24,AAPL,Apple Inc.,US equity,SELL,137.0,273.375307,37452.42,1.0,37451.42,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 7.34% vs target 7%,Settled
+T26042700083,2026-04-27,2026-04-28,NVDA,NVIDIA Corp.,US equity,SELL,220.0,216.566679,47644.67,1.1,47643.57,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 6.43% vs target 6%,Settled
+T26043000084,2026-04-30,2026-05-01,MSFT,Microsoft Corp.,US equity,BUY,95.0,407.861555,38746.85,1.0,38747.85,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 6.65% vs target 7%,Settled
+T26043000085,2026-04-30,2026-05-01,NVDA,NVIDIA Corp.,US equity,BUY,242.0,199.609921,48305.6,1.21,48306.81,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 5.56% vs target 6%,Settled
+T26043000086,2026-04-30,2026-05-01,SPY,SPDR S&P 500 ETF,US equity ETF,SELL,63.0,718.516241,45266.52,1.0,45265.52,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 15.42% vs target 15%,Settled
+T26050500087,2026-05-05,2026-05-06,AAPL,Apple Inc.,US equity,SELL,137.0,284.123157,38924.87,1.0,38923.87,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 7.36% vs target 7%,Settled
+T26050600088,2026-05-06,2026-05-07,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,333.0,99.20984,33036.88,1.67,33038.54,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 14.70% vs target 15%,Settled
+T26050700089,2026-05-07,2026-05-08,NVDA,NVIDIA Corp.,US equity,SELL,173.0,211.4577,36582.18,1.0,36581.18,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 6.33% vs target 6%,Settled
+T26050800090,2026-05-08,2026-05-11,JPM,JPMorgan Chase & Co.,US equity,BUY,120.0,302.160426,36259.25,1.0,36260.25,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 4.67% vs target 5%,Settled
+T26051300091,2026-05-13,2026-05-14,NVDA,NVIDIA Corp.,US equity,SELL,179.0,225.784836,40415.49,1.0,40414.49,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 6.37% vs target 6%,Settled
+T26051300092,2026-05-13,2026-05-14,SPY,SPDR S&P 500 ETF,US equity ETF,SELL,51.0,742.161536,37850.24,1.0,37849.24,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 15.34% vs target 15%,Settled
+T26051500093,2026-05-15,2026-05-18,TLT,iShares 20+ Year Treasury Bond ETF,Bonds,BUY,466.0,83.676736,38993.36,2.33,38995.69,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 7.64% vs target 8%,Settled
+T26051800094,2026-05-18,2026-05-19,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,347.0,98.029604,34016.27,1.74,34018.01,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 14.69% vs target 15%,Settled
+T26051800095,2026-05-18,2026-05-20,GBP,British pound cash,FX cash,BUY,27000.0,1.330982,35936.52,0.0,35936.52,Kingsway Bank plc,KWBKGB2L,FUND-001,Rebalance: weight 2.68% vs target 3%,Settled
+T26051900096,2026-05-19,2026-05-20,XOM,Exxon Mobil Corp.,US equity,SELL,238.0,162.517493,38679.16,1.19,38677.97,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 5.35% vs target 5%,Settled
+T26052200097,2026-05-22,2026-05-26,AAPL,Apple Inc.,US equity,SELL,128.0,308.758243,39521.06,1.0,39520.06,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 7.36% vs target 7%,Settled
+T26052200098,2026-05-22,2026-05-26,NVDA,NVIDIA Corp.,US equity,BUY,184.0,215.373068,39628.64,1.0,39629.64,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 5.64% vs target 6%,Settled
+T26052600099,2026-05-26,2026-05-27,XOM,Exxon Mobil Corp.,US equity,BUY,334.0,149.83996,50046.55,1.67,50048.22,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 4.55% vs target 5%,Settled
+T26052900100,2026-05-29,2026-06-01,MSFT,Microsoft Corp.,US equity,SELL,138.0,450.149942,62120.69,1.0,62119.69,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 7.56% vs target 7%,Settled
+T26052900101,2026-05-29,2026-06-01,GS,Goldman Sachs Group Inc.,US equity,SELL,36.0,1025.354947,36912.78,1.0,36911.78,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 5.33% vs target 5%,Settled
+T26060300102,2026-06-03,2026-06-04,MSFT,Microsoft Corp.,US equity,BUY,89.0,427.425464,38040.87,1.0,38041.87,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 6.66% vs target 7%,Settled
+T26060300103,2026-06-03,2026-06-04,GLD,SPDR Gold Shares,Commodities,BUY,83.0,407.951569,33859.98,1.0,33860.98,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 4.70% vs target 5%,Settled
+T26060400104,2026-06-04,2026-06-08,EUR,Euro cash,FX cash,BUY,30000.0,1.161057,34831.72,0.0,34831.72,Kingsway Bank plc,KWBKGB2L,FUND-001,Rebalance: weight 4.69% vs target 5%,Settled
+T26060900105,2026-06-09,2026-06-10,AAPL,Apple Inc.,US equity,BUY,146.0,290.608098,42428.78,1.0,42429.78,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 6.62% vs target 7%,Settled
+T26060900106,2026-06-09,2026-06-10,MSFT,Microsoft Corp.,US equity,BUY,105.0,403.490686,42366.52,1.0,42367.52,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 6.62% vs target 7%,Settled
+T26061000107,2026-06-10,2026-06-11,NVDA,NVIDIA Corp.,US equity,BUY,193.0,200.460082,38688.8,1.0,38689.8,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 5.65% vs target 6%,Settled
+T26061000108,2026-06-10,2026-06-11,SPY,SPDR S&P 500 ETF,US equity ETF,BUY,56.0,725.575079,40632.2,1.0,40633.2,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 14.63% vs target 15%,Settled
+T26061000109,2026-06-10,2026-06-11,GLD,SPDR Gold Shares,Commodities,BUY,108.0,374.654903,40462.73,1.0,40463.73,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 4.63% vs target 5%,Settled
+T26061200110,2026-06-12,2026-06-15,SPY,SPDR S&P 500 ETF,US equity ETF,SELL,46.0,741.60165,34113.68,1.0,34112.68,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 15.31% vs target 15%,Settled
+T26061600111,2026-06-16,2026-06-17,JPM,JPMorgan Chase & Co.,US equity,SELL,120.0,331.073787,39728.85,1.0,39727.85,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 5.35% vs target 5%,Settled
+T26061700112,2026-06-17,2026-06-18,MSFT,Microsoft Corp.,US equity,BUY,143.0,378.985786,54194.97,1.0,54195.97,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 6.52% vs target 7%,Settled
+T26061700113,2026-06-17,2026-06-18,GS,Goldman Sachs Group Inc.,US equity,SELL,33.0,1098.920187,36264.37,1.0,36263.37,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 5.33% vs target 5%,Settled
+T26061700114,2026-06-17,2026-06-18,XOM,Exxon Mobil Corp.,US equity,BUY,254.0,140.768153,35755.11,1.27,35756.38,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 4.68% vs target 5%,Settled
+T26062300115,2026-06-23,2026-06-24,SPY,SPDR S&P 500 ETF,US equity ETF,BUY,60.0,733.726733,44023.6,1.0,44024.6,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 14.61% vs target 15%,Settled
+T26062400116,2026-06-24,2026-06-25,EFA,iShares MSCI EAFE ETF,Intl equity ETF,BUY,342.0,102.280454,34979.92,1.71,34981.63,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 9.69% vs target 10%,Settled
+T26062500117,2026-06-25,2026-06-26,AAPL,Apple Inc.,US equity,BUY,170.0,275.205024,46784.85,1.0,46785.85,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 6.58% vs target 7%,Settled
+T26062500118,2026-06-25,2026-06-26,MSFT,Microsoft Corp.,US equity,BUY,149.0,352.900553,52582.18,1.0,52583.18,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 6.53% vs target 7%,Settled
+T26062600119,2026-06-26,2026-06-29,MSFT,Microsoft Corp.,US equity,SELL,101.0,372.895407,37662.44,1.0,37661.44,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 7.33% vs target 7%,Settled
+T26062600120,2026-06-26,2026-06-29,NVDA,NVIDIA Corp.,US equity,BUY,217.0,192.568505,41787.37,1.08,41788.45,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 5.63% vs target 6%,Settled
+T26062600121,2026-06-26,2026-06-29,GS,Goldman Sachs Group Inc.,US equity,BUY,44.0,1019.813907,44871.81,1.0,44872.81,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 4.61% vs target 5%,Settled
+T26063000122,2026-06-30,2026-07-02,JPY,Japanese yen cash,FX cash,BUY,5600000.0,0.006176,34587.8,0.0,34587.8,Atlas Bank NA,ATLBUS33,FUND-001,Rebalance: weight 1.69% vs target 2%,Settled
+T26070100123,2026-07-01,2026-07-02,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,502.0,98.5197,49456.89,2.51,49459.4,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 14.57% vs target 15%,Settled
+T26070200124,2026-07-02,2026-07-06,AAPL,Apple Inc.,US equity,SELL,226.0,308.568279,69736.43,1.13,69735.3,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 7.60% vs target 7%,Settled
+T26070600125,2026-07-06,2026-07-07,XOM,Exxon Mobil Corp.,US equity,BUY,310.0,136.46729,42304.86,1.55,42306.41,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 4.64% vs target 5%,Settled
+T26070600126,2026-07-06,2026-07-07,TLT,iShares 20+ Year Treasury Bond ETF,Bonds,BUY,465.0,85.467087,39742.2,2.33,39744.52,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 7.66% vs target 8%,Settled
+T26070800127,2026-07-08,2026-07-09,SPY,SPDR S&P 500 ETF,US equity ETF,BUY,51.0,745.549104,38023.0,1.0,38024.0,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 14.67% vs target 15%,Settled
+T26070900128,2026-07-09,2026-07-10,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,549.0,98.199636,53911.6,2.75,53914.35,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 14.54% vs target 15%,Settled
+T26071000129,2026-07-10,2026-07-13,EFA,iShares MSCI EAFE ETF,Intl equity ETF,BUY,350.0,104.350868,36522.8,1.75,36524.55,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 9.69% vs target 10%,Settled
+T26071000130,2026-07-10,2026-07-13,GLD,SPDR Gold Shares,Commodities,BUY,103.0,377.085412,38839.8,1.0,38840.8,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 4.67% vs target 5%,Settled
+T26071000131,2026-07-10,2026-07-14,EUR,Euro cash,FX cash,BUY,32000.0,1.143455,36590.56,0.0,36590.56,Atlas Bank NA,ATLBUS33,FUND-001,Rebalance: weight 4.69% vs target 5%,Settled
+T26071400132,2026-07-14,2026-07-15,GS,Goldman Sachs Group Inc.,US equity,SELL,34.0,1139.772,38752.25,1.0,38751.25,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 5.32% vs target 5%,Settled
+T26071600133,2026-07-16,2026-07-17,AAPL,Apple Inc.,US equity,SELL,161.0,333.193358,53644.13,1.0,53643.13,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 7.46% vs target 7%,Settled
+T26071600134,2026-07-16,2026-07-17,XOM,Exxon Mobil Corp.,US equity,SELL,282.0,145.920807,41149.67,1.41,41148.26,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 5.35% vs target 5%,Settled
+T26072000135,2026-07-20,2026-07-21,GS,Goldman Sachs Group Inc.,US equity,BUY,34.0,1055.241035,35878.2,1.0,35879.2,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 4.69% vs target 5%,Settled
+T26072100136,2026-07-21,2026-07-22,TLT,iShares 20+ Year Treasury Bond ETF,Bonds,BUY,434.0,83.676736,36315.7,2.17,36317.87,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 7.70% vs target 8%,Settled
+T26072200137,2026-07-22,2026-07-23,AAPL,Apple Inc.,US equity,BUY,130.0,325.955193,42374.18,1.0,42375.18,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 6.65% vs target 7%,Settled
+T26072200138,2026-07-22,2026-07-23,SPY,SPDR S&P 500 ETF,US equity ETF,BUY,73.0,747.559455,54571.84,1.0,54572.84,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 14.55% vs target 15%,Settled
+T26072200139,2026-07-22,2026-07-23,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,497.0,97.599518,48506.96,2.48,48509.45,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 14.60% vs target 15%,Settled
+T26072800140,2026-07-28,2026-07-29,AAPL,Apple Inc.,US equity,SELL,146.0,340.011971,49641.75,1.0,49640.75,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 7.42% vs target 7%,Settled
+T26072900141,2026-07-29,2026-07-30,NVDA,NVIDIA Corp.,US equity,BUY,217.0,190.047997,41240.42,1.08,41241.5,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 5.65% vs target 6%,Settled
+T26072900142,2026-07-29,2026-07-30,GS,Goldman Sachs Group Inc.,US equity,BUY,49.0,980.94615,48066.36,1.0,48067.36,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 4.59% vs target 5%,Settled
+T26072900143,2026-07-29,2026-07-30,XOM,Exxon Mobil Corp.,US equity,SELL,237.0,156.71865,37142.32,1.19,37141.14,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 5.31% vs target 5%,Settled
+T26073000144,2026-07-30,2026-07-31,AAPL,Apple Inc.,US equity,BUY,121.0,333.496679,40353.1,1.0,40354.1,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 6.67% vs target 7%,Settled
+T26073000145,2026-07-30,2026-07-31,MSFT,Microsoft Corp.,US equity,SELL,224.0,451.009786,101026.19,1.12,101025.07,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 7.83% vs target 7%,Settled
+T26073000146,2026-07-30,2026-07-31,SPY,SPDR S&P 500 ETF,US equity ETF,BUY,51.0,741.83834,37833.76,1.0,37834.76,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 14.69% vs target 15%,Settled
+T26073100147,2026-07-31,2026-08-03,AAPL,Apple Inc.,US equity,BUY,228.0,308.971786,70445.57,1.14,70446.71,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 6.43% vs target 7%,Settled
+T26073100148,2026-07-31,2026-08-03,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,452.0,97.389477,44020.04,2.26,44022.3,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 14.64% vs target 15%,Settled
+T26073100149,2026-07-31,2026-08-03,TLT,iShares 20+ Year Treasury Bond ETF,Bonds,BUY,581.0,82.26645,47796.81,2.91,47799.71,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 7.61% vs target 8%,Settled
+T26080300150,2026-08-03,2026-08-04,MSFT,Microsoft Corp.,US equity,SELL,113.0,487.552464,55093.43,1.0,55092.43,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 7.45% vs target 7%,Settled
+T26080400151,2026-08-04,2026-08-05,XOM,Exxon Mobil Corp.,US equity,BUY,331.0,153.990799,50970.95,1.66,50972.61,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 4.60% vs target 5%,Settled
+T26080400152,2026-08-04,2026-08-05,EFA,iShares MSCI EAFE ETF,Intl equity ETF,BUY,392.0,107.341464,42077.85,1.96,42079.81,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 9.67% vs target 10%,Settled
+T26080400153,2026-08-04,2026-08-05,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,433.0,97.679536,42295.24,2.17,42297.4,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 14.67% vs target 15%,Settled
+T26080400154,2026-08-04,2026-08-05,GLD,SPDR Gold Shares,Commodities,BUY,113.0,374.234836,42288.54,1.0,42289.54,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 4.66% vs target 5%,Settled
+T26080400155,2026-08-04,2026-08-06,GBP,British pound cash,FX cash,BUY,32000.0,1.342834,42970.7,0.0,42970.7,Kingsway Bank plc,KWBKGB2L,FUND-001,Rebalance: weight 2.66% vs target 3%,Settled
+T26080500156,2026-08-05,2026-08-06,NVDA,NVIDIA Corp.,US equity,SELL,264.0,219.176157,57862.51,1.32,57861.19,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 6.46% vs target 6%,Settled
+T26080700157,2026-08-07,2026-08-10,GLD,SPDR Gold Shares,Commodities,SELL,97.0,398.390307,38643.86,1.0,38642.86,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 5.30% vs target 5%,Settled
+T26081100158,2026-08-11,2026-08-12,AAPL,Apple Inc.,US equity,BUY,135.0,304.970986,41171.08,1.0,41172.08,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 6.68% vs target 7%,Settled
+T26081200159,2026-08-12,2026-08-14,EUR,Euro cash,FX cash,BUY,34000.0,1.15449,39252.66,0.0,39252.66,Kingsway Bank plc,KWBKGB2L,FUND-001,Rebalance: weight 4.69% vs target 5%,Settled
+T26081700160,2026-08-17,2026-08-18,XOM,Exxon Mobil Corp.,US equity,SELL,235.0,161.427715,37935.51,1.18,37934.34,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 5.30% vs target 5%,Settled
+T26081900161,2026-08-19,2026-08-20,AAPL,Apple Inc.,US equity,SELL,142.0,316.766621,44980.86,1.0,44979.86,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 7.36% vs target 7%,Settled
+T26082100162,2026-08-21,2026-08-24,JPM,JPMorgan Chase & Co.,US equity,BUY,121.0,351.650303,42549.69,1.0,42550.69,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 4.67% vs target 5%,Settled
+T26082100163,2026-08-21,2026-08-24,TLT,iShares 20+ Year Treasury Bond ETF,Bonds,BUY,488.0,82.066413,40048.41,2.44,40050.85,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 7.69% vs target 8%,Settled
+T26082400164,2026-08-24,2026-08-25,NVDA,NVIDIA Corp.,US equity,BUY,227.0,208.521692,47334.42,1.14,47335.56,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 5.63% vs target 6%,Settled
+T26082400165,2026-08-24,2026-08-25,SPY,SPDR S&P 500 ETF,US equity ETF,BUY,56.0,763.622665,42762.87,1.0,42763.87,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 14.67% vs target 15%,Settled
+T26082500166,2026-08-25,2026-08-26,AAPL,Apple Inc.,US equity,BUY,132.0,309.961974,40914.98,1.0,40915.98,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 6.68% vs target 7%,Settled
+T26082700167,2026-08-27,2026-08-28,NVDA,NVIDIA Corp.,US equity,SELL,311.0,227.9344,70887.6,1.55,70886.04,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 6.55% vs target 6%,Settled
+T26090100168,2026-09-01,2026-09-02,AAPL,Apple Inc.,US equity,SELL,170.0,325.064979,55261.05,1.0,55260.05,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 7.43% vs target 7%,Settled
+T26090400169,2026-09-04,2026-09-08,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,440.0,97.0194,42688.54,2.2,42690.74,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 14.67% vs target 15%,Settled
+T26091100170,2026-09-11,2026-09-14,SPY,SPDR S&P 500 ETF,US equity ETF,SELL,53.0,764.13712,40499.27,1.0,40498.27,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 15.32% vs target 15%,Settled
+T26091400171,2026-09-14,2026-09-15,AAPL,Apple Inc.,US equity,SELL,128.0,333.013371,42625.71,1.0,42624.71,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 7.34% vs target 7%,Settled
+T26091600172,2026-09-16,2026-09-17,GS,Goldman Sachs Group Inc.,US equity,BUY,54.0,938.167576,50661.05,1.0,50662.05,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 4.59% vs target 5%,Settled
+T26091600173,2026-09-16,2026-09-17,AGG,iShares Core US Aggregate Bond ETF,Bonds,SELL,549.0,95.790836,52589.17,2.75,52586.42,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 15.43% vs target 15%,Settled
+T26092200174,2026-09-22,2026-09-23,SPY,SPDR S&P 500 ETF,US equity ETF,SELL,78.0,773.225329,60311.58,1.0,60310.58,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 15.49% vs target 15%,Settled
+T26092300175,2026-09-23,2026-09-24,MSFT,Microsoft Corp.,US equity,SELL,82.0,500.489878,41040.17,1.0,41039.17,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 7.34% vs target 7%,Settled
+T26092500176,2026-09-25,2026-09-28,AAPL,Apple Inc.,US equity,SELL,109.0,341.001793,37169.2,1.0,37168.2,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 7.30% vs target 7%,Settled
+T26092800177,2026-09-28,2026-09-29,NVDA,NVIDIA Corp.,US equity,SELL,167.0,228.814229,38211.98,1.0,38210.98,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 6.31% vs target 6%,Settled
+T26100500178,2026-10-05,2026-10-06,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,396.0,94.148823,37282.93,1.98,37284.91,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 14.70% vs target 15%,Settled
+T26100600179,2026-10-06,2026-10-07,MSFT,Microsoft Corp.,US equity,SELL,76.0,529.194128,40218.75,1.0,40217.75,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 7.33% vs target 7%,Settled
+T26100800180,2026-10-08,2026-10-09,GS,Goldman Sachs Group Inc.,US equity,BUY,44.0,882.766545,38841.73,1.0,38842.73,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 4.68% vs target 5%,Settled
+T26100900181,2026-10-09,2026-10-12,EFA,iShares MSCI EAFE ETF,Intl equity ETF,BUY,371.0,103.420682,38369.07,1.85,38370.93,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 9.69% vs target 10%,Settled
+T26101300182,2026-10-13,2026-10-14,XOM,Exxon Mobil Corp.,US equity,SELL,241.0,174.045186,41944.89,1.21,41943.68,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 5.33% vs target 5%,Settled
+T26101400183,2026-10-14,2026-10-15,NVDA,NVIDIA Corp.,US equity,BUY,189.0,221.344263,41834.07,1.0,41835.07,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 5.67% vs target 6%,Settled
+T26101400184,2026-10-14,2026-10-15,SPY,SPDR S&P 500 ETF,US equity ETF,BUY,57.0,769.753896,43875.97,1.0,43876.97,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 14.65% vs target 15%,Settled
+T26102100185,2026-10-21,2026-10-22,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,497.0,95.319063,47373.57,2.48,47376.06,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 14.63% vs target 15%,Settled
+T26102200186,2026-10-22,2026-10-23,MSFT,Microsoft Corp.,US equity,BUY,109.0,521.184233,56809.08,1.0,56810.08,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 6.56% vs target 7%,Settled
+T26102200187,2026-10-22,2026-10-23,NVDA,NVIDIA Corp.,US equity,BUY,236.0,212.252449,50091.58,1.18,50092.76,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 5.61% vs target 6%,Settled
+T26102200188,2026-10-22,2026-10-23,SPY,SPDR S&P 500 ETF,US equity ETF,BUY,81.0,764.112814,61893.14,1.0,61894.14,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 14.52% vs target 15%,Settled
+T26102200189,2026-10-22,2026-10-23,GLD,SPDR Gold Shares,Commodities,BUY,156.0,369.0738,57575.51,1.0,57576.51,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 4.55% vs target 5%,Settled
+T26102300190,2026-10-23,2026-10-26,JPM,JPMorgan Chase & Co.,US equity,BUY,145.0,331.646303,48088.71,1.0,48089.71,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 4.63% vs target 5%,Settled
+T26102300191,2026-10-23,2026-10-26,EFA,iShares MSCI EAFE ETF,Intl equity ETF,BUY,541.0,102.650523,55533.93,2.71,55536.64,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 9.57% vs target 10%,Settled
+T26102600192,2026-10-26,2026-10-27,AAPL,Apple Inc.,US equity,BUY,147.0,343.978786,50564.88,1.0,50565.88,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 6.61% vs target 7%,Settled
+T26102700193,2026-10-27,2026-10-28,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,430.0,96.109214,41326.96,2.15,41329.11,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 14.69% vs target 15%,Settled
+T26102700194,2026-10-27,2026-10-29,EUR,Euro cash,FX cash,BUY,38000.0,1.117493,42464.72,0.0,42464.72,Atlas Bank NA,ATLBUS33,FUND-001,Rebalance: weight 4.68% vs target 5%,Settled
+T26102800195,2026-10-28,2026-10-29,TLT,iShares 20+ Year Treasury Bond ETF,Bonds,BUY,580.0,81.006196,46983.59,2.9,46986.49,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 7.64% vs target 8%,Settled
+T26102900196,2026-10-29,2026-10-30,SPY,SPDR S&P 500 ETF,US equity ETF,BUY,55.0,769.513857,42323.26,1.0,42324.26,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 14.68% vs target 15%,Settled
+T26103000197,2026-10-30,2026-11-02,NVDA,NVIDIA Corp.,US equity,BUY,246.0,204.680927,50351.51,1.23,50352.74,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 5.62% vs target 6%,Settled
+T26103000198,2026-10-30,2026-11-02,GLD,SPDR Gold Shares,Commodities,BUY,118.0,355.851155,41990.44,1.0,41991.44,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 4.68% vs target 5%,Settled
+T26110200199,2026-11-02,2026-11-03,MSFT,Microsoft Corp.,US equity,BUY,90.0,507.221419,45649.93,1.0,45650.93,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 6.65% vs target 7%,Settled
+T26110400200,2026-11-04,2026-11-05,MSFT,Microsoft Corp.,US equity,SELL,150.0,555.688828,83353.32,1.0,83352.32,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 7.63% vs target 7%,Settled
+T26110400201,2026-11-04,2026-11-05,XOM,Exxon Mobil Corp.,US equity,BUY,296.0,169.303858,50113.94,1.48,50115.42,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 4.62% vs target 5%,Settled
+T26110500202,2026-11-05,2026-11-06,NVDA,NVIDIA Corp.,US equity,BUY,392.0,181.636326,71201.44,1.96,71203.4,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 5.45% vs target 6%,Settled
+T26110500203,2026-11-05,2026-11-06,GS,Goldman Sachs Group Inc.,US equity,BUY,45.0,869.123802,39110.57,1.0,39111.57,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 4.70% vs target 5%,Settled
+T26110500204,2026-11-05,2026-11-06,SPY,SPDR S&P 500 ETF,US equity ETF,BUY,66.0,733.1466,48387.68,1.0,48388.68,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 14.63% vs target 15%,Settled
+T26110500205,2026-11-05,2026-11-06,AGG,iShares Core US Aggregate Bond ETF,Bonds,SELL,493.0,96.600679,47624.13,2.46,47621.67,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 15.37% vs target 15%,Settled
+T26110500206,2026-11-05,2026-11-06,GLD,SPDR Gold Shares,Commodities,SELL,139.0,375.414892,52182.67,1.0,52181.67,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 5.40% vs target 5%,Settled
+T26110600207,2026-11-06,2026-11-09,TLT,iShares 20+ Year Treasury Bond ETF,Bonds,SELL,508.0,81.903614,41607.04,2.54,41604.5,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 8.32% vs target 8%,Settled
+T26110900208,2026-11-09,2026-11-10,SPY,SPDR S&P 500 ETF,US equity ETF,SELL,95.0,752.539464,71491.25,1.0,71490.25,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 15.56% vs target 15%,Settled
+T26110900209,2026-11-09,2026-11-10,EFA,iShares MSCI EAFE ETF,Intl equity ETF,SELL,454.0,104.939007,47642.31,2.27,47640.04,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 10.37% vs target 10%,Settled
+T26111000210,2026-11-10,2026-11-11,NVDA,NVIDIA Corp.,US equity,BUY,235.0,168.923777,39697.09,1.18,39698.26,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 5.69% vs target 6%,Settled
+T26111000211,2026-11-10,2026-11-11,GS,Goldman Sachs Group Inc.,US equity,SELL,47.0,910.007964,42770.37,1.0,42769.37,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 5.34% vs target 5%,Settled
+T26111100212,2026-11-11,2026-11-12,AAPL,Apple Inc.,US equity,SELL,120.0,355.558879,42667.07,1.0,42666.07,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 7.33% vs target 7%,Settled
+T26111300213,2026-11-13,2026-11-16,JPM,JPMorgan Chase & Co.,US equity,SELL,115.0,346.120764,39803.89,1.0,39802.89,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 5.31% vs target 5%,Settled
+T26111600214,2026-11-16,2026-11-17,NVDA,NVIDIA Corp.,US equity,BUY,395.0,156.171227,61687.63,1.98,61689.61,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 5.52% vs target 6%,Settled
+T26111700215,2026-11-17,2026-11-18,MSFT,Microsoft Corp.,US equity,BUY,91.0,506.341238,46077.05,1.0,46078.05,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 6.64% vs target 7%,Settled
+T26111700216,2026-11-17,2026-11-18,SPY,SPDR S&P 500 ETF,US equity ETF,BUY,53.0,732.58649,38827.08,1.0,38828.08,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 14.69% vs target 15%,Settled
+T26111800217,2026-11-18,2026-11-19,EFA,iShares MSCI EAFE ETF,Intl equity ETF,BUY,467.0,100.280054,46830.79,2.33,46833.12,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 9.63% vs target 10%,Settled
+T26111800218,2026-11-18,2026-11-19,GLD,SPDR Gold Shares,Commodities,BUY,140.0,341.25824,47776.15,1.0,47777.15,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 4.63% vs target 5%,Settled
+T26111900219,2026-11-19,2026-11-20,NVDA,NVIDIA Corp.,US equity,BUY,275.0,146.009192,40152.53,1.38,40153.9,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 5.68% vs target 6%,Settled
+T26111900220,2026-11-19,2026-11-20,JPM,JPMorgan Chase & Co.,US equity,BUY,123.0,320.284045,39394.94,1.0,39395.94,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 4.69% vs target 5%,Settled
+T26111900221,2026-11-19,2026-11-20,GS,Goldman Sachs Group Inc.,US equity,BUY,46.0,847.699535,38994.18,1.0,38995.18,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 4.69% vs target 5%,Settled
+T26112000222,2026-11-20,2026-11-23,NVDA,NVIDIA Corp.,US equity,BUY,699.0,125.555105,87763.02,3.5,87766.51,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 5.29% vs target 6%,Settled
+T26112000223,2026-11-20,2026-11-23,SPY,SPDR S&P 500 ETF,US equity ETF,BUY,67.0,689.94796,46226.51,1.0,46227.51,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 14.62% vs target 15%,Settled
+T26112000224,2026-11-20,2026-11-23,AGG,iShares Core US Aggregate Bond ETF,Bonds,SELL,911.0,96.130772,87575.13,4.55,87570.58,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 15.71% vs target 15%,Settled
+T26112300225,2026-11-23,2026-11-24,NVDA,NVIDIA Corp.,US equity,SELL,1208.0,165.016993,199340.53,6.04,199334.49,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 7.55% vs target 6%,Settled
+T26112300226,2026-11-23,2026-11-24,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,847.0,96.259246,81531.58,4.24,81535.82,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 14.37% vs target 15%,Settled
+T26112400227,2026-11-24,2026-11-25,NVDA,NVIDIA Corp.,US equity,BUY,267.0,155.411081,41494.76,1.33,41496.09,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 5.68% vs target 6%,Settled
+T26112400228,2026-11-24,2026-11-25,GS,Goldman Sachs Group Inc.,US equity,BUY,49.0,806.181224,39502.88,1.0,39503.88,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 4.69% vs target 5%,Settled
+T26113000229,2026-11-30,2026-12-01,MSFT,Microsoft Corp.,US equity,BUY,107.0,487.297452,52140.83,1.0,52141.83,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 6.60% vs target 7%,Settled
+T26120100230,2026-12-01,2026-12-02,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,481.0,95.249049,45814.79,2.41,45817.2,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 14.65% vs target 15%,Settled
+T26120100231,2026-12-01,2026-12-02,TLT,iShares 20+ Year Treasury Bond ETF,Bonds,BUY,524.0,79.895973,41865.49,2.62,41868.11,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 7.68% vs target 8%,Settled
+T26120300232,2026-12-03,2026-12-04,SPY,SPDR S&P 500 ETF,US equity ETF,SELL,56.0,739.032157,41385.8,1.0,41384.8,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 15.32% vs target 15%,Settled
+T26120400233,2026-12-04,2026-12-07,MSFT,Microsoft Corp.,US equity,BUY,104.0,450.09,46809.36,1.0,46810.36,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 6.63% vs target 7%,Settled
+T26120400234,2026-12-04,2026-12-07,NVDA,NVIDIA Corp.,US equity,BUY,539.0,138.83776,74833.55,2.69,74836.25,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 5.41% vs target 6%,Settled
+T26120400235,2026-12-04,2026-12-07,AGG,iShares Core US Aggregate Bond ETF,Bonds,SELL,628.0,95.560886,60012.24,3.14,60009.1,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 15.47% vs target 15%,Settled
+T26120700236,2026-12-07,2026-12-08,TLT,iShares 20+ Year Treasury Bond ETF,Bonds,SELL,576.0,80.613871,46433.59,2.88,46430.71,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 8.37% vs target 8%,Settled
+T26120800237,2026-12-08,2026-12-09,MSFT,Microsoft Corp.,US equity,SELL,128.0,476.784629,61028.43,1.0,61027.43,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 7.49% vs target 7%,Settled
+T26120800238,2026-12-08,2026-12-09,NVDA,NVIDIA Corp.,US equity,BUY,326.0,129.885973,42342.83,1.63,42344.46,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 5.66% vs target 6%,Settled
+T26121000239,2026-12-10,2026-12-11,MSFT,Microsoft Corp.,US equity,BUY,130.0,441.688326,57419.48,1.0,57420.48,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 6.54% vs target 7%,Settled
+T26121000240,2026-12-10,2026-12-11,AGG,iShares Core US Aggregate Bond ETF,Bonds,SELL,451.0,96.070778,43327.92,2.25,43325.67,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 15.35% vs target 15%,Settled

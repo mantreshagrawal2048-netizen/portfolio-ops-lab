@@ -1,0 +1,95 @@
+{
+ "as_of": "2026-12-11",
+ "generated_at": "2026-12-12 05:37 UTC",
+ "market_data": {
+  "instruments": 15,
+  "issues": 0,
+  "reviews": 2
+ },
+ "trading": {
+  "trades_today": 0,
+  "settling_next_day": 0,
+  "flows_today": 113000.0,
+  "settling_usd": 0.0
+ },
+ "confirmations": {
+  "stp_rate": 84.2,
+  "open_breaks": 4,
+  "p1": 1
+ },
+ "reconciliation": {
+  "lines": 15,
+  "matched": 14,
+  "explained": 1,
+  "breaks": 0,
+  "usd_unexplained": 0.0,
+  "pending_trades": 0
+ },
+ "pnl": {
+  "nav": 12551820.32,
+  "nav_per_unit": 9.8835,
+  "day_pnl": -29958.31,
+  "day_return": -0.238,
+  "itd_return": -1.17
+ },
+ "risk": {
+  "var99": 243900.98,
+  "var99_pct": 1.943,
+  "limit_pct": 2.5,
+  "breaches": 0
+ },
+ "movers": [
+  {
+   "symbol": "XOM",
+   "change_1d": -5.26
+  },
+  {
+   "symbol": "NVDA",
+   "change_1d": 1.56
+  },
+  {
+   "symbol": "EURUSD",
+   "change_1d": -1.19
+  },
+  {
+   "symbol": "GBPUSD",
+   "change_1d": -1.09
+  },
+  {
+   "symbol": "AAPL",
+   "change_1d": -0.81
+  }
+ ],
+ "actions": [
+  {
+   "area": "Confirmations",
+   "priority": "P1",
+   "text": "Side on AGG (T26121000240): We SELL, broker says BUY. Owner: Trading desk + middle office."
+  },
+  {
+   "area": "Confirmations",
+   "priority": "P2",
+   "text": "Quantity on NVDA (T26120800238): Ours 326, broker 293. Owner: Middle office."
+  },
+  {
+   "area": "Confirmations",
+   "priority": "P2",
+   "text": "Unknown on NVDA (C-X261211): No booking for SELL 121 NVDA. Owner: Confirmations team + trading desk."
+  },
+  {
+   "area": "Confirmations",
+   "priority": "P2",
+   "text": "Unconfirmed on AGG (T26112300226): No confirmation received. Owner: Confirmations team."
+  },
+  {
+   "area": "Accounting",
+   "priority": "P3",
+   "text": "Custodian statement shows a AGG dividend credit of $16,155.12 that is not in our books; book it from the custodian's income advice"
+  },
+  {
+   "area": "Accounting",
+   "priority": "P3",
+   "text": "Custodian statement shows a $35.00 custody fee debit; accrue it in the books"
+  }
+ ]
+}

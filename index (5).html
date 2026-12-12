@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Operations &amp; Risk Lab | Mantresh Agrawal</title>
+<meta name="description" content="One multi-asset portfolio followed from trade to report: market data, trade capture, confirmation matching, positions, custodian reconciliation, P&L and NAV, risk and performance, updated every business day.">
+<meta name="theme-color" content="#F7F7F4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="overview">
+
+<section class="hero">
+  <svg class="ticker" id="ticker" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot"></span>Portfolio Operations &amp; Risk Lab</span>
+      <h1>One portfolio.<br><span class="outline">Trade to report.</span></h1>
+      <p class="lead">A working model of what happens behind an investment fund every business day: trades are captured, confirmed and settled, positions are <em>reconciled</em> with the custodian, the fund is valued, risk is measured and performance is reported.</p>
+      <div class="ctas">
+        <a class="btn primary" href="report.html">Today's operations report &rarr;</a>
+        <a class="btn ghost" href="#modules">See the nine modules &darr;</a>
+      </div>
+    </div>
+    <aside class="snapshot" aria-label="Fund snapshot">
+      <div class="sh"><span>Fund snapshot</span><span id="ov-asof">loading</span></div>
+      <div class="sr"><span>Net asset value</span><b id="ov-nav">–</b></div>
+      <div class="sr"><span>NAV per unit</span><b id="ov-npu">–</b></div>
+      <div class="sr"><span>Return since launch</span><b id="ov-ret">–</b></div>
+      <div class="sr"><span>Clean confirmation rate</span><b id="ov-stp">–</b></div>
+      <div class="sr"><span>1-day VaR 99%, share of NAV</span><b id="ov-var">–</b></div>
+    </aside>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span>Why this exists</span>
+    <h2>Every number a fund reports<br>passes through operations first.</h2>
+    <p class="sub">Before a portfolio manager sees a return, someone has checked that each trade was booked correctly, confirmed with the broker, settled, and agrees with the custodian bank's records. This lab runs that whole chain every business day, on real market prices, for a simulated $10 million multi-asset fund.</p>
+    <div class="flow">
+      <span>Market data</span><i>&rarr;</i><span>Trades</span><i>&rarr;</i><span>Confirmations</span><i>&rarr;</i><span>Positions</span><i>&rarr;</i><span>Reconciliation</span><i>&rarr;</i><span>P&amp;L / NAV</span><i>&rarr;</i><span>Risk</span><i>&rarr;</i><span>Performance</span><i>&rarr;</i><span>Daily report</span>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="modules">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span>The modules</span>
+    <h2>Nine modules, one pipeline.</h2>
+    <p class="sub">Each module takes the output of the one before it. All nine update automatically after the US market closes.</p>
+    <div class="grid">
+      <a class="card" href="prices.html"><div class="top"><span class="live"><span class="dot green"></span><span data-live="prices">Live</span></span><span class="num">01</span></div>
+        <h3>Market data</h3><p>Daily closes for stocks, ETFs, currencies and gold, checked for gaps, stale prices and suspicious moves.</p>
+        <div class="foot"><span>All markets roles</span><span class="go">Open &rarr;</span></div></a>
+      <a class="card" href="trades.html"><div class="top"><span class="live"><span class="dot green"></span><span data-live="trades">Live</span></span><span class="num">02</span></div>
+        <h3>Trade blotter</h3><p>Every trade with the dates, prices, brokers and status that operations needs to settle it.</p>
+        <div class="foot"><span>Operations &middot; Trade support</span><span class="go">Open &rarr;</span></div></a>
+      <a class="card" href="confirmations.html"><div class="top"><span class="live"><span class="dot green"></span><span data-live="confirmations">Live</span></span><span class="num">03</span></div>
+        <h3>Confirmation matching</h3><p>Trades matched to broker confirmations; every difference becomes a ranked break with an owner.</p>
+        <div class="foot"><span>Trade operations</span><span class="go">Open &rarr;</span></div></a>
+      <a class="card" href="positions.html"><div class="top"><span class="live"><span class="dot green"></span><span data-live="positions">Live</span></span><span class="num">04</span></div>
+        <h3>Positions and cash</h3><p>Holdings on trade date and settlement date, weights against target, and the cash still to move.</p>
+        <div class="foot"><span>Middle office &middot; Fund ops</span><span class="go">Open &rarr;</span></div></a>
+      <a class="card" href="reconciliation.html"><div class="top"><span class="live"><span class="dot green"></span><span data-live="reconciliation">Live</span></span><span class="num">05</span></div>
+        <h3>Custodian reconciliation</h3><p>Our books against the custodian bank's statement, with every difference classified and explained.</p>
+        <div class="foot"><span>Operations &middot; Fund admin</span><span class="go">Open &rarr;</span></div></a>
+      <a class="card" href="pnl.html"><div class="top"><span class="live"><span class="dot green"></span><span data-live="pnl">Live</span></span><span class="num">06</span></div>
+        <h3>P&amp;L and NAV</h3><p>Daily fund value and value per unit, investor subscriptions and redemptions, and P&amp;L by holding.</p>
+        <div class="foot"><span>Product control &middot; Fund accounting</span><span class="go">Open &rarr;</span></div></a>
+      <a class="card" href="risk.html"><div class="top"><span class="live"><span class="dot green"></span><span data-live="risk">Live</span></span><span class="num">07</span></div>
+        <h3>Risk</h3><p>Value at Risk, expected shortfall, exposures, five stress scenarios and limit monitoring.</p>
+        <div class="foot"><span>Market risk</span><span class="go">Open &rarr;</span></div></a>
+      <a class="card" href="performance.html"><div class="top"><span class="live"><span class="dot green"></span><span data-live="performance">Live</span></span><span class="num">08</span></div>
+        <h3>Performance</h3><p>Returns against a 60/40 benchmark, Sharpe ratio, drawdowns and contribution by holding.</p>
+        <div class="foot"><span>Asset &amp; wealth management</span><span class="go">Open &rarr;</span></div></a>
+      <a class="card" href="report.html"><div class="top"><span class="live"><span class="dot green"></span><span data-live="report">Live</span></span><span class="num">09</span></div>
+        <h3>Daily operations report</h3><p>The one page a manager reads each morning, with the action items from every module.</p>
+        <div class="foot"><span>All roles</span><span class="go">Open &rarr;</span></div></a>
+    </div>
+  </div>
+</section>
+
+<script src="app.js"></script>
+<script>
+// Faint candlestick strip behind the hero (fixed seed, so it looks the same on every visit).
+(function () {
+  var svg = document.getElementById('ticker'), W = 1600, H = 260, n = 90, w = W / n;
+  svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+  var s = 7, rnd = function () { s = (s * 16807) % 2147483647; return s / 2147483647; };
+  var p = 90, out = '';
+  for (var i = 0; i < n; i++) {
+    var o = p, c = o + (rnd() - 0.46) * 22, hi = Math.max(o, c) + rnd() * 9, lo = Math.min(o, c) - rnd() * 9;
+    var col = c >= o ? '#0B8A5F' : '#C8414B', x = i * w + w / 2;
+    out += '<line x1="' + x + '" x2="' + x + '" y1="' + (H - hi) + '" y2="' + (H - lo) + '" stroke="' + col + '"/>';
+    out += '<rect x="' + (x - w * 0.3) + '" y="' + (H - Math.max(o, c)) + '" width="' + (w * 0.6) + '" height="' + Math.max(1.5, Math.abs(c - o)) + '" fill="' + col + '"/>';
+    p = Math.min(230, Math.max(30, c));
+  }
+  svg.innerHTML = out;
+})();
+</script>
+</body>
+</html>

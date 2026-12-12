@@ -1,0 +1,61 @@
+# Daily update: runs the pipeline after the US market closes, saves the new data
+# to the repository, and publishes the website.
+name: Daily update
+
+on:
+  schedule:
+    - cron: "30 22 * * 1-5"      # 22:30 UTC, Monday to Friday = 5:30 pm New York (6:30 pm in summer)
+  workflow_dispatch:              # adds a "Run workflow" button on the Actions tab
+  push:
+    branches: [main]
+    paths-ignore: ["data/**"]     # any change to the site or code also triggers a run
+
+permissions:
+  contents: write                 # to save the data files
+  pages: write                    # to publish the site
+  id-token: write
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install packages
+        run: pip install -r requirements.txt
+
+      - name: Run the pipeline (prices, trades, confirmations, positions, reconciliation, P&L, risk, performance, report)
+        run: python pipeline.py
+
+      - name: Save the new data to the repository
+        run: |
+          git config user.name "daily-update"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Daily data update $(date -u +%F)"
+          git push
+
+      - name: Prepare the website
+        uses: actions/configure-pages@v5
+
+      - name: Package the website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+      - name: Publish the website
+        id: deploy
+        uses: actions/deploy-pages@v4

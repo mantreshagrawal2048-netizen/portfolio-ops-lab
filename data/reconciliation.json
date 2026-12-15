@@ -1,25 +1,31 @@
 {
  "custodian": "Harbor Trust Custody",
  "custodian_bic": "HBTCUS33",
- "statement_date": "2026-12-11",
+ "statement_date": "2026-12-15",
  "summary": {
   "lines": 15,
-  "matched": 14,
-  "explained": 1,
-  "breaks": 0,
-  "usd_unexplained": 0.0,
-  "pending_trades": 0
+  "matched": 10,
+  "explained": 4,
+  "breaks": 1,
+  "usd_unexplained": 4099.96,
+  "pending_trades": 3
  },
  "lines": [
   {
    "symbol": "AAPL",
    "name": "Apple Inc.",
-   "book": 2536.0,
+   "book": 2657.0,
    "custodian": 2536.0,
-   "difference": 0.0,
-   "usd_difference": 0.0,
-   "status": "Matched",
-   "explanations": []
+   "difference": 121.0,
+   "usd_difference": 39908.22,
+   "status": "Explained",
+   "explanations": [
+    {
+     "cause": "Timing",
+     "amount": 121.0,
+     "text": "Unsettled trade T26121500243; clears on settlement date"
+    }
+   ]
   },
   {
    "symbol": "MSFT",
@@ -34,18 +40,24 @@
   {
    "symbol": "NVDA",
    "name": "NVIDIA Corp.",
-   "book": 5811.0,
+   "book": 6154.0,
    "custodian": 5811.0,
-   "difference": 0.0,
-   "usd_difference": 0.0,
-   "status": "Matched",
-   "explanations": []
+   "difference": 343.0,
+   "usd_difference": 41863.15,
+   "status": "Explained",
+   "explanations": [
+    {
+     "cause": "Timing",
+     "amount": 343.0,
+     "text": "Unsettled trade T26121500244; clears on settlement date"
+    }
+   ]
   },
   {
    "symbol": "JPM",
    "name": "JPMorgan Chase & Co.",
-   "book": 1971.0,
-   "custodian": 1971.0,
+   "book": 2138.0,
+   "custodian": 2138.0,
    "difference": 0.0,
    "usd_difference": 0.0,
    "status": "Matched",
@@ -64,18 +76,24 @@
   {
    "symbol": "XOM",
    "name": "Exxon Mobil Corp.",
-   "book": 3923.0,
+   "book": 4209.0,
    "custodian": 3923.0,
-   "difference": 0.0,
-   "usd_difference": 0.0,
-   "status": "Matched",
-   "explanations": []
+   "difference": 286.0,
+   "usd_difference": 42536.78,
+   "status": "Explained",
+   "explanations": [
+    {
+     "cause": "Timing",
+     "amount": 286.0,
+     "text": "Unsettled trade T26121500245; clears on settlement date"
+    }
+   ]
   },
   {
    "symbol": "SPY",
    "name": "SPDR S&P 500 ETF",
-   "book": 2622.0,
-   "custodian": 2622.0,
+   "book": 2705.0,
+   "custodian": 2705.0,
    "difference": 0.0,
    "usd_difference": 0.0,
    "status": "Matched",
@@ -105,11 +123,17 @@
    "symbol": "TLT",
    "name": "iShares 20+ Year Treasury Bond ETF",
    "book": 12486.0,
-   "custodian": 12486.0,
-   "difference": 0.0,
-   "usd_difference": 0.0,
-   "status": "Matched",
-   "explanations": []
+   "custodian": 12436.0,
+   "difference": 50.0,
+   "usd_difference": 4099.96,
+   "status": "Break",
+   "explanations": [
+    {
+     "cause": "Unexplained",
+     "amount": 50.0,
+     "text": "Request the custodian's transaction history for this holding and compare trade by trade; escalate if not resolved today"
+    }
+   ]
   },
   {
    "symbol": "GLD",
@@ -154,16 +178,21 @@
   {
    "symbol": "USD",
    "name": "US dollar cash",
-   "book": 401114.51,
-   "custodian": 417234.63,
-   "difference": -16120.12,
-   "usd_difference": -16120.12,
+   "book": 319754.23,
+   "custodian": 445168.15,
+   "difference": -125413.92,
+   "usd_difference": -125413.92,
    "status": "Explained",
    "explanations": [
     {
+     "cause": "Timing",
+     "amount": -124337.16,
+     "text": "3 trade(s) not yet settled; cash moves on settlement date"
+    },
+    {
      "cause": "Income not booked",
-     "amount": -16155.12,
-     "text": "Custodian statement shows a AGG dividend credit of $16,155.12 that is not in our books; book it from the custodian's income advice"
+     "amount": -1111.76,
+     "text": "Custodian statement shows a JPM dividend credit of $1,111.76 that is not in our books; book it from the custodian's income advice"
     },
     {
      "cause": "Fee",

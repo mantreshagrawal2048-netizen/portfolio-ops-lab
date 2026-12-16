@@ -1,70 +1,10 @@
 {
- "as_of": "2026-12-15",
- "count": 245,
- "bought_usd": 16334196.85,
+ "as_of": "2026-12-14",
+ "count": 242,
+ "bought_usd": 16209863.84,
  "sold_usd": 3711522.49,
- "commissions": 571.41,
+ "commissions": 567.26,
  "trades": [
-  {
-   "trade_id": "T26121500245",
-   "trade_date": "2026-12-15",
-   "settle_date": "2026-12-16",
-   "symbol": "XOM",
-   "name": "Exxon Mobil Corp.",
-   "asset_class": "US equity",
-   "side": "BUY",
-   "quantity": 286.0,
-   "price": 148.759742,
-   "gross_usd": 42545.29,
-   "commission": 1.43,
-   "net_usd": 42546.72,
-   "broker": "Meridian Capital Markets",
-   "broker_bic": "MCMKUS31",
-   "account": "FUND-001",
-   "fx_quote": null,
-   "reason": "Rebalance: weight 4.66% vs target 5%",
-   "status": "Pending settlement"
-  },
-  {
-   "trade_id": "T26121500244",
-   "trade_date": "2026-12-15",
-   "settle_date": "2026-12-16",
-   "symbol": "NVDA",
-   "name": "NVIDIA Corp.",
-   "asset_class": "US equity",
-   "side": "BUY",
-   "quantity": 343.0,
-   "price": 122.074413,
-   "gross_usd": 41871.52,
-   "commission": 1.72,
-   "net_usd": 41873.24,
-   "broker": "Halvorsen & Co.",
-   "broker_bic": "HALVUS44",
-   "account": "FUND-001",
-   "fx_quote": null,
-   "reason": "Rebalance: weight 5.67% vs target 6%",
-   "status": "Pending settlement"
-  },
-  {
-   "trade_id": "T26121500243",
-   "trade_date": "2026-12-15",
-   "settle_date": "2026-12-16",
-   "symbol": "AAPL",
-   "name": "Apple Inc.",
-   "asset_class": "US equity",
-   "side": "BUY",
-   "quantity": 121.0,
-   "price": 329.885971,
-   "gross_usd": 39916.2,
-   "commission": 1.0,
-   "net_usd": 39917.2,
-   "broker": "Meridian Capital Markets",
-   "broker_bic": "MCMKUS31",
-   "account": "FUND-001",
-   "fx_quote": null,
-   "reason": "Rebalance: weight 6.68% vs target 7%",
-   "status": "Pending settlement"
-  },
   {
    "trade_id": "T26121400242",
    "trade_date": "2026-12-14",
@@ -83,7 +23,7 @@
    "account": "FUND-001",
    "fx_quote": null,
    "reason": "Rebalance: weight 14.54% vs target 15%",
-   "status": "Settled"
+   "status": "Pending settlement"
   },
   {
    "trade_id": "T26121400241",
@@ -103,7 +43,7 @@
    "account": "FUND-001",
    "fx_quote": null,
    "reason": "Rebalance: weight 4.61% vs target 5%",
-   "status": "Settled"
+   "status": "Pending settlement"
   },
   {
    "trade_id": "T26121000240",
@@ -403,7 +343,7 @@
    "account": "FUND-001",
    "fx_quote": null,
    "reason": "Rebalance: weight 14.37% vs target 15%",
-   "status": "Settled"
+   "status": "Settled: break under review"
   },
   {
    "trade_id": "T26112300225",

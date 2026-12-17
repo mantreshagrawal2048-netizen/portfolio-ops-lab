@@ -1,63 +1,63 @@
 {
- "as_of": "2026-12-14",
- "generated_at": "2026-12-16 09:55 UTC",
+ "as_of": "2026-12-16",
+ "generated_at": "2026-12-17 02:38 UTC",
  "market_data": {
   "instruments": 15,
   "issues": 0,
   "reviews": 2
  },
  "trading": {
-  "trades_today": 2,
-  "settling_next_day": 2,
-  "flows_today": 150000.0,
-  "settling_usd": 107021.12
+  "trades_today": 1,
+  "settling_next_day": 1,
+  "flows_today": 120000.0,
+  "settling_usd": 46887.67
  },
  "confirmations": {
-  "stp_rate": 83.3,
-  "open_breaks": 4,
+  "stp_rate": 89.5,
+  "open_breaks": 3,
   "p1": 1
  },
  "reconciliation": {
   "lines": 15,
-  "matched": 11,
-  "explained": 3,
+  "matched": 12,
+  "explained": 2,
   "breaks": 1,
-  "usd_unexplained": 33267.0,
-  "pending_trades": 2
+  "usd_unexplained": 7929.4,
+  "pending_trades": 1
  },
  "pnl": {
-  "nav": 12577977.23,
-  "nav_per_unit": 9.7871,
-  "day_pnl": -123843.08,
-  "day_return": -0.975,
-  "itd_return": -2.13
+  "nav": 12615806.82,
+  "nav_per_unit": 9.7229,
+  "day_pnl": 40002.09,
+  "day_return": 0.318,
+  "itd_return": -2.77
  },
  "risk": {
-  "var99": 241717.53,
-  "var99_pct": 1.922,
+  "var99": 247651.35,
+  "var99_pct": 1.963,
   "limit_pct": 2.5,
   "breaches": 0
  },
  "movers": [
   {
    "symbol": "NVDA",
-   "change_1d": -3.07
-  },
-  {
-   "symbol": "JPM",
-   "change_1d": -2.91
-  },
-  {
-   "symbol": "MSFT",
-   "change_1d": -2.66
+   "change_1d": 3.41
   },
   {
    "symbol": "GS",
-   "change_1d": -1.79
+   "change_1d": 2.48
   },
   {
-   "symbol": "AAPL",
-   "change_1d": -1.77
+   "symbol": "GLD",
+   "change_1d": -1.19
+  },
+  {
+   "symbol": "SPY",
+   "change_1d": 1.1
+  },
+  {
+   "symbol": "TLT",
+   "change_1d": -0.84
   }
  ],
  "actions": [
@@ -74,22 +74,17 @@
   {
    "area": "Confirmations",
    "priority": "P2",
-   "text": "Unknown on AGG (C-X261214): No booking for BUY 232 AGG. Owner: Confirmations team + trading desk."
-  },
-  {
-   "area": "Confirmations",
-   "priority": "P2",
-   "text": "Unconfirmed on AGG (T26112300226): No confirmation received. Owner: Confirmations team."
+   "text": "Unknown on AGG (C-X261216): No booking for BUY 167 AGG. Owner: Confirmations team + trading desk."
   },
   {
    "area": "Reconciliation",
    "priority": "P1",
-   "text": "Unexplained difference on AAPL: book 2,536.00 vs custodian 2,436.00. Request the custodian's transaction history."
+   "text": "Unexplained difference on GS: book 794.00 vs custodian 784.00. Request the custodian's transaction history."
   },
   {
    "area": "Accounting",
    "priority": "P3",
-   "text": "Custodian statement shows a MSFT dividend credit of $474.24 that is not in our books; book it from the custodian's income advice"
+   "text": "Custodian statement shows a MSFT dividend credit of $1,073.80 that is not in our books; book it from the custodian's income advice"
   },
   {
    "area": "Accounting",

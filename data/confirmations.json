@@ -1,16 +1,16 @@
 {
- "as_of": "2026-12-14",
- "window_start": "2026-11-20",
+ "as_of": "2026-12-16",
+ "window_start": "2026-11-24",
  "stats": {
-  "trades_in_window": 18,
-  "confirms_received": 18,
-  "matched": 17,
-  "clean": 15,
-  "stp_rate": 83.3,
-  "open_breaks": 4,
+  "trades_in_window": 19,
+  "confirms_received": 20,
+  "matched": 19,
+  "clean": 17,
+  "stp_rate": 89.5,
+  "open_breaks": 3,
   "p1": 1,
   "by_method": {
-   "Reference": 15,
+   "Reference": 17,
    "Economic": 2
   },
   "by_type": {
@@ -18,7 +18,7 @@
    "QUANTITY": 1,
    "SETTLE_DATE": 0,
    "SIDE": 1,
-   "UNCONFIRMED": 1,
+   "UNCONFIRMED": 0,
    "UNKNOWN": 1,
    "DUPLICATE": 0
   }
@@ -32,7 +32,7 @@
    "broker": "Meridian Capital Markets",
    "trade_date": "2026-12-10",
    "settle_date": "2026-12-11",
-   "days_to_settle": -1,
+   "days_to_settle": -3,
    "detail": "We SELL, broker says BUY",
    "usd_notional": 43327.92,
    "usd_impact": 43327.92,
@@ -50,7 +50,7 @@
    "broker": "Halvorsen & Co.",
    "trade_date": "2026-12-08",
    "settle_date": "2026-12-09",
-   "days_to_settle": -3,
+   "days_to_settle": -5,
    "detail": "Ours 326, broker 293",
    "usd_notional": 42342.83,
    "usd_impact": 4286.24,
@@ -63,74 +63,23 @@
   {
    "break_type": "UNKNOWN",
    "trade_id": null,
-   "confirm_id": "C-X261214",
+   "confirm_id": "C-X261216",
    "symbol": "AGG",
-   "broker": "Northfield Securities",
-   "trade_date": "2026-12-04",
-   "settle_date": "2026-12-07",
-   "days_to_settle": -5,
-   "detail": "No booking for BUY 232 AGG",
-   "usd_notional": 22170.13,
-   "usd_impact": 22170.13,
+   "broker": "Meridian Capital Markets",
+   "trade_date": "2026-12-10",
+   "settle_date": "2026-12-11",
+   "days_to_settle": -3,
+   "detail": "No booking for BUY 167 AGG",
+   "usd_notional": 16043.82,
+   "usd_impact": 16043.82,
    "owner": "Confirmations team + trading desk",
    "next_action": "Broker confirmed a trade we have no record of. Ask the desk today: either a missed booking or the broker's error.",
    "score": 63.0,
    "priority": "P2",
    "chaser": ""
-  },
-  {
-   "break_type": "UNCONFIRMED",
-   "trade_id": "T26112300226",
-   "confirm_id": null,
-   "symbol": "AGG",
-   "broker": "Halvorsen & Co.",
-   "trade_date": "2026-11-23",
-   "settle_date": "2026-11-24",
-   "days_to_settle": -13,
-   "detail": "No confirmation received",
-   "usd_notional": 81531.58,
-   "usd_impact": 81531.58,
-   "owner": "Confirmations team",
-   "next_action": "No confirmation received. Chase the broker (draft below) and escalate if it is still missing the day before settlement.",
-   "score": 60.0,
-   "priority": "P2",
-   "chaser": "Subject: Missing confirmation, BUY 847 AGG on 2026-11-23\n\nHello Halvorsen & Co. confirmations team,\n\nWe have not received your confirmation for our ref T26112300226: BUY 847 AGG at 96.259246, trade date 2026-11-23, settling 2026-11-24. Please send it or tell us of any difference today.\n\nThank you,\nFund operations"
   }
  ],
  "matched": [
-  {
-   "trade_id": "T26112300225",
-   "confirm_id": "C-26112300225",
-   "symbol": "NVDA",
-   "side": "SELL",
-   "quantity": 1208.0,
-   "price": 165.016993,
-   "broker": "Meridian Capital Markets",
-   "method": "Reference",
-   "clean": true
-  },
-  {
-   "trade_id": "T26112400227",
-   "confirm_id": "C-26112400227",
-   "symbol": "NVDA",
-   "side": "BUY",
-   "quantity": 267.0,
-   "price": 155.411081,
-   "broker": "Northfield Securities",
-   "method": "Reference",
-   "clean": true
-  },
-  {
-   "trade_id": "T26112400228",
-   "confirm_id": "C-26112400228",
-   "symbol": "GS",
-   "side": "BUY",
-   "quantity": 49.0,
-   "price": 806.181224,
-   "broker": "Meridian Capital Markets",
-   "method": "Reference",
-   "clean": true
-  },
   {
    "trade_id": "T26113000229",
    "confirm_id": "C-26113000229",
@@ -264,6 +213,61 @@
    "clean": true
   },
   {
+   "trade_id": "T26121500243",
+   "confirm_id": "C-26121500243",
+   "symbol": "AAPL",
+   "side": "BUY",
+   "quantity": 125.0,
+   "price": 327.745529,
+   "broker": "Meridian Capital Markets",
+   "method": "Reference",
+   "clean": true
+  },
+  {
+   "trade_id": "T26121500244",
+   "confirm_id": "C-26121500244",
+   "symbol": "MSFT",
+   "side": "BUY",
+   "quantity": 89.0,
+   "price": 422.364455,
+   "broker": "Meridian Capital Markets",
+   "method": "Reference",
+   "clean": true
+  },
+  {
+   "trade_id": "T26121500245",
+   "confirm_id": "C-26121500245",
+   "symbol": "NVDA",
+   "side": "BUY",
+   "quantity": 458.0,
+   "price": 119.243845,
+   "broker": "Halvorsen & Co.",
+   "method": "Reference",
+   "clean": true
+  },
+  {
+   "trade_id": "T26121500246",
+   "confirm_id": "C-26121500246",
+   "symbol": "XOM",
+   "side": "BUY",
+   "quantity": 324.0,
+   "price": 146.659331,
+   "broker": "Meridian Capital Markets",
+   "method": "Reference",
+   "clean": true
+  },
+  {
+   "trade_id": "T26121600247",
+   "confirm_id": "C-26121600247",
+   "symbol": "EFA",
+   "side": "BUY",
+   "quantity": 490.0,
+   "price": 95.689132,
+   "broker": "Halvorsen & Co.",
+   "method": "Reference",
+   "clean": true
+  },
+  {
    "trade_id": "T26120400233",
    "confirm_id": "C-26120400233",
    "symbol": "MSFT",
@@ -287,10 +291,6 @@
   }
  ],
  "injected": [
-  {
-   "trade_id": "T26112300226",
-   "type": "UNCONFIRMED"
-  },
   {
    "trade_id": "T26120800238",
    "type": "QUANTITY"

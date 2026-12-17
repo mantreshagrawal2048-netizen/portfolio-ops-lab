@@ -1,37 +1,31 @@
 {
  "custodian": "Harbor Trust Custody",
  "custodian_bic": "HBTCUS33",
- "statement_date": "2026-12-14",
+ "statement_date": "2026-12-16",
  "summary": {
   "lines": 15,
-  "matched": 11,
-  "explained": 3,
+  "matched": 12,
+  "explained": 2,
   "breaks": 1,
-  "usd_unexplained": 33267.0,
-  "pending_trades": 2
+  "usd_unexplained": 7929.4,
+  "pending_trades": 1
  },
  "lines": [
   {
    "symbol": "AAPL",
    "name": "Apple Inc.",
-   "book": 2536.0,
-   "custodian": 2436.0,
-   "difference": 100.0,
-   "usd_difference": 33267.0,
-   "status": "Break",
-   "explanations": [
-    {
-     "cause": "Unexplained",
-     "amount": 100.0,
-     "text": "Request the custodian's transaction history for this holding and compare trade by trade; escalate if not resolved today"
-    }
-   ]
+   "book": 2661.0,
+   "custodian": 2661.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
   },
   {
    "symbol": "MSFT",
    "name": "Microsoft Corp.",
-   "book": 1976.0,
-   "custodian": 1976.0,
+   "book": 2065.0,
+   "custodian": 2065.0,
    "difference": 0.0,
    "usd_difference": 0.0,
    "status": "Matched",
@@ -40,8 +34,8 @@
   {
    "symbol": "NVDA",
    "name": "NVIDIA Corp.",
-   "book": 5811.0,
-   "custodian": 5811.0,
+   "book": 6269.0,
+   "custodian": 6269.0,
    "difference": 0.0,
    "usd_difference": 0.0,
    "status": "Matched",
@@ -51,33 +45,33 @@
    "symbol": "JPM",
    "name": "JPMorgan Chase & Co.",
    "book": 2138.0,
-   "custodian": 1971.0,
-   "difference": 167.0,
-   "usd_difference": 49113.03,
-   "status": "Explained",
-   "explanations": [
-    {
-     "cause": "Timing",
-     "amount": 167.0,
-     "text": "Unsettled trade T26121400241; clears on settlement date"
-    }
-   ]
-  },
-  {
-   "symbol": "GS",
-   "name": "Goldman Sachs Group Inc.",
-   "book": 794.0,
-   "custodian": 794.0,
+   "custodian": 2138.0,
    "difference": 0.0,
    "usd_difference": 0.0,
    "status": "Matched",
    "explanations": []
   },
   {
+   "symbol": "GS",
+   "name": "Goldman Sachs Group Inc.",
+   "book": 794.0,
+   "custodian": 784.0,
+   "difference": 10.0,
+   "usd_difference": 7929.4,
+   "status": "Break",
+   "explanations": [
+    {
+     "cause": "Unexplained",
+     "amount": 10.0,
+     "text": "Request the custodian's transaction history for this holding and compare trade by trade; escalate if not resolved today"
+    }
+   ]
+  },
+  {
    "symbol": "XOM",
    "name": "Exxon Mobil Corp.",
-   "book": 3923.0,
-   "custodian": 3923.0,
+   "book": 4247.0,
+   "custodian": 4247.0,
    "difference": 0.0,
    "usd_difference": 0.0,
    "status": "Matched",
@@ -87,27 +81,27 @@
    "symbol": "SPY",
    "name": "SPDR S&P 500 ETF",
    "book": 2705.0,
-   "custodian": 2622.0,
-   "difference": 83.0,
-   "usd_difference": 57886.69,
-   "status": "Explained",
-   "explanations": [
-    {
-     "cause": "Timing",
-     "amount": 83.0,
-     "text": "Unsettled trade T26121400242; clears on settlement date"
-    }
-   ]
-  },
-  {
-   "symbol": "EFA",
-   "name": "iShares MSCI EAFE ETF",
-   "book": 12697.0,
-   "custodian": 12697.0,
+   "custodian": 2705.0,
    "difference": 0.0,
    "usd_difference": 0.0,
    "status": "Matched",
    "explanations": []
+  },
+  {
+   "symbol": "EFA",
+   "name": "iShares MSCI EAFE ETF",
+   "book": 13187.0,
+   "custodian": 12697.0,
+   "difference": 490.0,
+   "usd_difference": 46878.3,
+   "status": "Explained",
+   "explanations": [
+    {
+     "cause": "Timing",
+     "amount": 490.0,
+     "text": "Unsettled trade T26121600247; clears on settlement date"
+    }
+   ]
   },
   {
    "symbol": "AGG",
@@ -172,21 +166,21 @@
   {
    "symbol": "USD",
    "name": "US dollar cash",
-   "book": 444091.39,
-   "custodian": 551553.75,
-   "difference": -107462.36,
-   "usd_difference": -107462.36,
+   "book": 336505.43,
+   "custodian": 384434.35,
+   "difference": -47928.92,
+   "usd_difference": -47928.92,
    "status": "Explained",
    "explanations": [
     {
      "cause": "Timing",
-     "amount": -107023.12,
-     "text": "2 trade(s) not yet settled; cash moves on settlement date"
+     "amount": -46890.12,
+     "text": "1 trade(s) not yet settled; cash moves on settlement date"
     },
     {
      "cause": "Income not booked",
-     "amount": -474.24,
-     "text": "Custodian statement shows a MSFT dividend credit of $474.24 that is not in our books; book it from the custodian's income advice"
+     "amount": -1073.8,
+     "text": "Custodian statement shows a MSFT dividend credit of $1,073.80 that is not in our books; book it from the custodian's income advice"
     },
     {
      "cause": "Fee",

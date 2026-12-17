@@ -1,101 +1,101 @@
 {
- "as_of": "2026-12-14",
- "nav": 12577977.23,
+ "as_of": "2026-12-16",
+ "nav": 12615806.82,
  "lookback_days": 250,
- "var95": 130786.37,
- "var99": 241717.53,
- "es975": 221127.64,
- "param_var99": 195757.92,
- "var99_pct": 1.922,
- "vol_annual_pct": 10.62,
- "beta_spy": 0.63,
+ "var95": 133132.23,
+ "var99": 247651.35,
+ "es975": 226927.15,
+ "param_var99": 201108.69,
+ "var99_pct": 1.963,
+ "vol_annual_pct": 10.88,
+ "beta_spy": 0.64,
  "exposure_by_class": {
-  "US equity": 33.77,
-  "Bonds": 23.09,
-  "US equity ETF": 15.0,
-  "Intl equity ETF": 9.85,
-  "FX cash": 9.78,
-  "Commodities": 4.98,
-  "USD cash": 3.53
+  "US equity": 34.81,
+  "Bonds": 22.92,
+  "US equity ETF": 14.93,
+  "Intl equity ETF": 10.0,
+  "FX cash": 9.72,
+  "Commodities": 4.96,
+  "USD cash": 2.67
  },
  "exposure_by_currency": {
-  "USD": 90.22,
-  "EUR": 5.07,
-  "GBP": 2.9,
-  "JPY": 1.82
+  "USD": 90.28,
+  "EUR": 5.04,
+  "GBP": 2.87,
+  "JPY": 1.81
  },
  "top_holdings": [
   {
    "symbol": "SPY",
-   "weight": 15.0
+   "weight": 14.93
   },
   {
    "symbol": "AGG",
-   "weight": 14.92
+   "weight": 14.84
   },
   {
    "symbol": "EFA",
-   "weight": 9.85
+   "weight": 10.0
   },
   {
    "symbol": "TLT",
-   "weight": 8.17
+   "weight": 8.08
   },
   {
    "symbol": "MSFT",
-   "weight": 6.73
+   "weight": 6.91
   }
  ],
  "stress": [
   {
    "scenario": "Equity crash",
    "description": "Stocks fall 20%, international 22%",
-   "pnl": -1499371.31,
-   "pct": -11.92
+   "pnl": -1532503.22,
+   "pct": -12.15
   },
   {
    "scenario": "Rates up 100bp",
    "description": "Bond prices fall by duration: TLT about -17%, AGG about -6%",
-   "pnl": -287379.65,
-   "pct": -2.28
+   "pnl": -285625.23,
+   "pct": -2.26
   },
   {
    "scenario": "US dollar +10%",
    "description": "Foreign-currency cash loses about 9.1% in USD",
-   "pnl": -186254.45,
+   "pnl": -187268.22,
    "pct": -1.48
   },
   {
    "scenario": "Gold -15%",
    "description": "Gold sells off",
-   "pnl": -93867.26,
-   "pct": -0.75
+   "pnl": -93791.69,
+   "pct": -0.74
   },
   {
    "scenario": "2022 replay",
    "description": "Stocks -18%, long bonds -30%, broad bonds -13%, USD +8%",
-   "pnl": -1995353.1,
-   "pct": -15.86
+   "pnl": -2021703.74,
+   "pct": -16.03
   }
  ],
  "limits": [
   {
    "limit": "1-day VaR 99%",
-   "value": 1.92,
+   "value": 1.96,
    "limit_value": 2.5,
    "unit": "% of NAV",
    "status": "OK"
   },
   {
    "limit": "Largest single stock",
-   "value": 6.73,
+   "value": 6.91,
    "limit_value": 10.0,
    "unit": "% of NAV",
    "status": "OK"
   },
   {
    "limit": "USD cash floor",
-   "value": 3.53,
+   "value": 2.67,
    "limit_value": 0.5,
    "unit": "% of NAV (minimum)",
    "status": "OK"
@@ -110,23 +110,23 @@
    0,
    2,
    9,
-   6,
-   14,
-   18,
-   29,
+   7,
+   15,
+   17,
+   28,
    32,
-   37,
-   29,
-   29,
-   18,
-   11,
-   4,
+   40,
+   28,
+   28,
+   20,
+   10,
+   3,
+   1,
+   1,
+   1,
+   1,
    2,
-   1,
-   1,
-   1,
-   1,
-   1,
+   0,
    0,
    0,
    0,
@@ -135,59 +135,59 @@
    1
   ],
   "edges": [
-   -297973.09,
-   -273663.16,
-   -249353.23,
-   -225043.29,
-   -200733.36,
-   -176423.43,
-   -152113.5,
-   -127803.57,
-   -103493.64,
-   -79183.71,
-   -54873.77,
-   -30563.84,
-   -6253.91,
-   18056.02,
-   42365.95,
-   66675.88,
-   90985.81,
-   115295.75,
-   139605.68,
-   163915.61,
-   188225.54,
-   212535.47,
-   236845.4,
-   261155.33,
-   285465.27,
-   309775.2,
-   334085.13,
-   358395.06,
-   382704.99,
-   407014.92,
-   431324.86
+   -307858.61,
+   -282609.55,
+   -257360.48,
+   -232111.41,
+   -206862.34,
+   -181613.27,
+   -156364.2,
+   -131115.13,
+   -105866.06,
+   -80616.99,
+   -55367.93,
+   -30118.86,
+   -4869.79,
+   20379.28,
+   45628.35,
+   70877.42,
+   96126.49,
+   121375.56,
+   146624.62,
+   171873.69,
+   197122.76,
+   222371.83,
+   247620.9,
+   272869.97,
+   298119.04,
+   323368.11,
+   348617.17,
+   373866.24,
+   399115.31,
+   424364.38,
+   449613.45
   ]
  },
  "worst_days": [
   {
    "date": "2026-11-20",
-   "pnl": -297973.09
+   "pnl": -307858.61
   },
   {
    "date": "2026-11-05",
-   "pnl": -293067.29
+   "pnl": -301252.56
   },
   {
    "date": "2026-12-10",
-   "pnl": -251842.89
+   "pnl": -257878.9
   },
   {
    "date": "2026-06-05",
-   "pnl": -231178.9
+   "pnl": -237006.35
   },
   {
    "date": "2026-03-26",
-   "pnl": -162173.22
+   "pnl": -164854.6
   }
  ]
 }

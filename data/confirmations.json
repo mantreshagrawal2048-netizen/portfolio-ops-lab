@@ -1,17 +1,17 @@
 {
- "as_of": "2026-12-16",
- "window_start": "2026-11-24",
+ "as_of": "2026-12-17",
+ "window_start": "2026-11-25",
  "stats": {
-  "trades_in_window": 19,
-  "confirms_received": 20,
-  "matched": 19,
-  "clean": 17,
-  "stp_rate": 89.5,
+  "trades_in_window": 21,
+  "confirms_received": 22,
+  "matched": 21,
+  "clean": 19,
+  "stp_rate": 90.5,
   "open_breaks": 3,
   "p1": 1,
   "by_method": {
-   "Reference": 17,
-   "Economic": 2
+   "Reference": 18,
+   "Economic": 3
   },
   "by_type": {
    "PRICE": 0,
@@ -32,7 +32,7 @@
    "broker": "Meridian Capital Markets",
    "trade_date": "2026-12-10",
    "settle_date": "2026-12-11",
-   "days_to_settle": -3,
+   "days_to_settle": -4,
    "detail": "We SELL, broker says BUY",
    "usd_notional": 43327.92,
    "usd_impact": 43327.92,
@@ -50,7 +50,7 @@
    "broker": "Halvorsen & Co.",
    "trade_date": "2026-12-08",
    "settle_date": "2026-12-09",
-   "days_to_settle": -5,
+   "days_to_settle": -6,
    "detail": "Ours 326, broker 293",
    "usd_notional": 42342.83,
    "usd_impact": 4286.24,
@@ -63,15 +63,15 @@
   {
    "break_type": "UNKNOWN",
    "trade_id": null,
-   "confirm_id": "C-X261216",
-   "symbol": "AGG",
-   "broker": "Meridian Capital Markets",
-   "trade_date": "2026-12-10",
-   "settle_date": "2026-12-11",
-   "days_to_settle": -3,
-   "detail": "No booking for BUY 167 AGG",
-   "usd_notional": 16043.82,
-   "usd_impact": 16043.82,
+   "confirm_id": "C-X261217",
+   "symbol": "JPM",
+   "broker": "Northfield Securities",
+   "trade_date": "2026-12-14",
+   "settle_date": "2026-12-15",
+   "days_to_settle": -2,
+   "detail": "No booking for SELL 62 JPM",
+   "usd_notional": 18237.23,
+   "usd_impact": 18237.23,
    "owner": "Confirmations team + trading desk",
    "next_action": "Broker confirmed a trade we have no record of. Ask the desk today: either a missed booking or the broker's error.",
    "score": 63.0,
@@ -268,6 +268,17 @@
    "clean": true
   },
   {
+   "trade_id": "T26121700249",
+   "confirm_id": "C-26121700249",
+   "symbol": "AGG",
+   "side": "BUY",
+   "quantity": 716.0,
+   "price": 95.82916,
+   "broker": "Meridian Capital Markets",
+   "method": "Reference",
+   "clean": true
+  },
+  {
    "trade_id": "T26120400233",
    "confirm_id": "C-26120400233",
    "symbol": "MSFT",
@@ -286,6 +297,17 @@
    "quantity": 628.0,
    "price": 95.560886,
    "broker": "Northfield Securities",
+   "method": "Economic",
+   "clean": true
+  },
+  {
+   "trade_id": "T26121700248",
+   "confirm_id": "C-26121700248",
+   "symbol": "NVDA",
+   "side": "SELL",
+   "quantity": 656.0,
+   "price": 137.74245,
+   "broker": "Meridian Capital Markets",
    "method": "Economic",
    "clean": true
   }

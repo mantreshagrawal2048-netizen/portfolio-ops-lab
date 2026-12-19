@@ -1,14 +1,14 @@
 {
  "custodian": "Harbor Trust Custody",
  "custodian_bic": "HBTCUS33",
- "statement_date": "2026-12-16",
+ "statement_date": "2026-12-17",
  "summary": {
   "lines": 15,
   "matched": 12,
-  "explained": 2,
-  "breaks": 1,
-  "usd_unexplained": 7929.4,
-  "pending_trades": 1
+  "explained": 3,
+  "breaks": 0,
+  "usd_unexplained": 0.0,
+  "pending_trades": 2
  },
  "lines": [
   {
@@ -34,12 +34,18 @@
   {
    "symbol": "NVDA",
    "name": "NVIDIA Corp.",
-   "book": 6269.0,
+   "book": 5613.0,
    "custodian": 6269.0,
-   "difference": 0.0,
-   "usd_difference": 0.0,
-   "status": "Matched",
-   "explanations": []
+   "difference": -656.0,
+   "usd_difference": -90377.12,
+   "status": "Explained",
+   "explanations": [
+    {
+     "cause": "Timing",
+     "amount": -656.0,
+     "text": "Unsettled trade T26121700248; clears on settlement date"
+    }
+   ]
   },
   {
    "symbol": "JPM",
@@ -55,17 +61,11 @@
    "symbol": "GS",
    "name": "Goldman Sachs Group Inc.",
    "book": 794.0,
-   "custodian": 784.0,
-   "difference": 10.0,
-   "usd_difference": 7929.4,
-   "status": "Break",
-   "explanations": [
-    {
-     "cause": "Unexplained",
-     "amount": 10.0,
-     "text": "Request the custodian's transaction history for this holding and compare trade by trade; escalate if not resolved today"
-    }
-   ]
+   "custodian": 794.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
   },
   {
    "symbol": "XOM",
@@ -91,27 +91,27 @@
    "symbol": "EFA",
    "name": "iShares MSCI EAFE ETF",
    "book": 13187.0,
-   "custodian": 12697.0,
-   "difference": 490.0,
-   "usd_difference": 46878.3,
-   "status": "Explained",
-   "explanations": [
-    {
-     "cause": "Timing",
-     "amount": 490.0,
-     "text": "Unsettled trade T26121600247; clears on settlement date"
-    }
-   ]
-  },
-  {
-   "symbol": "AGG",
-   "name": "iShares Core US Aggregate Bond ETF",
-   "book": 19464.0,
-   "custodian": 19464.0,
+   "custodian": 13187.0,
    "difference": 0.0,
    "usd_difference": 0.0,
    "status": "Matched",
    "explanations": []
+  },
+  {
+   "symbol": "AGG",
+   "name": "iShares Core US Aggregate Bond ETF",
+   "book": 20180.0,
+   "custodian": 19464.0,
+   "difference": 716.0,
+   "usd_difference": 68599.96,
+   "status": "Explained",
+   "explanations": [
+    {
+     "cause": "Timing",
+     "amount": 716.0,
+     "text": "Unsettled trade T26121700249; clears on settlement date"
+    }
+   ]
   },
   {
    "symbol": "TLT",
@@ -166,21 +166,21 @@
   {
    "symbol": "USD",
    "name": "US dollar cash",
-   "book": 336505.43,
-   "custodian": 384434.35,
-   "difference": -47928.92,
-   "usd_difference": -47928.92,
+   "book": 387243.94,
+   "custodian": 370673.7,
+   "difference": 16570.24,
+   "usd_difference": 16570.24,
    "status": "Explained",
    "explanations": [
     {
      "cause": "Timing",
-     "amount": -46890.12,
-     "text": "1 trade(s) not yet settled; cash moves on settlement date"
+     "amount": 21738.51,
+     "text": "2 trade(s) not yet settled; cash moves on settlement date"
     },
     {
      "cause": "Income not booked",
-     "amount": -1073.8,
-     "text": "Custodian statement shows a MSFT dividend credit of $1,073.80 that is not in our books; book it from the custodian's income advice"
+     "amount": -5203.27,
+     "text": "Custodian statement shows a NVDA dividend credit of $5,203.27 that is not in our books; book it from the custodian's income advice"
     },
     {
      "cause": "Fee",

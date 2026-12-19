@@ -245,4 +245,6 @@ T26121500243,2026-12-15,2026-12-16,AAPL,Apple Inc.,US equity,BUY,125.0,327.74552
 T26121500244,2026-12-15,2026-12-16,MSFT,Microsoft Corp.,US equity,BUY,89.0,422.364455,37590.44,1.0,37591.44,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 6.70% vs target 7%,Settled
 T26121500245,2026-12-15,2026-12-16,NVDA,NVIDIA Corp.,US equity,BUY,458.0,119.243845,54613.68,2.29,54615.97,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 5.56% vs target 6%,Settled
 T26121500246,2026-12-15,2026-12-16,XOM,Exxon Mobil Corp.,US equity,BUY,324.0,146.659331,47517.62,1.62,47519.24,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 4.62% vs target 5%,Settled
-T26121600247,2026-12-16,2026-12-17,EFA,iShares MSCI EAFE ETF,Intl equity ETF,BUY,490.0,95.689132,46887.67,2.45,46890.12,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 9.63% vs target 10%,Pending settlement
+T26121600247,2026-12-16,2026-12-17,EFA,iShares MSCI EAFE ETF,Intl equity ETF,BUY,490.0,95.689132,46887.67,2.45,46890.12,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 9.63% vs target 10%,Settled
+T26121700248,2026-12-17,2026-12-18,NVDA,NVIDIA Corp.,US equity,SELL,656.0,137.74245,90359.05,3.28,90355.77,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 6.70% vs target 6%,Pending settlement
+T26121700249,2026-12-17,2026-12-18,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,716.0,95.82916,68613.68,3.58,68617.26,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 14.47% vs target 15%,Pending settlement

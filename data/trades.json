@@ -1,10 +1,70 @@
 {
- "as_of": "2026-12-17",
- "count": 249,
- "bought_usd": 16506055.12,
+ "as_of": "2026-12-21",
+ "count": 252,
+ "bought_usd": 16662441.48,
  "sold_usd": 3801881.54,
- "commissions": 582.48,
+ "commissions": 589.74,
  "trades": [
+  {
+   "trade_id": "T26122100252",
+   "trade_date": "2026-12-21",
+   "settle_date": "2026-12-22",
+   "symbol": "GLD",
+   "name": "SPDR Gold Shares",
+   "asset_class": "Commodities",
+   "side": "BUY",
+   "quantity": 137.0,
+   "price": 331.356267,
+   "gross_usd": 45395.81,
+   "commission": 1.0,
+   "net_usd": 45396.81,
+   "broker": "Halvorsen & Co.",
+   "broker_bic": "HALVUS44",
+   "account": "FUND-001",
+   "fx_quote": null,
+   "reason": "Rebalance: weight 4.66% vs target 5%",
+   "status": "Pending settlement"
+  },
+  {
+   "trade_id": "T26122100251",
+   "trade_date": "2026-12-21",
+   "settle_date": "2026-12-22",
+   "symbol": "AGG",
+   "name": "iShares Core US Aggregate Bond ETF",
+   "asset_class": "Bonds",
+   "side": "BUY",
+   "quantity": 698.0,
+   "price": 95.349068,
+   "gross_usd": 66553.65,
+   "commission": 3.49,
+   "net_usd": 66557.14,
+   "broker": "Halvorsen & Co.",
+   "broker_bic": "HALVUS44",
+   "account": "FUND-001",
+   "fx_quote": null,
+   "reason": "Rebalance: weight 14.50% vs target 15%",
+   "status": "Pending settlement"
+  },
+  {
+   "trade_id": "T26121800250",
+   "trade_date": "2026-12-18",
+   "settle_date": "2026-12-21",
+   "symbol": "TLT",
+   "name": "iShares 20+ Year Treasury Bond ETF",
+   "asset_class": "Bonds",
+   "side": "BUY",
+   "quantity": 553.0,
+   "price": 80.356064,
+   "gross_usd": 44436.9,
+   "commission": 2.77,
+   "net_usd": 44439.67,
+   "broker": "Meridian Capital Markets",
+   "broker_bic": "MCMKUS31",
+   "account": "FUND-001",
+   "fx_quote": null,
+   "reason": "Rebalance: weight 7.66% vs target 8%",
+   "status": "Settled"
+  },
   {
    "trade_id": "T26121700249",
    "trade_date": "2026-12-17",
@@ -23,7 +83,7 @@
    "account": "FUND-001",
    "fx_quote": null,
    "reason": "Rebalance: weight 14.47% vs target 15%",
-   "status": "Pending settlement"
+   "status": "Settled"
   },
   {
    "trade_id": "T26121700248",
@@ -43,7 +103,7 @@
    "account": "FUND-001",
    "fx_quote": null,
    "reason": "Rebalance: weight 6.70% vs target 6%",
-   "status": "Pending settlement"
+   "status": "Settled"
   },
   {
    "trade_id": "T26121600247",

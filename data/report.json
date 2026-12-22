@@ -1,63 +1,63 @@
 {
- "as_of": "2026-12-17",
- "generated_at": "2026-12-19 01:28 UTC",
+ "as_of": "2026-12-21",
+ "generated_at": "2026-12-22 03:25 UTC",
  "market_data": {
   "instruments": 15,
   "issues": 0,
-  "reviews": 3
+  "reviews": 2
  },
  "trading": {
   "trades_today": 2,
   "settling_next_day": 2,
-  "flows_today": 29000.0,
-  "settling_usd": 158972.73
+  "flows_today": 133000.0,
+  "settling_usd": 111949.46
  },
  "confirmations": {
-  "stp_rate": 90.5,
+  "stp_rate": 91.3,
   "open_breaks": 3,
   "p1": 1
  },
  "reconciliation": {
   "lines": 15,
-  "matched": 12,
+  "matched": 11,
   "explained": 3,
-  "breaks": 0,
-  "usd_unexplained": 0.0,
+  "breaks": 1,
+  "usd_unexplained": 20517.5,
   "pending_trades": 2
  },
  "pnl": {
-  "nav": 12889402.14,
-  "nav_per_unit": 9.9109,
-  "day_pnl": 244595.32,
-  "day_return": 1.934,
-  "itd_return": -0.89
+  "nav": 13268951.05,
+  "nav_per_unit": 10.0301,
+  "day_pnl": 41191.73,
+  "day_return": 0.311,
+  "itd_return": 0.3
  },
  "risk": {
-  "var99": 252784.24,
-  "var99_pct": 1.961,
+  "var99": 259371.72,
+  "var99_pct": 1.955,
   "limit_pct": 2.5,
   "breaches": 0
  },
  "movers": [
   {
-   "symbol": "NVDA",
-   "change_1d": 11.75
-  },
-  {
    "symbol": "MSFT",
-   "change_1d": 4.0
+   "change_1d": 1.46
   },
   {
-   "symbol": "SPY",
-   "change_1d": 3.3
+   "symbol": "AAPL",
+   "change_1d": 1.26
   },
   {
-   "symbol": "JPM",
-   "change_1d": 3.04
+   "symbol": "XOM",
+   "change_1d": 1.03
   },
   {
-   "symbol": "GS",
-   "change_1d": 2.72
+   "symbol": "EFA",
+   "change_1d": 0.99
+  },
+  {
+   "symbol": "GLD",
+   "change_1d": -0.81
   }
  ],
  "actions": [
@@ -74,12 +74,17 @@
   {
    "area": "Confirmations",
    "priority": "P2",
-   "text": "Unknown on JPM (C-X261217): No booking for SELL 62 JPM. Owner: Confirmations team + trading desk."
+   "text": "Unknown on AGG (C-X261221): No booking for SELL 258 AGG. Owner: Confirmations team + trading desk."
+  },
+  {
+   "area": "Reconciliation",
+   "priority": "P1",
+   "text": "Unexplained difference on GS: book 794.00 vs custodian 769.00. Request the custodian's transaction history."
   },
   {
    "area": "Accounting",
    "priority": "P3",
-   "text": "Custodian statement shows a NVDA dividend credit of $5,203.27 that is not in our books; book it from the custodian's income advice"
+   "text": "Custodian statement shows a XOM dividend credit of $1,019.28 that is not in our books; book it from the custodian's income advice"
   },
   {
    "area": "Accounting",

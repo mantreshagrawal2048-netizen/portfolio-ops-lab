@@ -1,63 +1,63 @@
 {
- "as_of": "2026-12-21",
- "generated_at": "2026-12-23 02:40 UTC",
+ "as_of": "2026-12-23",
+ "generated_at": "2026-12-24 02:50 UTC",
  "market_data": {
   "instruments": 15,
   "issues": 0,
-  "reviews": 2
+  "reviews": 1
  },
  "trading": {
   "trades_today": 2,
-  "settling_next_day": 2,
-  "flows_today": 133000.0,
-  "settling_usd": 111949.46
+  "settling_next_day": 0,
+  "flows_today": 68000.0,
+  "settling_usd": 0.0
  },
  "confirmations": {
-  "stp_rate": 91.3,
+  "stp_rate": 91.7,
   "open_breaks": 3,
   "p1": 1
  },
  "reconciliation": {
   "lines": 15,
-  "matched": 11,
+  "matched": 12,
   "explained": 3,
-  "breaks": 1,
-  "usd_unexplained": 20517.5,
+  "breaks": 0,
+  "usd_unexplained": 0.0,
   "pending_trades": 2
  },
  "pnl": {
-  "nav": 13268951.05,
-  "nav_per_unit": 10.0301,
-  "day_pnl": 41191.73,
-  "day_return": 0.311,
-  "itd_return": 0.3
+  "nav": 13435214.1,
+  "nav_per_unit": 10.0624,
+  "day_pnl": 77416.88,
+  "day_return": 0.58,
+  "itd_return": 0.62
  },
  "risk": {
-  "var99": 259371.72,
-  "var99_pct": 1.955,
+  "var99": 262485.86,
+  "var99_pct": 1.954,
   "limit_pct": 2.5,
   "breaches": 0
  },
  "movers": [
   {
-   "symbol": "MSFT",
-   "change_1d": 1.46
+   "symbol": "NVDA",
+   "change_1d": 4.36
   },
   {
-   "symbol": "AAPL",
-   "change_1d": 1.26
-  },
-  {
-   "symbol": "XOM",
-   "change_1d": 1.03
+   "symbol": "SPY",
+   "change_1d": 0.79
   },
   {
    "symbol": "EFA",
-   "change_1d": 0.99
+   "change_1d": 0.66
+  },
+  {
+   "symbol": "GS",
+   "change_1d": 0.51
   },
   {
    "symbol": "GLD",
-   "change_1d": -0.81
+   "change_1d": 0.49
   }
  ],
  "actions": [
@@ -72,19 +72,9 @@
    "text": "Quantity on NVDA (T26120800238): Ours 326, broker 293. Owner: Middle office."
   },
   {
-   "area": "Confirmations",
-   "priority": "P2",
-   "text": "Unknown on AGG (C-X261221): No booking for SELL 258 AGG. Owner: Confirmations team + trading desk."
-  },
-  {
-   "area": "Reconciliation",
-   "priority": "P1",
-   "text": "Unexplained difference on GS: book 794.00 vs custodian 769.00. Request the custodian's transaction history."
-  },
-  {
    "area": "Accounting",
    "priority": "P3",
-   "text": "Custodian statement shows a XOM dividend credit of $1,019.28 that is not in our books; book it from the custodian's income advice"
+   "text": "Custodian statement shows a EFA dividend credit of $6,857.24 that is not in our books; book it from the custodian's income advice"
   },
   {
    "area": "Accounting",

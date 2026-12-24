@@ -249,5 +249,8 @@ T26121600247,2026-12-16,2026-12-17,EFA,iShares MSCI EAFE ETF,Intl equity ETF,BUY
 T26121700248,2026-12-17,2026-12-18,NVDA,NVIDIA Corp.,US equity,SELL,656.0,137.74245,90359.05,3.28,90355.77,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 6.70% vs target 6%,Settled
 T26121700249,2026-12-17,2026-12-18,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,716.0,95.82916,68613.68,3.58,68617.26,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 14.47% vs target 15%,Settled
 T26121800250,2026-12-18,2026-12-21,TLT,iShares 20+ Year Treasury Bond ETF,Bonds,BUY,553.0,80.356064,44436.9,2.77,44439.67,Meridian Capital Markets,MCMKUS31,FUND-001,Rebalance: weight 7.66% vs target 8%,Settled
-T26122100251,2026-12-21,2026-12-22,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,698.0,95.349068,66553.65,3.49,66557.14,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 14.50% vs target 15%,Pending settlement
-T26122100252,2026-12-21,2026-12-22,GLD,SPDR Gold Shares,Commodities,BUY,137.0,331.356267,45395.81,1.0,45396.81,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 4.66% vs target 5%,Pending settlement
+T26122100251,2026-12-21,2026-12-22,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,698.0,95.349068,66553.65,3.49,66557.14,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 14.50% vs target 15%,Settled
+T26122100252,2026-12-21,2026-12-22,GLD,SPDR Gold Shares,Commodities,BUY,137.0,331.356267,45395.81,1.0,45396.81,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 4.66% vs target 5%,Settled
+T26122200253,2026-12-22,2026-12-23,NVDA,NVIDIA Corp.,US equity,BUY,297.0,134.956979,40082.22,1.49,40083.71,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 5.70% vs target 6%,Settled
+T26122300254,2026-12-23,2026-12-28,GBP,British pound cash,FX cash,BUY,33000.0,1.279899,42236.65,0.0,42236.65,Kingsway Bank plc,KWBKGB2L,FUND-001,Rebalance: weight 2.69% vs target 3%,Pending settlement
+T26122300255,2026-12-23,2026-12-28,JPY,Japanese yen cash,FX cash,BUY,6500000.0,0.006188,40224.56,0.0,40224.56,Kingsway Bank plc,KWBKGB2L,FUND-001,Rebalance: weight 1.70% vs target 2%,Pending settlement

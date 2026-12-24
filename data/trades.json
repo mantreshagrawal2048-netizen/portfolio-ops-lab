@@ -1,10 +1,76 @@
 {
- "as_of": "2026-12-21",
- "count": 252,
- "bought_usd": 16662441.48,
+ "as_of": "2026-12-23",
+ "count": 255,
+ "bought_usd": 16784984.91,
  "sold_usd": 3801881.54,
- "commissions": 589.74,
+ "commissions": 591.23,
  "trades": [
+  {
+   "trade_id": "T26122300255",
+   "trade_date": "2026-12-23",
+   "settle_date": "2026-12-28",
+   "symbol": "JPY",
+   "name": "Japanese yen cash",
+   "asset_class": "FX cash",
+   "side": "BUY",
+   "quantity": 6500000,
+   "price": 0.006188,
+   "gross_usd": 40224.56,
+   "commission": 0.0,
+   "net_usd": 40224.56,
+   "broker": "Kingsway Bank plc",
+   "broker_bic": "KWBKGB2L",
+   "account": "FUND-001",
+   "fx_quote": {
+    "pair": "USDJPY",
+    "rate": 161.593
+   },
+   "reason": "Rebalance: weight 1.70% vs target 2%",
+   "status": "Pending settlement"
+  },
+  {
+   "trade_id": "T26122300254",
+   "trade_date": "2026-12-23",
+   "settle_date": "2026-12-28",
+   "symbol": "GBP",
+   "name": "British pound cash",
+   "asset_class": "FX cash",
+   "side": "BUY",
+   "quantity": 33000,
+   "price": 1.279899,
+   "gross_usd": 42236.65,
+   "commission": 0.0,
+   "net_usd": 42236.65,
+   "broker": "Kingsway Bank plc",
+   "broker_bic": "KWBKGB2L",
+   "account": "FUND-001",
+   "fx_quote": {
+    "pair": "GBPUSD",
+    "rate": 1.2799
+   },
+   "reason": "Rebalance: weight 2.69% vs target 3%",
+   "status": "Pending settlement"
+  },
+  {
+   "trade_id": "T26122200253",
+   "trade_date": "2026-12-22",
+   "settle_date": "2026-12-23",
+   "symbol": "NVDA",
+   "name": "NVIDIA Corp.",
+   "asset_class": "US equity",
+   "side": "BUY",
+   "quantity": 297.0,
+   "price": 134.956979,
+   "gross_usd": 40082.22,
+   "commission": 1.49,
+   "net_usd": 40083.71,
+   "broker": "Halvorsen & Co.",
+   "broker_bic": "HALVUS44",
+   "account": "FUND-001",
+   "fx_quote": null,
+   "reason": "Rebalance: weight 5.70% vs target 6%",
+   "status": "Settled"
+  },
   {
    "trade_id": "T26122100252",
    "trade_date": "2026-12-21",
@@ -23,7 +89,7 @@
    "account": "FUND-001",
    "fx_quote": null,
    "reason": "Rebalance: weight 4.66% vs target 5%",
-   "status": "Pending settlement"
+   "status": "Settled"
   },
   {
    "trade_id": "T26122100251",
@@ -43,7 +109,7 @@
    "account": "FUND-001",
    "fx_quote": null,
    "reason": "Rebalance: weight 14.50% vs target 15%",
-   "status": "Pending settlement"
+   "status": "Settled"
   },
   {
    "trade_id": "T26121800250",

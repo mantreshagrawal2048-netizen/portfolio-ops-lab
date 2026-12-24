@@ -1,13 +1,13 @@
 {
  "custodian": "Harbor Trust Custody",
  "custodian_bic": "HBTCUS33",
- "statement_date": "2026-12-21",
+ "statement_date": "2026-12-23",
  "summary": {
   "lines": 15,
-  "matched": 11,
+  "matched": 12,
   "explained": 3,
-  "breaks": 1,
-  "usd_unexplained": 20517.5,
+  "breaks": 0,
+  "usd_unexplained": 0.0,
   "pending_trades": 2
  },
  "lines": [
@@ -34,8 +34,8 @@
   {
    "symbol": "NVDA",
    "name": "NVIDIA Corp.",
-   "book": 5613.0,
-   "custodian": 5613.0,
+   "book": 5910.0,
+   "custodian": 5910.0,
    "difference": 0.0,
    "usd_difference": 0.0,
    "status": "Matched",
@@ -55,17 +55,11 @@
    "symbol": "GS",
    "name": "Goldman Sachs Group Inc.",
    "book": 794.0,
-   "custodian": 769.0,
-   "difference": 25.0,
-   "usd_difference": 20517.5,
-   "status": "Break",
-   "explanations": [
-    {
-     "cause": "Unexplained",
-     "amount": 25.0,
-     "text": "Request the custodian's transaction history for this holding and compare trade by trade; escalate if not resolved today"
-    }
-   ]
+   "custodian": 794.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
   },
   {
    "symbol": "XOM",
@@ -101,17 +95,11 @@
    "symbol": "AGG",
    "name": "iShares Core US Aggregate Bond ETF",
    "book": 20878.0,
-   "custodian": 20180.0,
-   "difference": 698.0,
-   "usd_difference": 66540.34,
-   "status": "Explained",
-   "explanations": [
-    {
-     "cause": "Timing",
-     "amount": 698.0,
-     "text": "Unsettled trade T26122100251; clears on settlement date"
-    }
-   ]
+   "custodian": 20878.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
   },
   {
    "symbol": "TLT",
@@ -127,17 +115,11 @@
    "symbol": "GLD",
    "name": "SPDR Gold Shares",
    "book": 2003.0,
-   "custodian": 1866.0,
-   "difference": 137.0,
-   "usd_difference": 45386.73,
-   "status": "Explained",
-   "explanations": [
-    {
-     "cause": "Timing",
-     "amount": 137.0,
-     "text": "Unsettled trade T26122100252; clears on settlement date"
-    }
-   ]
+   "custodian": 2003.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
   },
   {
    "symbol": "EUR",
@@ -152,41 +134,53 @@
   {
    "symbol": "GBP",
    "name": "British pound cash",
-   "book": 282000.0,
+   "book": 315000.0,
    "custodian": 282000.0,
-   "difference": 0.0,
-   "usd_difference": 0.0,
-   "status": "Matched",
-   "explanations": []
-  },
-  {
-   "symbol": "JPY",
-   "name": "Japanese yen cash",
-   "book": 36900000.0,
-   "custodian": 36900000.0,
-   "difference": 0.0,
-   "usd_difference": 0.0,
-   "status": "Matched",
-   "explanations": []
-  },
-  {
-   "symbol": "USD",
-   "name": "US dollar cash",
-   "book": 453850.32,
-   "custodian": 566788.55,
-   "difference": -112938.23,
-   "usd_difference": -112938.23,
+   "difference": 33000.0,
+   "usd_difference": 42232.43,
    "status": "Explained",
    "explanations": [
     {
      "cause": "Timing",
-     "amount": -111953.95,
+     "amount": 33000.0,
+     "text": "Unsettled trade T26122300254; clears on settlement date"
+    }
+   ]
+  },
+  {
+   "symbol": "JPY",
+   "name": "Japanese yen cash",
+   "book": 43400000.0,
+   "custodian": 36900000.0,
+   "difference": 6500000.0,
+   "usd_difference": 40220.53,
+   "status": "Explained",
+   "explanations": [
+    {
+     "cause": "Timing",
+     "amount": 6500000.0,
+     "text": "Unsettled trade T26122300255; clears on settlement date"
+    }
+   ]
+  },
+  {
+   "symbol": "USD",
+   "name": "US dollar cash",
+   "book": 454305.4,
+   "custodian": 543588.85,
+   "difference": -89283.45,
+   "usd_difference": -89283.45,
+   "status": "Explained",
+   "explanations": [
+    {
+     "cause": "Timing",
+     "amount": -82461.21,
      "text": "2 trade(s) not yet settled; cash moves on settlement date"
     },
     {
      "cause": "Income not booked",
-     "amount": -1019.28,
-     "text": "Custodian statement shows a XOM dividend credit of $1,019.28 that is not in our books; book it from the custodian's income advice"
+     "amount": -6857.24,
+     "text": "Custodian statement shows a EFA dividend credit of $6,857.24 that is not in our books; book it from the custodian's income advice"
     },
     {
      "cause": "Fee",

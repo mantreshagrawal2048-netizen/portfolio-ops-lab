@@ -2,15 +2,15 @@
  "since": "2026-01-02",
  "benchmark": "60% SPY / 40% AGG, rebalanced daily",
  "stats": {
-  "fund_return": 0.3,
-  "benchmark_return": 2.57,
-  "active_return": -2.27,
+  "fund_return": 0.62,
+  "benchmark_return": 2.84,
+  "active_return": -2.22,
   "annualised_return": null,
-  "volatility": 11.1,
-  "sharpe": -0.28,
+  "volatility": 11.07,
+  "sharpe": -0.25,
   "max_drawdown": -11.29,
-  "tracking_error": 4.23,
-  "information_ratio": -0.52,
+  "tracking_error": 4.21,
+  "information_ratio": -0.5,
   "beta": 1.02,
   "best_day": 3.48,
   "worst_day": -2.42,
@@ -1480,6 +1480,18 @@
    "fund": 0.301,
    "benchmark": 2.573,
    "drawdown": -8.192
+  },
+  {
+   "date": "2026-12-22",
+   "fund": 0.044,
+   "benchmark": 2.339,
+   "drawdown": -8.427
+  },
+  {
+   "date": "2026-12-23",
+   "fund": 0.624,
+   "benchmark": 2.844,
+   "drawdown": -7.896
   }
  ],
  "monthly": [
@@ -1540,8 +1552,8 @@
   },
   {
    "month": "2026-12",
-   "fund": -2.08,
-   "benchmark": -0.43
+   "fund": -1.77,
+   "benchmark": -0.17
   }
  ],
  "contribution": [
@@ -1549,73 +1561,73 @@
    "symbol": "AAPL",
    "name": "Apple Inc.",
    "asset_class": "US equity",
-   "contribution": 1.878
+   "contribution": 1.887
   },
   {
    "symbol": "XOM",
    "name": "Exxon Mobil Corp.",
    "asset_class": "US equity",
-   "contribution": 1.4
+   "contribution": 1.505
   },
   {
    "symbol": "SPY",
    "name": "SPDR S&P 500 ETF",
    "asset_class": "US equity ETF",
-   "contribution": 1.222
+   "contribution": 1.282
   },
   {
    "symbol": "EFA",
    "name": "iShares MSCI EAFE ETF",
    "asset_class": "Intl equity ETF",
-   "contribution": 0.272
+   "contribution": 0.384
   },
   {
    "symbol": "MSFT",
    "name": "Microsoft Corp.",
    "asset_class": "US equity",
-   "contribution": 0.214
+   "contribution": 0.236
   },
   {
    "symbol": "JPY",
    "name": "Japanese yen cash",
    "asset_class": "FX cash",
-   "contribution": -0.055
-  },
-  {
-   "symbol": "GBP",
-   "name": "British pound cash",
-   "asset_class": "FX cash",
-   "contribution": -0.153
+   "contribution": -0.054
   },
   {
    "symbol": "JPM",
    "name": "JPMorgan Chase & Co.",
    "asset_class": "US equity",
-   "contribution": -0.188
+   "contribution": -0.139
+  },
+  {
+   "symbol": "GBP",
+   "name": "British pound cash",
+   "asset_class": "FX cash",
+   "contribution": -0.15
   },
   {
    "symbol": "GS",
    "name": "Goldman Sachs Group Inc.",
    "asset_class": "US equity",
-   "contribution": -0.269
+   "contribution": -0.3
   },
   {
    "symbol": "EUR",
    "name": "Euro cash",
    "asset_class": "FX cash",
-   "contribution": -0.48
+   "contribution": -0.47
   },
   {
    "symbol": "TLT",
    "name": "iShares 20+ Year Treasury Bond ETF",
    "asset_class": "Bonds",
-   "contribution": -0.641
+   "contribution": -0.65
   },
   {
    "symbol": "AGG",
    "name": "iShares Core US Aggregate Bond ETF",
    "asset_class": "Bonds",
-   "contribution": -0.677
+   "contribution": -0.669
   },
   {
    "symbol": "GLD",
@@ -1627,7 +1639,7 @@
    "symbol": "NVDA",
    "name": "NVIDIA Corp.",
    "asset_class": "US equity",
-   "contribution": -0.864
+   "contribution": -0.878
   }
  ]
 }

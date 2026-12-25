@@ -1,14 +1,14 @@
 {
  "custodian": "Harbor Trust Custody",
  "custodian_bic": "HBTCUS33",
- "statement_date": "2026-12-23",
+ "statement_date": "2026-12-24",
  "summary": {
   "lines": 15,
-  "matched": 12,
-  "explained": 3,
-  "breaks": 0,
-  "usd_unexplained": 0.0,
-  "pending_trades": 2
+  "matched": 7,
+  "explained": 7,
+  "breaks": 1,
+  "usd_unexplained": 7091.5,
+  "pending_trades": 6
  },
  "lines": [
   {
@@ -35,11 +35,17 @@
    "symbol": "NVDA",
    "name": "NVIDIA Corp.",
    "book": 5910.0,
-   "custodian": 5910.0,
-   "difference": 0.0,
-   "usd_difference": 0.0,
-   "status": "Matched",
-   "explanations": []
+   "custodian": 5860.0,
+   "difference": 50.0,
+   "usd_difference": 7091.5,
+   "status": "Break",
+   "explanations": [
+    {
+     "cause": "Unexplained",
+     "amount": 50.0,
+     "text": "Request the custodian's transaction history for this holding and compare trade by trade; escalate if not resolved today"
+    }
+   ]
   },
   {
    "symbol": "JPM",
@@ -74,12 +80,18 @@
   {
    "symbol": "SPY",
    "name": "SPDR S&P 500 ETF",
-   "book": 2705.0,
+   "book": 2762.0,
    "custodian": 2705.0,
-   "difference": 0.0,
-   "usd_difference": 0.0,
-   "status": "Matched",
-   "explanations": []
+   "difference": 57.0,
+   "usd_difference": 42193.11,
+   "status": "Explained",
+   "explanations": [
+    {
+     "cause": "Timing",
+     "amount": 57.0,
+     "text": "Unsettled trade T26122400256; clears on settlement date"
+    }
+   ]
   },
   {
    "symbol": "EFA",
@@ -94,22 +106,34 @@
   {
    "symbol": "AGG",
    "name": "iShares Core US Aggregate Bond ETF",
-   "book": 20878.0,
+   "book": 21433.0,
    "custodian": 20878.0,
-   "difference": 0.0,
-   "usd_difference": 0.0,
-   "status": "Matched",
-   "explanations": []
+   "difference": 555.0,
+   "usd_difference": 52941.45,
+   "status": "Explained",
+   "explanations": [
+    {
+     "cause": "Timing",
+     "amount": 555.0,
+     "text": "Unsettled trade T26122400257; clears on settlement date"
+    }
+   ]
   },
   {
    "symbol": "TLT",
    "name": "iShares 20+ Year Treasury Bond ETF",
-   "book": 13039.0,
+   "book": 13686.0,
    "custodian": 13039.0,
-   "difference": 0.0,
-   "usd_difference": 0.0,
-   "status": "Matched",
-   "explanations": []
+   "difference": 647.0,
+   "usd_difference": 51546.49,
+   "status": "Explained",
+   "explanations": [
+    {
+     "cause": "Timing",
+     "amount": 647.0,
+     "text": "Unsettled trade T26122400258; clears on settlement date"
+    }
+   ]
   },
   {
    "symbol": "GLD",
@@ -124,12 +148,18 @@
   {
    "symbol": "EUR",
    "name": "Euro cash",
-   "book": 591000.0,
+   "book": 638000.0,
    "custodian": 591000.0,
-   "difference": 0.0,
-   "usd_difference": 0.0,
-   "status": "Matched",
-   "explanations": []
+   "difference": 47000.0,
+   "usd_difference": 50170.8,
+   "status": "Explained",
+   "explanations": [
+    {
+     "cause": "Timing",
+     "amount": 47000.0,
+     "text": "Unsettled trade T26122400259; clears on settlement date"
+    }
+   ]
   },
   {
    "symbol": "GBP",
@@ -137,7 +167,7 @@
    "book": 315000.0,
    "custodian": 282000.0,
    "difference": 33000.0,
-   "usd_difference": 42232.43,
+   "usd_difference": 42075.73,
    "status": "Explained",
    "explanations": [
     {
@@ -153,7 +183,7 @@
    "book": 43400000.0,
    "custodian": 36900000.0,
    "difference": 6500000.0,
-   "usd_difference": 40220.53,
+   "usd_difference": 40170.82,
    "status": "Explained",
    "explanations": [
     {
@@ -166,21 +196,21 @@
   {
    "symbol": "USD",
    "name": "US dollar cash",
-   "book": 454305.4,
-   "custodian": 543588.85,
-   "difference": -89283.45,
-   "usd_difference": -89283.45,
+   "book": 388412.2,
+   "custodian": 669563.71,
+   "difference": -281151.51,
+   "usd_difference": -281151.51,
    "status": "Explained",
    "explanations": [
     {
      "cause": "Timing",
-     "amount": -82461.21,
-     "text": "2 trade(s) not yet settled; cash moves on settlement date"
+     "amount": -279354.41,
+     "text": "6 trade(s) not yet settled; cash moves on settlement date"
     },
     {
      "cause": "Income not booked",
-     "amount": -6857.24,
-     "text": "Custodian statement shows a EFA dividend credit of $6,857.24 that is not in our books; book it from the custodian's income advice"
+     "amount": -1832.1,
+     "text": "Custodian statement shows a NVDA dividend credit of $1,832.10 that is not in our books; book it from the custodian's income advice"
     },
     {
      "cause": "Fee",

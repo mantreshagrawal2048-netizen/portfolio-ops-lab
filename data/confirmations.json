@@ -1,17 +1,17 @@
 {
- "as_of": "2026-12-23",
- "window_start": "2026-12-02",
+ "as_of": "2026-12-24",
+ "window_start": "2026-12-03",
  "stats": {
-  "trades_in_window": 24,
-  "confirms_received": 25,
-  "matched": 24,
-  "clean": 22,
-  "stp_rate": 91.7,
+  "trades_in_window": 27,
+  "confirms_received": 28,
+  "matched": 27,
+  "clean": 25,
+  "stp_rate": 92.6,
   "open_breaks": 3,
   "p1": 1,
   "by_method": {
-   "Reference": 21,
-   "Economic": 3
+   "Reference": 22,
+   "Economic": 5
   },
   "by_type": {
    "PRICE": 0,
@@ -32,7 +32,7 @@
    "broker": "Meridian Capital Markets",
    "trade_date": "2026-12-10",
    "settle_date": "2026-12-11",
-   "days_to_settle": -8,
+   "days_to_settle": -9,
    "detail": "We SELL, broker says BUY",
    "usd_notional": 43327.92,
    "usd_impact": 43327.92,
@@ -50,7 +50,7 @@
    "broker": "Halvorsen & Co.",
    "trade_date": "2026-12-08",
    "settle_date": "2026-12-09",
-   "days_to_settle": -10,
+   "days_to_settle": -11,
    "detail": "Ours 326, broker 293",
    "usd_notional": 42342.83,
    "usd_impact": 4286.24,
@@ -63,34 +63,23 @@
   {
    "break_type": "UNKNOWN",
    "trade_id": null,
-   "confirm_id": "C-X261223",
-   "symbol": "GBP",
-   "broker": "Kingsway Bank plc",
-   "trade_date": "2026-12-23",
+   "confirm_id": "C-X261224",
+   "symbol": "TLT",
+   "broker": "Northfield Securities",
+   "trade_date": "2026-12-24",
    "settle_date": "2026-12-28",
-   "days_to_settle": 2,
-   "detail": "No booking for SELL 12,210 GBP",
-   "usd_notional": 15627.57,
-   "usd_impact": 15627.57,
+   "days_to_settle": 1,
+   "detail": "No booking for SELL 239 TLT",
+   "usd_notional": 19044.94,
+   "usd_impact": 19044.94,
    "owner": "Confirmations team + trading desk",
    "next_action": "Broker confirmed a trade we have no record of. Ask the desk today: either a missed booking or the broker's error.",
-   "score": 40.0,
-   "priority": "P3",
+   "score": 53.0,
+   "priority": "P2",
    "chaser": ""
   }
  ],
  "matched": [
-  {
-   "trade_id": "T26120300232",
-   "confirm_id": "C-26120300232",
-   "symbol": "SPY",
-   "side": "SELL",
-   "quantity": 56.0,
-   "price": 739.032157,
-   "broker": "Meridian Capital Markets",
-   "method": "Reference",
-   "clean": true
-  },
   {
    "trade_id": "T26120400234",
    "confirm_id": "C-26120400234",
@@ -312,6 +301,28 @@
    "clean": true
   },
   {
+   "trade_id": "T26122400257",
+   "confirm_id": "C-26122400257",
+   "symbol": "AGG",
+   "side": "BUY",
+   "quantity": 555.0,
+   "price": 95.409077,
+   "broker": "Halvorsen & Co.",
+   "method": "Reference",
+   "clean": true
+  },
+  {
+   "trade_id": "T26122400258",
+   "confirm_id": "C-26122400258",
+   "symbol": "TLT",
+   "side": "BUY",
+   "quantity": 647.0,
+   "price": 79.685932,
+   "broker": "Northfield Securities",
+   "method": "Reference",
+   "clean": true
+  },
+  {
    "trade_id": "T26120400233",
    "confirm_id": "C-26120400233",
    "symbol": "MSFT",
@@ -341,6 +352,28 @@
    "quantity": 656.0,
    "price": 137.74245,
    "broker": "Meridian Capital Markets",
+   "method": "Economic",
+   "clean": true
+  },
+  {
+   "trade_id": "T26122400256",
+   "confirm_id": "C-26122400256",
+   "symbol": "SPY",
+   "side": "BUY",
+   "quantity": 57.0,
+   "price": 740.378026,
+   "broker": "Northfield Securities",
+   "method": "Economic",
+   "clean": true
+  },
+  {
+   "trade_id": "T26122400259",
+   "confirm_id": "C-26122400259",
+   "symbol": "EUR",
+   "side": "BUY",
+   "quantity": 47000,
+   "price": 1.067571,
+   "broker": "Kingsway Bank plc",
    "method": "Economic",
    "clean": true
   }

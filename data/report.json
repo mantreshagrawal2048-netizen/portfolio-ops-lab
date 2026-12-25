@@ -1,63 +1,63 @@
 {
- "as_of": "2026-12-23",
- "generated_at": "2026-12-24 02:50 UTC",
+ "as_of": "2026-12-24",
+ "generated_at": "2026-12-25 02:41 UTC",
  "market_data": {
   "instruments": 15,
   "issues": 0,
   "reviews": 1
  },
  "trading": {
-  "trades_today": 2,
-  "settling_next_day": 0,
-  "flows_today": 68000.0,
-  "settling_usd": 0.0
+  "trades_today": 4,
+  "settling_next_day": 5,
+  "flows_today": 131000.0,
+  "settling_usd": 229171.6
  },
  "confirmations": {
-  "stp_rate": 91.7,
+  "stp_rate": 92.6,
   "open_breaks": 3,
   "p1": 1
  },
  "reconciliation": {
   "lines": 15,
-  "matched": 12,
-  "explained": 3,
-  "breaks": 0,
-  "usd_unexplained": 0.0,
-  "pending_trades": 2
+  "matched": 7,
+  "explained": 7,
+  "breaks": 1,
+  "usd_unexplained": 7091.5,
+  "pending_trades": 6
  },
  "pnl": {
-  "nav": 13435214.1,
-  "nav_per_unit": 10.0624,
-  "day_pnl": 77416.88,
-  "day_return": 0.58,
-  "itd_return": 0.62
+  "nav": 13629687.08,
+  "nav_per_unit": 10.1095,
+  "day_pnl": 63472.98,
+  "day_return": 0.468,
+  "itd_return": 1.1
  },
  "risk": {
-  "var99": 262485.86,
-  "var99_pct": 1.954,
+  "var99": 265690.1,
+  "var99_pct": 1.949,
   "limit_pct": 2.5,
   "breaches": 0
  },
  "movers": [
   {
-   "symbol": "NVDA",
-   "change_1d": 4.36
+   "symbol": "MSFT",
+   "change_1d": 1.4
+  },
+  {
+   "symbol": "AAPL",
+   "change_1d": 0.95
+  },
+  {
+   "symbol": "EFA",
+   "change_1d": 0.87
+  },
+  {
+   "symbol": "JPM",
+   "change_1d": 0.81
   },
   {
    "symbol": "SPY",
    "change_1d": 0.79
-  },
-  {
-   "symbol": "EFA",
-   "change_1d": 0.66
-  },
-  {
-   "symbol": "GS",
-   "change_1d": 0.51
-  },
-  {
-   "symbol": "GLD",
-   "change_1d": 0.49
   }
  ],
  "actions": [
@@ -72,9 +72,19 @@
    "text": "Quantity on NVDA (T26120800238): Ours 326, broker 293. Owner: Middle office."
   },
   {
+   "area": "Confirmations",
+   "priority": "P2",
+   "text": "Unknown on TLT (C-X261224): No booking for SELL 239 TLT. Owner: Confirmations team + trading desk."
+  },
+  {
+   "area": "Reconciliation",
+   "priority": "P1",
+   "text": "Unexplained difference on NVDA: book 5,910.00 vs custodian 5,860.00. Request the custodian's transaction history."
+  },
+  {
    "area": "Accounting",
    "priority": "P3",
-   "text": "Custodian statement shows a EFA dividend credit of $6,857.24 that is not in our books; book it from the custodian's income advice"
+   "text": "Custodian statement shows a NVDA dividend credit of $1,832.10 that is not in our books; book it from the custodian's income advice"
   },
   {
    "area": "Accounting",

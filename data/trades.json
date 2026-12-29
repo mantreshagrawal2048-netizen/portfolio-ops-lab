@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-24",
+ "as_of": "2026-12-28",
  "count": 259,
  "bought_usd": 16981871.11,
  "sold_usd": 3801881.54,
@@ -46,7 +46,7 @@
    "account": "FUND-001",
    "fx_quote": null,
    "reason": "Rebalance: weight 7.62% vs target 8%",
-   "status": "Pending settlement"
+   "status": "Settled"
   },
   {
    "trade_id": "T26122400257",
@@ -66,7 +66,7 @@
    "account": "FUND-001",
    "fx_quote": null,
    "reason": "Rebalance: weight 14.61% vs target 15%",
-   "status": "Pending settlement"
+   "status": "Settled"
   },
   {
    "trade_id": "T26122400256",
@@ -86,7 +86,7 @@
    "account": "FUND-001",
    "fx_quote": null,
    "reason": "Rebalance: weight 14.69% vs target 15%",
-   "status": "Pending settlement"
+   "status": "Settled"
   },
   {
    "trade_id": "T26122300255",
@@ -109,7 +109,7 @@
     "rate": 161.593
    },
    "reason": "Rebalance: weight 1.70% vs target 2%",
-   "status": "Pending settlement"
+   "status": "Settled"
   },
   {
    "trade_id": "T26122300254",
@@ -132,7 +132,7 @@
     "rate": 1.2799
    },
    "reason": "Rebalance: weight 2.69% vs target 3%",
-   "status": "Pending settlement"
+   "status": "Settled"
   },
   {
    "trade_id": "T26122200253",

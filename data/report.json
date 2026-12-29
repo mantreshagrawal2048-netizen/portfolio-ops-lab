@@ -1,63 +1,63 @@
 {
- "as_of": "2026-12-24",
- "generated_at": "2026-12-26 02:29 UTC",
+ "as_of": "2026-12-28",
+ "generated_at": "2026-12-29 04:18 UTC",
  "market_data": {
   "instruments": 15,
   "issues": 0,
   "reviews": 1
  },
  "trading": {
-  "trades_today": 4,
-  "settling_next_day": 5,
-  "flows_today": 131000.0,
-  "settling_usd": 229171.6
+  "trades_today": 0,
+  "settling_next_day": 1,
+  "flows_today": 0.0,
+  "settling_usd": 50175.81
  },
  "confirmations": {
-  "stp_rate": 92.6,
+  "stp_rate": 91.7,
   "open_breaks": 3,
   "p1": 1
  },
  "reconciliation": {
   "lines": 15,
-  "matched": 7,
-  "explained": 7,
+  "matched": 12,
+  "explained": 2,
   "breaks": 1,
-  "usd_unexplained": 7091.5,
-  "pending_trades": 6
+  "usd_unexplained": 3114.2,
+  "pending_trades": 1
  },
  "pnl": {
-  "nav": 13629687.08,
-  "nav_per_unit": 10.1095,
-  "day_pnl": 63472.98,
-  "day_return": 0.468,
-  "itd_return": 1.1
+  "nav": 13606976.32,
+  "nav_per_unit": 10.0927,
+  "day_pnl": -22710.76,
+  "day_return": -0.167,
+  "itd_return": 0.93
  },
  "risk": {
-  "var99": 265690.1,
-  "var99_pct": 1.949,
+  "var99": 264857.54,
+  "var99_pct": 1.946,
   "limit_pct": 2.5,
   "breaches": 0
  },
  "movers": [
   {
+   "symbol": "GLD",
+   "change_1d": -1.03
+  },
+  {
+   "symbol": "XOM",
+   "change_1d": 0.77
+  },
+  {
    "symbol": "MSFT",
-   "change_1d": 1.4
+   "change_1d": -0.62
   },
   {
    "symbol": "AAPL",
-   "change_1d": 0.95
+   "change_1d": -0.55
   },
   {
    "symbol": "EFA",
-   "change_1d": 0.87
-  },
-  {
-   "symbol": "JPM",
-   "change_1d": 0.81
-  },
-  {
-   "symbol": "SPY",
-   "change_1d": 0.79
+   "change_1d": -0.41
   }
  ],
  "actions": [
@@ -74,17 +74,17 @@
   {
    "area": "Confirmations",
    "priority": "P2",
-   "text": "Unknown on TLT (C-X261224): No booking for SELL 239 TLT. Owner: Confirmations team + trading desk."
+   "text": "Unknown on AGG (C-X261228): No booking for SELL 205 AGG. Owner: Confirmations team + trading desk."
   },
   {
    "area": "Reconciliation",
    "priority": "P1",
-   "text": "Unexplained difference on NVDA: book 5,910.00 vs custodian 5,860.00. Request the custodian's transaction history."
+   "text": "Unexplained difference on JPM: book 2,138.00 vs custodian 2,128.00. Request the custodian's transaction history."
   },
   {
    "area": "Accounting",
    "priority": "P3",
-   "text": "Custodian statement shows a NVDA dividend credit of $1,832.10 that is not in our books; book it from the custodian's income advice"
+   "text": "Custodian statement shows a MSFT dividend credit of $1,073.80 that is not in our books; book it from the custodian's income advice"
   },
   {
    "area": "Accounting",

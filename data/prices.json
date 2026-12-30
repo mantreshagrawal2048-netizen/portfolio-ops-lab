@@ -1,21 +1,20 @@
 {
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "history_start": "2025-01-02",
- "trading_days": 498,
+ "trading_days": 499,
  "instruments": [
   {
    "symbol": "AAPL",
    "name": "Apple Inc.",
    "asset_class": "US equity",
    "source": "Yahoo Finance (yfinance)",
-   "last": 343.76001,
-   "change_1d": -0.55,
-   "change_1m": -4.12,
-   "change_ytd": 26.84,
+   "last": 343.39999,
+   "change_1d": -0.1,
+   "change_1m": -4.22,
+   "change_ytd": 26.71,
    "high_52w": 358.54001,
    "low_52w": 246.63,
    "spark": [
-    311.29999,
     309.35001,
     310.34,
     309.89999,
@@ -104,7 +103,8 @@
     341.54001,
     342.42999,
     345.67001,
-    343.76001
+    343.76001,
+    343.39999
    ]
   },
   {
@@ -112,14 +112,13 @@
    "name": "Microsoft Corp.",
    "asset_class": "US equity",
    "source": "Yahoo Finance (yfinance)",
-   "last": 463.73001,
-   "change_1d": -0.62,
-   "change_1m": -5.91,
-   "change_ytd": -1.95,
+   "last": 461.84,
+   "change_1d": -0.41,
+   "change_1m": -6.29,
+   "change_ytd": -2.35,
    "high_52w": 555.79999,
    "low_52w": 352.82999,
    "spark": [
-    481.14999,
     483.23999,
     487.31,
     491.70999,
@@ -208,7 +207,8 @@
     458.91,
     460.20999,
     466.63,
-    463.73001
+    463.73001,
+    461.84
    ]
   },
   {
@@ -216,14 +216,13 @@
    "name": "NVIDIA Corp.",
    "asset_class": "US equity",
    "source": "Yahoo Finance (yfinance)",
-   "last": 141.85001,
-   "change_1d": 0.01,
-   "change_1m": -5.74,
-   "change_ytd": -24.89,
+   "last": 140.11,
+   "change_1d": -1.23,
+   "change_1m": -6.9,
+   "change_ytd": -25.81,
    "high_52w": 239.24001,
    "low_52w": 119.22,
    "spark": [
-    216.85001,
     214.72,
     208.48,
     213.05,
@@ -312,7 +311,8 @@
     134.92999,
     140.81,
     141.83,
-    141.85001
+    141.85001,
+    140.11
    ]
   },
   {
@@ -320,14 +320,13 @@
    "name": "JPMorgan Chase & Co.",
    "asset_class": "US equity",
    "source": "Yahoo Finance (yfinance)",
-   "last": 311.42001,
-   "change_1d": -0.03,
-   "change_1m": -3.57,
-   "change_ytd": -4.32,
+   "last": 311.19,
+   "change_1d": -0.07,
+   "change_1m": -3.64,
+   "change_ytd": -4.39,
    "high_52w": 365.17999,
    "low_52w": 282.84,
    "spark": [
-    351.54999,
     351.57999,
     356.39001,
     356.69,
@@ -416,7 +415,8 @@
     307.5,
     308.98999,
     311.5,
-    311.42001
+    311.42001,
+    311.19
    ]
   },
   {
@@ -424,14 +424,13 @@
    "name": "Goldman Sachs Group Inc.",
    "asset_class": "US equity",
    "source": "Yahoo Finance (yfinance)",
-   "last": 817.37,
-   "change_1d": -0.22,
-   "change_1m": 0.55,
-   "change_ytd": -10.61,
+   "last": 813.62,
+   "change_1d": -0.46,
+   "change_1m": 0.09,
+   "change_ytd": -11.02,
    "high_52w": 1152.06995,
    "low_52w": 773.76001,
    "spark": [
-    1001.95001,
     1039.28003,
     1036.28003,
     1058.88,
@@ -520,7 +519,8 @@
     811.47998,
     815.60999,
     819.19,
-    817.37
+    817.37,
+    813.62
    ]
   },
   {
@@ -528,14 +528,13 @@
    "name": "Exxon Mobil Corp.",
    "asset_class": "US equity",
    "source": "Yahoo Finance (yfinance)",
-   "last": 161.39999,
-   "change_1d": 0.77,
-   "change_1m": 0.76,
-   "change_ytd": 31.59,
+   "last": 162.84,
+   "change_1d": 0.89,
+   "change_1m": 1.66,
+   "change_ytd": 32.77,
    "high_52w": 187.25,
    "low_52w": 118.49,
    "spark": [
-    166.14999,
     165.11,
     164.05,
     160.64,
@@ -624,7 +623,8 @@
     158.67,
     159.17999,
     160.16,
-    161.39999
+    161.39999,
+    162.84
    ]
   },
   {
@@ -632,14 +632,13 @@
    "name": "SPDR S&P 500 ETF",
    "asset_class": "US equity ETF",
    "source": "Yahoo Finance (yfinance)",
-   "last": 738.58002,
-   "change_1d": -0.22,
-   "change_1m": 1.41,
-   "change_ytd": 8.11,
+   "last": 736.27002,
+   "change_1d": -0.31,
+   "change_1m": 1.09,
+   "change_ytd": 7.77,
    "high_52w": 779.09003,
    "low_52w": 631.96997,
    "spark": [
-    762.59998,
     765.71997,
     763.46997,
     765.90997,
@@ -728,7 +727,8 @@
     728.70001,
     734.44,
     740.22998,
-    738.58002
+    738.58002,
+    736.27002
    ]
   },
   {
@@ -736,14 +736,13 @@
    "name": "iShares MSCI EAFE ETF",
    "asset_class": "Intl equity ETF",
    "source": "Yahoo Finance (yfinance)",
-   "last": 100.21,
-   "change_1d": -0.41,
-   "change_1m": -0.31,
-   "change_ytd": 3.27,
+   "last": 99.9,
+   "change_1d": -0.31,
+   "change_1m": -0.62,
+   "change_ytd": 2.95,
    "high_52w": 108.81,
    "low_52w": 93.59,
    "spark": [
-    107.35,
     108.24,
     108.03,
     108.81,
@@ -832,7 +831,8 @@
     99.1,
     99.75,
     100.62,
-    100.21
+    100.21,
+    99.9
    ]
   },
   {
@@ -840,14 +840,13 @@
    "name": "iShares Core US Aggregate Bond ETF",
    "asset_class": "Bonds",
    "source": "Yahoo Finance (yfinance)",
-   "last": 95.34,
-   "change_1d": -0.05,
-   "change_1m": -0.94,
-   "change_ytd": -4.52,
+   "last": 95.24,
+   "change_1d": -0.1,
+   "change_1m": -1.04,
+   "change_ytd": -4.62,
    "high_52w": 101.4,
    "low_52w": 94.13,
    "spark": [
-    97.49,
     97.35,
     97.55,
     98.01,
@@ -936,7 +935,8 @@
     95.33,
     95.38,
     95.39,
-    95.34
+    95.34,
+    95.24
    ]
   },
   {
@@ -944,14 +944,13 @@
    "name": "iShares 20+ Year Treasury Bond ETF",
    "asset_class": "Bonds",
    "source": "Yahoo Finance (yfinance)",
-   "last": 79.67,
-   "change_1d": 0.0,
-   "change_1m": -1.97,
-   "change_ytd": -8.46,
+   "last": 79.45,
+   "change_1d": -0.28,
+   "change_1m": -2.24,
+   "change_ytd": -8.71,
    "high_52w": 90.82,
    "low_52w": 77.11,
    "spark": [
-    82.34,
     82.05,
     82.56,
     83.47,
@@ -1040,7 +1039,8 @@
     79.88,
     79.89,
     79.67,
-    79.67
+    79.67,
+    79.45
    ]
   },
   {
@@ -1048,14 +1048,13 @@
    "name": "SPDR Gold Shares",
    "asset_class": "Commodities",
    "source": "Yahoo Finance (yfinance)",
-   "last": 329.01999,
-   "change_1d": -1.03,
-   "change_1m": -1.61,
-   "change_ytd": -17.39,
+   "last": 324.23999,
+   "change_1d": -1.45,
+   "change_1m": -3.04,
+   "change_ytd": -18.59,
    "high_52w": 495.89999,
    "low_52w": 322.87,
    "spark": [
-    415.26001,
     423.35999,
     426.69,
     428.07001,
@@ -1144,7 +1143,8 @@
     329.67999,
     331.31,
     332.44,
-    329.01999
+    329.01999,
+    324.23999
    ]
   },
   {
@@ -1152,14 +1152,13 @@
    "name": "Euro / US Dollar",
    "asset_class": "FX",
    "source": "Yahoo Finance (yfinance)",
-   "last": 1.06984,
-   "change_1d": 0.22,
-   "change_1m": -2.49,
-   "change_ytd": -8.95,
+   "last": 1.06758,
+   "change_1d": -0.21,
+   "change_1m": -2.7,
+   "change_ytd": -9.15,
    "high_52w": 1.20176,
    "low_52w": 1.06717,
    "spark": [
-    1.16738,
     1.16878,
     1.16816,
     1.16683,
@@ -1248,7 +1247,8 @@
     1.07066,
     1.0703,
     1.06746,
-    1.06984
+    1.06984,
+    1.06758
    ]
   },
   {
@@ -1256,14 +1256,13 @@
    "name": "British Pound / US Dollar",
    "asset_class": "FX",
    "source": "Yahoo Finance (yfinance)",
-   "last": 1.27859,
-   "change_1d": 0.28,
-   "change_1m": -2.45,
-   "change_ytd": -5.1,
+   "last": 1.27779,
+   "change_1d": -0.06,
+   "change_1m": -2.51,
+   "change_ytd": -5.16,
    "high_52w": 1.38253,
    "low_52w": 1.27502,
    "spark": [
-    1.35999,
     1.36435,
     1.36536,
     1.36383,
@@ -1352,7 +1351,8 @@
     1.27781,
     1.27977,
     1.27502,
-    1.27859
+    1.27859,
+    1.27779
    ]
   },
   {
@@ -1360,14 +1360,13 @@
    "name": "US Dollar / Japanese Yen",
    "asset_class": "FX",
    "source": "Yahoo Finance (yfinance)",
-   "last": 161.907,
-   "change_1d": 0.06,
-   "change_1m": 1.65,
-   "change_ytd": 3.3,
+   "last": 162.58299,
+   "change_1d": 0.42,
+   "change_1m": 2.07,
+   "change_ytd": 3.73,
    "high_52w": 163.864,
    "low_52w": 152.453,
    "spark": [
-    158.276,
     158.883,
     158.90401,
     159.13901,
@@ -1456,7 +1455,8 @@
     161.692,
     161.60899,
     161.80901,
-    161.907
+    161.907,
+    162.58299
    ]
   },
   {
@@ -1464,14 +1464,13 @@
    "name": "US Dollar / Indian Rupee",
    "asset_class": "FX",
    "source": "Yahoo Finance (yfinance)",
-   "last": 92.8391,
-   "change_1d": -0.01,
-   "change_1m": 0.42,
-   "change_ytd": 3.2,
+   "last": 93.4999,
+   "change_1d": 0.71,
+   "change_1m": 1.14,
+   "change_ytd": 3.93,
    "high_52w": 96.8769,
    "low_52w": 89.7694,
    "spark": [
-    95.496,
     95.7722,
     95.7003,
     95.7231,
@@ -1560,7 +1559,8 @@
     92.3764,
     92.7483,
     92.849,
-    92.8391
+    92.8391,
+    93.4999
    ]
   }
  ],

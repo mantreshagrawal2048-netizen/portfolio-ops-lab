@@ -1,10 +1,50 @@
 {
- "as_of": "2026-12-28",
- "count": 259,
- "bought_usd": 16981871.11,
+ "as_of": "2026-12-29",
+ "count": 261,
+ "bought_usd": 17077337.6,
  "sold_usd": 3801881.54,
- "commissions": 598.23,
+ "commissions": 601.79,
  "trades": [
+  {
+   "trade_id": "T26122900261",
+   "trade_date": "2026-12-29",
+   "settle_date": "2026-12-30",
+   "symbol": "EFA",
+   "name": "iShares MSCI EAFE ETF",
+   "asset_class": "Intl equity ETF",
+   "side": "BUY",
+   "quantity": 512.0,
+   "price": 99.919982,
+   "gross_usd": 51159.03,
+   "commission": 2.56,
+   "net_usd": 51161.59,
+   "broker": "Northfield Securities",
+   "broker_bic": "NFSCUS33",
+   "account": "FUND-001",
+   "fx_quote": null,
+   "reason": "Rebalance: weight 9.63% vs target 10%",
+   "status": "Pending settlement"
+  },
+  {
+   "trade_id": "T26122900260",
+   "trade_date": "2026-12-29",
+   "settle_date": "2026-12-30",
+   "symbol": "AAPL",
+   "name": "Apple Inc.",
+   "asset_class": "US equity",
+   "side": "BUY",
+   "quantity": 129.0,
+   "price": 343.468674,
+   "gross_usd": 44307.46,
+   "commission": 1.0,
+   "net_usd": 44308.46,
+   "broker": "Halvorsen & Co.",
+   "broker_bic": "HALVUS44",
+   "account": "FUND-001",
+   "fx_quote": null,
+   "reason": "Rebalance: weight 6.68% vs target 7%",
+   "status": "Pending settlement"
+  },
   {
    "trade_id": "T26122400259",
    "trade_date": "2026-12-24",
@@ -26,7 +66,7 @@
     "rate": 1.06757
    },
    "reason": "Rebalance: weight 4.63% vs target 5%",
-   "status": "Pending settlement"
+   "status": "Settled"
   },
   {
    "trade_id": "T26122400258",

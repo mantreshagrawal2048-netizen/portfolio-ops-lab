@@ -1,17 +1,17 @@
 {
- "as_of": "2026-12-28",
- "window_start": "2026-12-04",
+ "as_of": "2026-12-29",
+ "window_start": "2026-12-07",
  "stats": {
-  "trades_in_window": 24,
-  "confirms_received": 25,
-  "matched": 24,
-  "clean": 22,
-  "stp_rate": 91.7,
+  "trades_in_window": 25,
+  "confirms_received": 26,
+  "matched": 25,
+  "clean": 23,
+  "stp_rate": 92.0,
   "open_breaks": 3,
   "p1": 1,
   "by_method": {
    "Reference": 21,
-   "Economic": 3
+   "Economic": 4
   },
   "by_type": {
    "PRICE": 0,
@@ -32,7 +32,7 @@
    "broker": "Meridian Capital Markets",
    "trade_date": "2026-12-10",
    "settle_date": "2026-12-11",
-   "days_to_settle": -10,
+   "days_to_settle": -11,
    "detail": "We SELL, broker says BUY",
    "usd_notional": 43327.92,
    "usd_impact": 43327.92,
@@ -50,7 +50,7 @@
    "broker": "Halvorsen & Co.",
    "trade_date": "2026-12-08",
    "settle_date": "2026-12-09",
-   "days_to_settle": -12,
+   "days_to_settle": -13,
    "detail": "Ours 326, broker 293",
    "usd_notional": 42342.83,
    "usd_impact": 4286.24,
@@ -63,15 +63,15 @@
   {
    "break_type": "UNKNOWN",
    "trade_id": null,
-   "confirm_id": "C-X261228",
-   "symbol": "AGG",
-   "broker": "Halvorsen & Co.",
+   "confirm_id": "C-X261229",
+   "symbol": "EUR",
+   "broker": "Kingsway Bank plc",
    "trade_date": "2026-12-24",
-   "settle_date": "2026-12-28",
+   "settle_date": "2026-12-29",
    "days_to_settle": 0,
-   "detail": "No booking for SELL 205 AGG",
-   "usd_notional": 19558.86,
-   "usd_impact": 19558.86,
+   "detail": "No booking for SELL 17,390 EUR",
+   "usd_notional": 18565.06,
+   "usd_impact": 18565.06,
    "owner": "Confirmations team + trading desk",
    "next_action": "Broker confirmed a trade we have no record of. Ask the desk today: either a missed booking or the broker's error.",
    "score": 63.0,
@@ -80,17 +80,6 @@
   }
  ],
  "matched": [
-  {
-   "trade_id": "T26120700236",
-   "confirm_id": "C-26120700236",
-   "symbol": "TLT",
-   "side": "SELL",
-   "quantity": 576.0,
-   "price": 80.613871,
-   "broker": "Meridian Capital Markets",
-   "method": "Reference",
-   "clean": true
-  },
   {
    "trade_id": "T26120800237",
    "confirm_id": "C-26120800237",
@@ -312,6 +301,17 @@
    "clean": true
   },
   {
+   "trade_id": "T26122900261",
+   "confirm_id": "C-26122900261",
+   "symbol": "EFA",
+   "side": "BUY",
+   "quantity": 512.0,
+   "price": 99.919982,
+   "broker": "Northfield Securities",
+   "method": "Reference",
+   "clean": true
+  },
+  {
    "trade_id": "T26121700248",
    "confirm_id": "C-26121700248",
    "symbol": "NVDA",
@@ -341,6 +341,17 @@
    "quantity": 47000,
    "price": 1.067571,
    "broker": "Kingsway Bank plc",
+   "method": "Economic",
+   "clean": true
+  },
+  {
+   "trade_id": "T26122900260",
+   "confirm_id": "C-26122900260",
+   "symbol": "AAPL",
+   "side": "BUY",
+   "quantity": 129.0,
+   "price": 343.468674,
+   "broker": "Halvorsen & Co.",
    "method": "Economic",
    "clean": true
   }

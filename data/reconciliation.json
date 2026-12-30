@@ -1,25 +1,31 @@
 {
  "custodian": "Harbor Trust Custody",
  "custodian_bic": "HBTCUS33",
- "statement_date": "2026-12-28",
+ "statement_date": "2026-12-29",
  "summary": {
   "lines": 15,
-  "matched": 12,
-  "explained": 2,
+  "matched": 11,
+  "explained": 3,
   "breaks": 1,
-  "usd_unexplained": 3114.2,
-  "pending_trades": 1
+  "usd_unexplained": 7945.0,
+  "pending_trades": 2
  },
  "lines": [
   {
    "symbol": "AAPL",
    "name": "Apple Inc.",
-   "book": 2661.0,
+   "book": 2790.0,
    "custodian": 2661.0,
-   "difference": 0.0,
-   "usd_difference": 0.0,
-   "status": "Matched",
-   "explanations": []
+   "difference": 129.0,
+   "usd_difference": 44298.6,
+   "status": "Explained",
+   "explanations": [
+    {
+     "cause": "Timing",
+     "amount": 129.0,
+     "text": "Unsettled trade T26122900260; clears on settlement date"
+    }
+   ]
   },
   {
    "symbol": "MSFT",
@@ -45,17 +51,11 @@
    "symbol": "JPM",
    "name": "JPMorgan Chase & Co.",
    "book": 2138.0,
-   "custodian": 2128.0,
-   "difference": 10.0,
-   "usd_difference": 3114.2,
-   "status": "Break",
-   "explanations": [
-    {
-     "cause": "Unexplained",
-     "amount": 10.0,
-     "text": "Request the custodian's transaction history for this holding and compare trade by trade; escalate if not resolved today"
-    }
-   ]
+   "custodian": 2138.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
   },
   {
    "symbol": "GS",
@@ -90,12 +90,18 @@
   {
    "symbol": "EFA",
    "name": "iShares MSCI EAFE ETF",
-   "book": 13187.0,
+   "book": 13699.0,
    "custodian": 13187.0,
-   "difference": 0.0,
-   "usd_difference": 0.0,
-   "status": "Matched",
-   "explanations": []
+   "difference": 512.0,
+   "usd_difference": 51148.8,
+   "status": "Explained",
+   "explanations": [
+    {
+     "cause": "Timing",
+     "amount": 512.0,
+     "text": "Unsettled trade T26122900261; clears on settlement date"
+    }
+   ]
   },
   {
    "symbol": "AGG",
@@ -111,11 +117,17 @@
    "symbol": "TLT",
    "name": "iShares 20+ Year Treasury Bond ETF",
    "book": 13686.0,
-   "custodian": 13686.0,
-   "difference": 0.0,
-   "usd_difference": 0.0,
-   "status": "Matched",
-   "explanations": []
+   "custodian": 13586.0,
+   "difference": 100.0,
+   "usd_difference": 7945.0,
+   "status": "Break",
+   "explanations": [
+    {
+     "cause": "Unexplained",
+     "amount": 100.0,
+     "text": "Request the custodian's transaction history for this holding and compare trade by trade; escalate if not resolved today"
+    }
+   ]
   },
   {
    "symbol": "GLD",
@@ -131,17 +143,11 @@
    "symbol": "EUR",
    "name": "Euro cash",
    "book": 638000.0,
-   "custodian": 591000.0,
-   "difference": 47000.0,
-   "usd_difference": 50282.44,
-   "status": "Explained",
-   "explanations": [
-    {
-     "cause": "Timing",
-     "amount": 47000.0,
-     "text": "Unsettled trade T26122400259; clears on settlement date"
-    }
-   ]
+   "custodian": 638000.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
   },
   {
    "symbol": "GBP",
@@ -166,21 +172,21 @@
   {
    "symbol": "USD",
    "name": "US dollar cash",
-   "book": 388412.2,
-   "custodian": 439626.81,
-   "difference": -51214.61,
-   "usd_difference": -51214.61,
+   "book": 411942.15,
+   "custodian": 507857.92,
+   "difference": -95915.77,
+   "usd_difference": -95915.77,
    "status": "Explained",
    "explanations": [
     {
      "cause": "Timing",
-     "amount": -50175.81,
-     "text": "1 trade(s) not yet settled; cash moves on settlement date"
+     "amount": -95470.05,
+     "text": "2 trade(s) not yet settled; cash moves on settlement date"
     },
     {
      "cause": "Income not booked",
-     "amount": -1073.8,
-     "text": "Custodian statement shows a MSFT dividend credit of $1,073.80 that is not in our books; book it from the custodian's income advice"
+     "amount": -480.72,
+     "text": "Custodian statement shows a GLD dividend credit of $480.72 that is not in our books; book it from the custodian's income advice"
     },
     {
      "cause": "Fee",

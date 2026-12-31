@@ -1,21 +1,21 @@
 {
- "as_of": "2026-12-29",
- "window_start": "2026-12-07",
+ "as_of": "2026-12-30",
+ "window_start": "2026-12-08",
  "stats": {
-  "trades_in_window": 25,
-  "confirms_received": 26,
-  "matched": 25,
-  "clean": 23,
-  "stp_rate": 92.0,
-  "open_breaks": 3,
+  "trades_in_window": 23,
+  "confirms_received": 24,
+  "matched": 23,
+  "clean": 22,
+  "stp_rate": 95.7,
+  "open_breaks": 2,
   "p1": 1,
   "by_method": {
-   "Reference": 21,
+   "Reference": 19,
    "Economic": 4
   },
   "by_type": {
    "PRICE": 0,
-   "QUANTITY": 1,
+   "QUANTITY": 0,
    "SETTLE_DATE": 0,
    "SIDE": 1,
    "UNCONFIRMED": 0,
@@ -32,7 +32,7 @@
    "broker": "Meridian Capital Markets",
    "trade_date": "2026-12-10",
    "settle_date": "2026-12-11",
-   "days_to_settle": -11,
+   "days_to_settle": -12,
    "detail": "We SELL, broker says BUY",
    "usd_notional": 43327.92,
    "usd_impact": 43327.92,
@@ -43,32 +43,14 @@
    "chaser": ""
   },
   {
-   "break_type": "QUANTITY",
-   "trade_id": "T26120800238",
-   "confirm_id": "C-26120800238",
-   "symbol": "NVDA",
-   "broker": "Halvorsen & Co.",
-   "trade_date": "2026-12-08",
-   "settle_date": "2026-12-09",
-   "days_to_settle": -13,
-   "detail": "Ours 326, broker 293",
-   "usd_notional": 42342.83,
-   "usd_impact": 4286.24,
-   "owner": "Middle office",
-   "next_action": "Quantity differs. Compare the order, the fills and the broker confirm; a partial fill or a booking typo is the usual cause. Amend before settlement.",
-   "score": 69.0,
-   "priority": "P2",
-   "chaser": ""
-  },
-  {
    "break_type": "UNKNOWN",
    "trade_id": null,
-   "confirm_id": "C-X261229",
+   "confirm_id": "C-X261230",
    "symbol": "EUR",
    "broker": "Kingsway Bank plc",
    "trade_date": "2026-12-24",
    "settle_date": "2026-12-29",
-   "days_to_settle": 0,
+   "days_to_settle": -1,
    "detail": "No booking for SELL 17,390 EUR",
    "usd_notional": 18565.06,
    "usd_impact": 18565.06,
@@ -80,28 +62,6 @@
   }
  ],
  "matched": [
-  {
-   "trade_id": "T26120800237",
-   "confirm_id": "C-26120800237",
-   "symbol": "MSFT",
-   "side": "SELL",
-   "quantity": 128.0,
-   "price": 476.784629,
-   "broker": "Meridian Capital Markets",
-   "method": "Reference",
-   "clean": true
-  },
-  {
-   "trade_id": "T26120800238",
-   "confirm_id": "C-26120800238",
-   "symbol": "NVDA",
-   "side": "BUY",
-   "quantity": 326.0,
-   "price": 129.885973,
-   "broker": "Halvorsen & Co.",
-   "method": "Reference",
-   "clean": false
-  },
   {
    "trade_id": "T26121000239",
    "confirm_id": "C-26121000239",
@@ -357,10 +317,6 @@
   }
  ],
  "injected": [
-  {
-   "trade_id": "T26120800238",
-   "type": "QUANTITY"
-  },
   {
    "trade_id": "T26121000240",
    "type": "SIDE"

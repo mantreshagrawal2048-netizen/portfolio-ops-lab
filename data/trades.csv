@@ -258,5 +258,5 @@ T26122400256,2026-12-24,2026-12-28,SPY,SPDR S&P 500 ETF,US equity ETF,BUY,57.0,7
 T26122400257,2026-12-24,2026-12-28,AGG,iShares Core US Aggregate Bond ETF,Bonds,BUY,555.0,95.409077,52952.04,2.77,52954.81,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 14.61% vs target 15%,Settled
 T26122400258,2026-12-24,2026-12-28,TLT,iShares 20+ Year Treasury Bond ETF,Bonds,BUY,647.0,79.685932,51556.8,3.23,51560.03,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 7.62% vs target 8%,Settled
 T26122400259,2026-12-24,2026-12-29,EUR,Euro cash,FX cash,BUY,47000.0,1.067571,50175.81,0.0,50175.81,Kingsway Bank plc,KWBKGB2L,FUND-001,Rebalance: weight 4.63% vs target 5%,Settled
-T26122900260,2026-12-29,2026-12-30,AAPL,Apple Inc.,US equity,BUY,129.0,343.468674,44307.46,1.0,44308.46,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 6.68% vs target 7%,Pending settlement
-T26122900261,2026-12-29,2026-12-30,EFA,iShares MSCI EAFE ETF,Intl equity ETF,BUY,512.0,99.919982,51159.03,2.56,51161.59,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 9.63% vs target 10%,Pending settlement
+T26122900260,2026-12-29,2026-12-30,AAPL,Apple Inc.,US equity,BUY,129.0,343.468674,44307.46,1.0,44308.46,Halvorsen & Co.,HALVUS44,FUND-001,Rebalance: weight 6.68% vs target 7%,Settled
+T26122900261,2026-12-29,2026-12-30,EFA,iShares MSCI EAFE ETF,Intl equity ETF,BUY,512.0,99.919982,51159.03,2.56,51161.59,Northfield Securities,NFSCUS33,FUND-001,Rebalance: weight 9.63% vs target 10%,Settled

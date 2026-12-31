@@ -1,63 +1,63 @@
 {
- "as_of": "2026-12-29",
- "generated_at": "2026-12-30 02:52 UTC",
+ "as_of": "2026-12-30",
+ "generated_at": "2026-12-31 02:52 UTC",
  "market_data": {
   "instruments": 15,
   "issues": 0,
   "reviews": 1
  },
  "trading": {
-  "trades_today": 2,
-  "settling_next_day": 2,
-  "flows_today": 119000.0,
-  "settling_usd": 95466.49
+  "trades_today": 0,
+  "settling_next_day": 0,
+  "flows_today": -114000.0,
+  "settling_usd": 0.0
  },
  "confirmations": {
-  "stp_rate": 92.0,
-  "open_breaks": 3,
+  "stp_rate": 95.7,
+  "open_breaks": 2,
   "p1": 1
  },
  "reconciliation": {
   "lines": 15,
-  "matched": 11,
-  "explained": 3,
+  "matched": 13,
+  "explained": 1,
   "breaks": 1,
-  "usd_unexplained": 7945.0,
-  "pending_trades": 2
+  "usd_unexplained": 3222.3,
+  "pending_trades": 0
  },
  "pnl": {
-  "nav": 13685449.59,
-  "nav_per_unit": 10.0629,
-  "day_pnl": -40526.73,
-  "day_return": -0.295,
-  "itd_return": 0.63
+  "nav": 13486384.12,
+  "nav_per_unit": 9.9998,
+  "day_pnl": -85065.47,
+  "day_return": -0.627,
+  "itd_return": -0.0
  },
  "risk": {
-  "var99": 265861.4,
-  "var99_pct": 1.943,
+  "var99": 263200.61,
+  "var99_pct": 1.952,
   "limit_pct": 2.5,
   "breaches": 0
  },
  "movers": [
   {
-   "symbol": "GLD",
-   "change_1d": -1.45
-  },
-  {
    "symbol": "NVDA",
-   "change_1d": -1.23
-  },
-  {
-   "symbol": "XOM",
-   "change_1d": 0.89
-  },
-  {
-   "symbol": "USDINR",
-   "change_1d": 0.71
+   "change_1d": -2.46
   },
   {
    "symbol": "GS",
-   "change_1d": -0.46
+   "change_1d": -1.28
+  },
+  {
+   "symbol": "AAPL",
+   "change_1d": -1.0
+  },
+  {
+   "symbol": "JPM",
+   "change_1d": -0.95
+  },
+  {
+   "symbol": "SPY",
+   "change_1d": -0.9
   }
  ],
  "actions": [
@@ -69,22 +69,17 @@
   {
    "area": "Confirmations",
    "priority": "P2",
-   "text": "Quantity on NVDA (T26120800238): Ours 326, broker 293. Owner: Middle office."
-  },
-  {
-   "area": "Confirmations",
-   "priority": "P2",
-   "text": "Unknown on EUR (C-X261229): No booking for SELL 17,390 EUR. Owner: Confirmations team + trading desk."
+   "text": "Unknown on EUR (C-X261230): No booking for SELL 17,390 EUR. Owner: Confirmations team + trading desk."
   },
   {
    "area": "Reconciliation",
    "priority": "P1",
-   "text": "Unexplained difference on TLT: book 13,686.00 vs custodian 13,586.00. Request the custodian's transaction history."
+   "text": "Unexplained difference on GLD: book 2,003.00 vs custodian 1,993.00. Request the custodian's transaction history."
   },
   {
    "area": "Accounting",
    "priority": "P3",
-   "text": "Custodian statement shows a GLD dividend credit of $480.72 that is not in our books; book it from the custodian's income advice"
+   "text": "Custodian statement shows a JPM dividend credit of $1,111.76 that is not in our books; book it from the custodian's income advice"
   },
   {
    "area": "Accounting",

@@ -1,13 +1,13 @@
 {
  "custodian": "Harbor Trust Custody",
  "custodian_bic": "HBTCUS33",
- "statement_date": "2026-12-30",
+ "statement_date": "2026-12-31",
  "summary": {
   "lines": 15,
   "matched": 13,
   "explained": 1,
   "breaks": 1,
-  "usd_unexplained": 3222.3,
+  "usd_unexplained": 4954.5,
   "pending_trades": 0
  },
  "lines": [
@@ -85,11 +85,17 @@
    "symbol": "EFA",
    "name": "iShares MSCI EAFE ETF",
    "book": 13699.0,
-   "custodian": 13699.0,
-   "difference": 0.0,
-   "usd_difference": 0.0,
-   "status": "Matched",
-   "explanations": []
+   "custodian": 13649.0,
+   "difference": 50.0,
+   "usd_difference": 4954.5,
+   "status": "Break",
+   "explanations": [
+    {
+     "cause": "Unexplained",
+     "amount": 50.0,
+     "text": "Request the custodian's transaction history for this holding and compare trade by trade; escalate if not resolved today"
+    }
+   ]
   },
   {
    "symbol": "AGG",
@@ -115,17 +121,11 @@
    "symbol": "GLD",
    "name": "SPDR Gold Shares",
    "book": 2003.0,
-   "custodian": 1993.0,
-   "difference": 10.0,
-   "usd_difference": 3222.3,
-   "status": "Break",
-   "explanations": [
-    {
-     "cause": "Unexplained",
-     "amount": 10.0,
-     "text": "Request the custodian's transaction history for this holding and compare trade by trade; escalate if not resolved today"
-    }
-   ]
+   "custodian": 2003.0,
+   "difference": 0.0,
+   "usd_difference": 0.0,
+   "status": "Matched",
+   "explanations": []
   },
   {
    "symbol": "EUR",
@@ -160,16 +160,16 @@
   {
    "symbol": "USD",
    "name": "US dollar cash",
-   "book": 297942.15,
-   "custodian": 299018.91,
-   "difference": -1076.76,
-   "usd_difference": -1076.76,
+   "book": 324942.15,
+   "custodian": 325320.03,
+   "difference": -377.88,
+   "usd_difference": -377.88,
    "status": "Explained",
    "explanations": [
     {
      "cause": "Income not booked",
-     "amount": -1111.76,
-     "text": "Custodian statement shows a JPM dividend credit of $1,111.76 that is not in our books; book it from the custodian's income advice"
+     "amount": -412.88,
+     "text": "Custodian statement shows a GS dividend credit of $412.88 that is not in our books; book it from the custodian's income advice"
     },
     {
      "cause": "Fee",

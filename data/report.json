@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-30",
- "generated_at": "2026-12-31 02:52 UTC",
+ "as_of": "2026-12-31",
+ "generated_at": "2027-01-01 02:59 UTC",
  "market_data": {
   "instruments": 15,
   "issues": 0,
@@ -9,7 +9,7 @@
  "trading": {
   "trades_today": 0,
   "settling_next_day": 0,
-  "flows_today": -114000.0,
+  "flows_today": 27000.0,
   "settling_usd": 0.0
  },
  "confirmations": {
@@ -22,42 +22,42 @@
   "matched": 13,
   "explained": 1,
   "breaks": 1,
-  "usd_unexplained": 3222.3,
+  "usd_unexplained": 4954.5,
   "pending_trades": 0
  },
  "pnl": {
-  "nav": 13486384.12,
-  "nav_per_unit": 9.9998,
-  "day_pnl": -85065.47,
-  "day_return": -0.627,
-  "itd_return": -0.0
+  "nav": 13430677.37,
+  "nav_per_unit": 9.9386,
+  "day_pnl": -82706.74,
+  "day_return": -0.612,
+  "itd_return": -0.61
  },
  "risk": {
-  "var99": 263200.61,
-  "var99_pct": 1.952,
+  "var99": 261646.98,
+  "var99_pct": 1.948,
   "limit_pct": 2.5,
   "breaches": 0
  },
  "movers": [
   {
+   "symbol": "TLT",
+   "change_1d": -1.74
+  },
+  {
+   "symbol": "GLD",
+   "change_1d": 1.44
+  },
+  {
    "symbol": "NVDA",
-   "change_1d": -2.46
+   "change_1d": -1.33
   },
   {
-   "symbol": "GS",
-   "change_1d": -1.28
+   "symbol": "XOM",
+   "change_1d": 1.19
   },
   {
-   "symbol": "AAPL",
-   "change_1d": -1.0
-  },
-  {
-   "symbol": "JPM",
-   "change_1d": -0.95
-  },
-  {
-   "symbol": "SPY",
-   "change_1d": -0.9
+   "symbol": "MSFT",
+   "change_1d": -1.05
   }
  ],
  "actions": [
@@ -69,17 +69,17 @@
   {
    "area": "Confirmations",
    "priority": "P2",
-   "text": "Unknown on EUR (C-X261230): No booking for SELL 17,390 EUR. Owner: Confirmations team + trading desk."
+   "text": "Unknown on EUR (C-X261231): No booking for SELL 17,390 EUR. Owner: Confirmations team + trading desk."
   },
   {
    "area": "Reconciliation",
    "priority": "P1",
-   "text": "Unexplained difference on GLD: book 2,003.00 vs custodian 1,993.00. Request the custodian's transaction history."
+   "text": "Unexplained difference on EFA: book 13,699.00 vs custodian 13,649.00. Request the custodian's transaction history."
   },
   {
    "area": "Accounting",
    "priority": "P3",
-   "text": "Custodian statement shows a JPM dividend credit of $1,111.76 that is not in our books; book it from the custodian's income advice"
+   "text": "Custodian statement shows a GS dividend credit of $412.88 that is not in our books; book it from the custodian's income advice"
   },
   {
    "area": "Accounting",
